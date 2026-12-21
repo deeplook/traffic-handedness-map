@@ -1,0 +1,234 @@
+{{Short description|Railway route with two lines}}
+{{about|the use of two tracks on a railway line|the sound recording technique|doubletracking}}
+{{redirect|Double line}}
+{{Use dmy dates|date=January 2021}}
+<!-- This article contains links to, or uses references to [[WP:Non-free content|proprietary services or sites]]. The links concerned should be carefully reviewed with a view to their replacement (if possible) with reliable official or 'freely-licensed' alternatives. -->
+
+[[File:Twin track of train rails in a wooded area.JPG|thumb|A double-track railway line running through a wooded area]]
+
+A '''double-track railway''' usually involves running one track in each direction, compared to a [[single-track railway]], where trains in both directions share the same track.
+
+== Overview ==
+[[File:Brough railway station.jpg|thumb|[[Brough railway station|Brough station]], [[East Riding of Yorkshire]], England. Platform 1 is for trains north and eastbound (down), platform 2 is for trains south and westbound (up)<ref>{{cite web|title=London North Eastern Sectional Appendix |url=https://sacuksprodnrdigital0001.blob.core.windows.net/sectional-appendix/Sectional%20Appendix%20full%20PDFs%20March%2023/London%20North%20Eastern%20Sectional%20Appendix%20March%202023.pdf|website=windows.net |access-date=14 May 2023 |date=March 2023}}</ref>]]
+
+In the earliest days of railways in the United Kingdom, most lines were built as double-track because of the difficulty of co-ordinating operations before the invention of the [[telegraph]]. The lines also tended to be busy enough to be beyond the capacity of a single track. In the early days, the [[Board of Trade]] did not consider any single-track railway line to be complete.
+
+In the United States, most lines were built as single-track for reasons of cost; very inefficient timetable working systems were used to prevent head-on collisions on single lines. This improved with the development of the [[telegraph]] and the [[train order]] system.
+
+==Operation==
+=== Handedness ===
+{{see also|Left- and right-hand traffic}}
+[[File:Handedness of rail traffic worldwide.png|thumb|upright=1.45|Handedness of rail traffic worldwide]]
+[[File:Rail left right side Map of Europe.svg|thumb|right|Handedness of rail traffic in [[Rail transport in Europe|Europe]]: {{legend|#003399|Right-hand traffic}}
+{{legend|#ffd617|Left-hand traffic}}
+{{legend|#ff7f2a|Only single-track}}
+{{legend|#da2131|No railway}}]]
+
+In any given country, railway traffic generally runs to one side of a double-track line, not always the same side as road traffic. Thus in [[Rail transport in Belgium|Belgium]], [[Rail transport in China|China]], [[Rail transport in France|France]],{{efn|Apart from the classic lines of the former German [[Alsace]] and [[Lorraine]].}} [[Rail transport in Sweden|Sweden]], {{efn|Apart from [[Malmö]] and further south.}} [[Rail transport in Switzerland|Switzerland]], [[Rail transport in Italy|Italy]] and [[Rail transport in Portugal|Portugal]] for example, the railways use left-hand running, while the roads use right-hand running.
+
+However, there are many exceptions:
+* [[Rapid transit|Metro]] systems often are RHT, even when the [[heavy rail]] network runs on the left.
+* In [[Rail transport in Finland|Finland]], railway traffic uses mainly right, with the exception of the [[Ring Rail Line]] and the separate commuter rail tracks to [[Kerava railway station|Kerava]] and [[Leppävaara railway station|Leppävaara]] in Helsinki area which use the left.
+* In Switzerland, the [[Lausanne Metro]] and railways in the Germany border area, as well as all tram systems, use RHT.
+* In [[Rail transport in Indonesia|Indonesia]], right-hand running for railways (including LRT and MRT systems) and left-hand running for roads.
+* In [[Rail transport in Spain|Spain]], where rails are RHT, metro systems in [[Madrid Metro|Madrid]] and [[Bilbao Metro|Bilbao]] use LHT.<ref>Moya, Aurora. "Metro de Madrid, 1919–1989. Setenta años de historia", Chapter 1</ref>
+* In Portugal, all heavy rail systems, including the national railway network, high speed lines and the Lisbon Metro use LHT; while all light rail systems use RHT because the majority of them share their tracks with the road.
+* In Sweden, the tram systems in [[Gothenburg tram network|Gothenburg]] (except for Angered station and stations with island platforms), [[Lund tramway|Lund]], [[Trams in Norrköping|Norrköping]] and [[Trams in Stockholm|Stockholm]] (except the Alvik – Alleparken section) use the right<!-- [[Lidingöbanan|Lidingö Line]] is also RHT, see https://commons.wikimedia.org/wiki/Category:AGA_tram_stop, the AGA tram stop is part of a long double track-->.<ref>{{cite book|title=Light Rail in Europe|last=Taplin|first=Michael|date=1995|publisher=Capital Transport|isbn=978-1-85414-180-4|pages=126, 128}}</ref> The railways and the metro use the left in general, but in [[Malmö]] they use the right due to the connection to Denmark.
+* [[Ukraine]]'s [[Kryvyi Rih Metrotram]] and [[Russia]]'s [[Volgograd Metrotram]] use the left due to tramcars having doors only on the right side, which makes it impossible to use the righthand track at stations with island platforms.<ref>{{cite web |url=https://www.youtube.com/watch?v=7Mqng0q_pWI |archive-url=https://ghostarchive.org/varchive/youtube/20211213/7Mqng0q_pWI |archive-date=13 December 2021 |url-status=live|title=Криворожский скоростной трамвай|last=Vril|date=13 October 2013 |via=YouTube|access-date=26 June 2018}}{{cbignore}}</ref> In Volgograd, however, on the section of the СТ2 route between Pionerskaya and Elshanka stations, tramcars stay on the right due to having doors on both sides. 
+* On the pre-1918 French-German border, for example, [[overpass|flyover]]s were provided so that trains moving on the left in France end up on the right in [[Rail transport in Germany|Germany]] and vice versa.
+* In the [[Rail transportation in the United States|United States]], three [[Metra]] commuter railroad lines formerly owned by the [[CNW]] near [[Chicago]] operate with left-hand running, a historical oddity caused by the original placement of station buildings and the directionality of travel demand.<ref>{{cite web |title=Ask Geoffrey |work=WTTW |date=9 October 2013 |url=https://news.wttw.com/2013/10/09/ask-geoffrey-109 |access-date=17 March 2020}}</ref>
+
+====Locomotive design====
+[[File:Doppelstockbrücke DCR 1.JPG|thumb|upright|alt=A bi-level railway bridge carries a small passenger train on the upper level. The lower level is marked with a "Danger" sign.|[[Driving Creek Railway]], New Zealand]]
+
+Handedness of traffic can affect locomotive design. For the driver, visibility is usually good from both sides of the driving cab, so the choice of which side the driver should sit is less important. For example, the French [[SNCF Class BB 7200]] is designed to use the left-hand track and therefore uses LHD. When the design was modified for use in the Netherlands as [[NS Class 1600]], the driving cab was not completely redesigned, keeping the driver on the left even though trains use the right-hand track in the Netherlands.<ref>{{Cite book |title=Nieuw Spoor |author=Gerrit Nieuwenhuis |publisher=De Alk bv |year=2005 |page=91 |isbn=9060132467}}</ref> Generally, the left/right principle in a country is followed mostly on double track. 
+
+Steam locomotives could be driven from either side, railway companies generally made a decision about which side of the cab the driver would operate the controls from. The UK's [[Great Western Railway]] used the left-hand track but their drivers were positioned on the right-hand side of the locomotives, in contrast the UK's [[Lancashire and Yorkshire Railway]], also used the left-hand track but positioned their drivers on the left.<ref>{{cite magazine |last=Crowther-Smith |first=S.C. |title=Lower Quadrant |journal=The Railway Magazine |date=June 1957 |issue=674 |volume=103 |page=422 }}</ref><ref>{{Lancashire & Yorkshire Railway 3|page=166}}</ref>
+
+On single track, when trains meet, the train that does not stop often uses the straight path in the turnout, which can be left or right.<ref>{{Cite book |title=Der Bau der Rhätischen Bahn |author=Paul Caminada |publisher=Orell Füssli |year=1982 |page=158 |isbn=3280014239 |language=de |quote=Die Functionsweise der Apparaturen auf den automatischen Kreuzungsstationen ist so programmiert, dass den Zügen immer freie Fahrt über das Stationsgleis mit der höheren V max signalisiert wird, sofern der vorausliegende Abschnitt frei ist.}}</ref>
+
+=== Bi-directional running ===
+{{further|Single-line working}}Double-track railways, especially older ones, may use each track exclusively in one direction. This arrangement simplifies the [[Railway signalling|signalling]] systems, especially where the signalling is mechanical (e.g. [[Railway semaphore signal|semaphore signals]]).
+
+Where the signals and [[points (rail)|points]] (UK term) or rail switches (US) are power-operated, it can be worthwhile to provide signals for each line which cater for movement in either direction, so that the double line becomes a pair of single lines. This allows trains to use one track where the other track is out of service due to track maintenance work, or a train failure, or for a fast train to overtake a slow train. Often these will be [[UK railway signalling#Subsidiary signals|shunt signals]], meaning this use of track in the 'wrong direction' will have a much lower speed limit.
+
+===Crossing loops===
+Most [[Passing loop|crossing loop]]s are not regarded as double-track even though they consist of multiple tracks. If the crossing loop is long enough to hold several trains, and to allow opposing trains to cross without slowing down or stopping, then that may be regarded as double-track. A more modern British term for such a layout is an extended loop.
+
+=== Track centres ===
+{{Unreferenced section|date=July 2023}}
+{{further|Track spacing}}
+
+The distance between the tracks' centres makes a difference in cost and performance of a double-track line. The track centres can be as closely spaced and as cheap as possible, but maintenance must be done on the side. Signals for bi-directional working cannot be mounted between the tracks, so they must be mounted on the 'wrong' side of the line or on expensive [[Railroad signal#Gantry mounting|signal bridges]]. For standard gauge tracks, the distance may be {{convert|4|m|ft}} or less. Track centres are usually further apart on high speed lines, as pressure waves knock each other as high-speed trains pass. Track centres are also usually further apart on sharp curves, and the length and width of trains is contingent on the [[minimum railway curve radius]] of the railway.
+
+Increasing the width of track centres of {{convert|6|m|ft}} or more makes it much easier to mount signals and overhead wiring structures. Very widely spaced centres at major bridges can have military value.{{clarify|reason=It isn't necessarily intuitive why a wide track spacing would have military value.|date=July 2023}} It also makes it harder for rogue ships and barges to knock out both bridges in the same accident.
+
+Railway lines in desert areas affected by sand dunes are sometimes built with the two tracks separated, so that if one is covered by sand, the other(s) are still serviceable.
+
+If the standard track centre is changed, it can take a very long time for most or all tracks to be brought into line.
+
+===Accidents===
+On British lines, the space between the two running rails of a single railway track is called the "four foot" (owing to it being 'four foot something' in width), while the space between the different tracks is called the "six foot". It is not safe to stand in the gap between the tracks when trains pass by on both lines, as happened in the [[Bere Ferrers rail accident|Bere Ferrers accident]] of 1917. <!-- .{{Citation needed|date=May 2010}} -- there is a whole article so a CITE in not necessary -->
+
+* Narrow track centres on the [[Liverpool and Manchester Railway#Opening|Liverpool and Manchester Railway]] contributed to a fatal accident on opening day.
+* A US naval scientist and submarine pioneer, Captain Jacques, was killed getting out of the wrong side of a train at [[Hadley Wood railway station|Hadley Wood]] in 1916.<ref>{{cite news |url=http://nla.gov.au/nla.news-article1595525 |title=Pioneer of Submarines |newspaper=[[The Argus (Melbourne)|The Argus]] |location=Melbourne |date=29 November 1916 |access-date=30 June 2011 |page=8}}</ref>
+* Narrow track centres contribute to "Second Train Coming" accidents at [[level crossing]]s since it is harder to see the second train – for example, the accident at [[Elsenham railway station#Elsenham accidents|Elsenham]] level crossing in 2005.
+
+===Temporary single track===
+{{main | Single-line working}}
+When one track of a double-track railway is out of service for maintenance or a train breaks down, all trains may be concentrated on the one usable track. There may be bi-directional signalling and suitable crossovers to enable trains to move onto the other track expeditiously (such as in the [[Channel Tunnel]]), or there may be some kind of manual safeworking to control trains on what is now a section of single track.
+
+Accidents can occur if the temporary safeworking system is not implemented properly, as in:
+
+* [[Brühl train disaster]], Germany – 2000
+* [[2006 Zoufftgen rail crash|Zoufftgen rail crash]], France and Luxembourg – 2006.
+
+==Out-of-gauge trains==
+From time to time, railways are asked to transport exceptional loads such as massive electrical transformers that are too tall, too wide or too heavy to operate normally. Special measures must be carefully taken to plan successful and safe operation of [[Loading gauge#Out of gauge|out-of-gauge train]]s.  For example, adjacent tracks of a double line might have to be shut down to avoid collisions with trains on those adjacent tracks.
+
+==Passing lanes==
+These are a form of crossing loop, but are long enough to allow trains approaching each other from opposite directions on single-track lines to cross (or pass) each other without reducing speed. In order for passing lanes to operate safely and effectively, trains must be timetabled so that they arrive at and enter the loop with close time tolerances, otherwise they will need to slow or even be brought to a complete stop to allow the oncoming train to pass. They are suited to lines with light to moderate traffic.
+
+An example of where passing lanes have been installed in order to improve travel times and increase line capacity is the {{convert|160|km|adj=on|round=10|abbr=off}} section of the [[Main Southern railway line]] in Australia between [[Junee railway station|Junee]] and [[Albury railway station|Albury]]. This was built as a single track line in stages between 1878 and 1881, and was partially duplicated between 2005 and 2010 by the construction of four passing lanes each {{cvt|6|km|mi|0}} long. In this instance, this was accomplished by extending pre-existing crossing loops of either {{convert|900|m|ft}} or {{convert|1500|m|ft}} in length.
+
+==Construction==
+===Duplication===
+The process of expanding a single track to double track is called ''duplication'' or ''doubling'', unless the expansion is to restore what was previously double track, in which case it is called ''redoubling''.
+
+The strongest evidence that a line was built as single-track and duplicated at a later date consists of major structures such as bridges and tunnels that are twinned. One example is the twin Slade tunnels on the [[Ilfracombe Branch Line]] in the UK. Twinned structures may be identical in appearance, or like some tunnels between [[Adelaide]] and [[Belair, South Australia|Belair]] in [[South Australia]], substantially different in appearance, being built to different [[structure gauges]].
+
+====Tunnel duplication====
+Tunnels are confined spaces and are difficult to duplicate while trains keep on running. Generally they are duplicated by building a second tunnel. An exception is the [[Hoosac Tunnel]], which was duplicated by enlarging the bore.
+
+====Carried-out provision for duplication====
+[[File:MNR double track at Wymondham.jpg|thumb|A partially restored double-track section south of {{rws|Wymondham Abbey}}, England, on the [[Mid-Norfolk Railway]]]]
+
+To reduce initial costs of a line that is certain to see heavy traffic in the future, a line may be built as single-track but with [[Earthworks (engineering)|earthworks]] and structures designed for ready duplication. An example is the [[Strathfield]] to [[Hamilton railway station, New South Wales|Hamilton]] line in [[New South Wales]], which was constructed as mainly single-track in the 1880s, with full duplication completed around 1910.  All bridges, tunnels, stations, and earthworks were built for double track.  Stations with platforms with {{convert|11|ft|adj=on}} centres had to be widened later to {{convert|12|ft|adj=on}} centres, except for [[Gosford]].
+
+The former [[Baltimore and Ohio Railroad]] (B&O) line between [[Baltimore]] and [[Jersey City]], now owned by [[CSX]] and [[Conrail Shared Assets Operations#North Jersey Shared Assets Area|Conrail Shared Assets Operations]], is an example of a duplication line that was reduced to single-track in most locations, but has since undergone re-duplication in many places between Baltimore and [[Philadelphia]] when CSX increased freight schedules in the late 1990s.
+
+Also:
+* [[Smardale#Railways|Smardale]] Gill viaduct.
+* [[Westerham railway station|Westerham line]].
+* The [[Menangle Bridge]] was single track (1863) but built for double track (1890s). A second track was laid temporarily to allow testing both tracks at once.<ref>{{cite news |url=http://nla.gov.au/nla.news-article13081802 |title=Opening of the Railway to Picton |newspaper=[[The Sydney Morning Herald]] |date=21 July 1863 |access-date=9 September 2012 |page=8 |publisher=National Library of Australia}}</ref>
+* The [[Long Island Rail Road]]'s [[Ronkonkoma Branch]] was originally single track for most of its length, but land for a double track was purchased as part of a project to electrify part of the line in the 1980s.<ref>{{cite web |url=http://web.mta.info/lirr/doubletrack/images/LIRRDoubleTrackBrochure2013.pdf|title=Long Island Rail Road Double Track Project |date=February 2013 |website=mta.info |publisher=Metropolitan Transportation Authority |archive-url=https://web.archive.org/web/20140826064938/http://web.mta.info/lirr/doubletrack/images/LIRRDoubleTrackBrochure2013.pdf |archive-date=26 August 2014 |access-date=10 April 2015 |url-status=dead}}</ref> A double track was laid along the rest of the segment in 2018.<ref>{{cite web |title=LIRR Opens Ronkonkoma Branch Double Track |work=MTA |date=21 September 2018 |url=http://www.mta.info/news/2018/09/21/lirr-opens-ronkonkoma-branch-double-track |access-date=22 September 2018 |archive-date=22 September 2018 |archive-url=https://web.archive.org/web/20180922211559/http://www.mta.info/news/2018/09/21/lirr-opens-ronkonkoma-branch-double-track |url-status=dead}}</ref>
+
+====Never-used provision for duplication====
+Some lines are built as single-track with provision for duplication, but the duplication is never carried out. Examples are:
+* [[Swanage Railway]]
+* [[Bluebell Railway]]: [[Horsted Keynes]] to [[Culver Junction (England)|Culver Junction]] ([[Lewes]]).
+* [[Keighley and Worth Valley Railway]] – including bridge and tunnels and a deviation.
+* [[Westerham Valley Branch Line|Westerham]] in [[Kent]].
+* [[Mid-Wales Railway]] (parts).
+* [[Neath and Brecon Railway]]
+* [[Monkerei]] Tunnel in [[New South Wales]] – double track size at summit reduces fume problem in tunnel.
+* Golgotha Tunnel near [[Eythorne]] on the [[East Kent Light Railway]] was only partly excavated for the second track.
+* [[Skitube]] – A provision for a second 300-metre-long passing loop has been made inside the tunnel.
+* [[New Jezreel Valley railway]] – Planned as a double-tracked line, but only a single track has been constructed due to budgetary issues.
+* [[Linha do Leste]] and [[Linha do Alentejo]] in Portugal. The embankments in all bridges were built to double track but the second one was never installed.
+* [[West Coast Line (Sweden)]]. The line through [[Varberg]] is single track but prepared for double track with long enough bridges over the track. The national traffic administration (and predecessor) has since 1980 planned to build the double track, but couldn't for reason of noise rules applying to reconstructions. A new tunnel with a station was considered too expensive but is in the time plan now.<ref>{{Cite web |url=https://www.trafikverket.se/nara-dig/halland/projekt-i-hallands-lan/varberg-dubbelspar-i-tunnel-och-resecentrum/ |title=Varbergstunneln, Västkustbanan, Varberg–Hamra |access-date=12 December 2018 |archive-date=22 March 2019 |archive-url=https://web.archive.org/web/20190322020014/https://www.trafikverket.se/nara-dig/halland/projekt-i-hallands-lan/varberg-dubbelspar-i-tunnel-och-resecentrum/ |url-status=dead}}</ref>
+
+=== Singling ===
+[[File:Charlbury rail track singling.jpg|thumb|Rail track after singling, seen at {{rws|Charlbury}}, in [[Oxfordshire]], England{{efn|This was before the line there was redoubled in 2011.}}]]
+[[File:Kirkby Station - geograph.org.uk - 747868.jpg|thumb|A single-track railway at Kirkby, England, which was formerly doubled]]
+
+When the capacity of a double-track railway is in excess of requirements, the two tracks may be reduced to one, in order to reduce maintenance costs and property taxes. In some countries this is called '''singling'''. Notable examples of this in England occurred on the Oxford–Worcester–Hereford, Princes Risborough–Banbury and Salisbury–Exeter main lines during the 1970s and 1980s. In all of these cases, increases in traffic from the late 1990s have led to the partial reinstatement of double track.
+
+In New Zealand, the [[Melling Line]] was ''singled'' to the [[Western Hutt Railway Station]] in [[Lower Hutt]] in 1958 after it became a branch line rather than part of the main [[Hutt Valley Line]]. The lines at {{rws|Kirkby}} (until 1977) and {{rws|Ormskirk}} (until 1970) were double-tracked, when they were converted into [[single-track railway]] with [[cross-platform interchange]].
+
+In New South Wales, Australia, the [[Main Western railway line, New South Wales|Main Western Railway]] between [[Wallerawang]] and [[Tarana, New South Wales|Tarana]], and between [[Gresham County|Gresham]] and [[Newbridge railway station, New South Wales|Newbridge]] were singled in the 1990s. A new passing loop was opened on part of the closed track at [[Rydal, New South Wales|Rydal]] in the Wallerawang–Tarana section during 2019.<ref>{{cite web |url=https://www.centralwesterndaily.com.au/story/5468773/two-train-passing-loops-to-cut-western-line-rail-delays/ |title=Two passing loops to cut train delays on the western rail line |date=14 June 2018 |access-date=16 October 2020 |publisher=Central Western Daily}}</ref>
+
+===Tunnel singling===
+A double-track tunnel with restricted clearances is sometimes singled to form a single track tunnel with more generous clearances, such as the [[Connaught Tunnel]] in Canada or the Tickhole Tunnel in [[New South Wales]], Australia. In the case of the Tickhole Tunnel a new single-track tunnel was built and the two tracks in the original tunnel were replaced by one track in the centreline of the tunnel. Another case where this was necessary was the [[Hastings Line]] in the United Kingdom, where the tunnels were eventually singled to permit the passage of standard [[Loading gauge#Great Britain|British-gauge]] rolling stock. Before the singling, narrow-bodied stock, specially constructed for the line, had to be used.
+
+As part of the [[Regional Fast Rail project]] in [[Victoria, Australia|Victoria]], the rail line between [[Kyneton]] and [[Bendigo]] was converted from double- to single-track to provide additional clearance through tunnels and under bridges for trains travelling at up to {{convert|160|km/h|0|abbr=on}}.
+
+A similar process can be followed on narrow bridges, such as the [[Boyne Viaduct]], a bridge just north of {{rws|Drogheda}} in Ireland.
+
+The bridge over the [[Murray River]] between [[Albury, New South Wales|Albury]] and [[Wodonga]] is double-track, but because of insufficient strength in the bridge only one train is allowed on it at a time. The bridge has since been singled as part of the [[North_East_railway_line#21st_century|North East Line Standardisation]] with the old broad gauge track now disconnected but remains in place on the bridge.
+
+====Other tunnel singling====
+* [[Hoosac Tunnel]], [[Pan Am Railways]], Massachusetts, US.<ref>{{Solomon-Masterpieces |page=122}}</ref>
+* [[Old Main Line Subdivision]], B&O, Maryland, US. Entire {{convert|58|mi|km}} subdivision was single-tracked to utilize higher clearances of the 9 tunnels on the line.<ref name="Harwood">{{cite book |title=Impossible Challenge: The Baltimore & Ohio Railroad in Maryland |last=Harwood |first=Herbert H. Jr. |year=1979 |publisher= Barnard, Roberts |location=Baltimore, Maryland, US |isbn=0-934118-17-5 |page=174 }}</ref>
+* [[Whitehall Tunnel]], B&O, Pennsylvania, US.
+
+===Wartime doubling===
+Railways that become especially busy in wartime and are duplicated, especially in World War I, may revert to single track when peace returns and the extra capacity is no longer required.  The 
+[[Battle of Passchendaele#British plans|Flanders campaign]] saw duplication of the [[Hazebrouck]]–[[Ypres]] line, amongst other works.
+
+==Triple track==
+[[File:MTA NYC Subway 6-express train passing Elder Ave.jpg|thumb|An express [[6d (New York City Subway service)|6]] train on the [[IRT Pelham Line]], a three-tracked [[New York City Subway]] line]]
+
+Severe gradients can make the [[headway]] in the uphill direction much worse than the headway in the downhill direction. Between [[Whittingham railway station|Whittingham]] and [[Maitland, New South Wales]], a third track was opened between Whittingham and Branxton in 2011 and Branxton to Maitland in 2012 to equalize the headway in both directions for heavy coal traffic.<ref>{{cite web|url=https://www.railway-technology.com/projects/hunter-valley/ | title=Hunter Valley Rail Freight Corridor | publisher=Railway Technology |access-date=30 September 2018}}</ref> Triple track could be a compromise between double-track and [[Quadruple track|quad-track]]; such a system was proposed south of [[Stockholm Central Station]], but was cancelled in favor of [[Citybanan]].
+
+In [[Melbourne]] and [[Brisbane]], several double track lines have a third track signalled in both directions, so that two tracks are available in the peak direction during rush hours.
+
+Triple track is used in some parts of the [[New York City Subway]] and on the [[Norristown High-Speed Line]] to add supplemental rush-hour services. The center track, which serves express trains, is signalled in both directions to allow two tracks to be used in the peak direction during rush hours; the outer tracks use bi-directional running and serve local trains exclusively in one direction. During service disruptions on one of the two outer tracks, trains could also bypass the affected sections on the center track.
+
+The Union Pacific Railroad mainline through Nebraska has a {{convert|108|mi|adj=on}} stretch of triple track between [[North Platte]] and Gibbon Junction, due to a high traffic density of 150 trains per day.
+
+Portions of the [[Canadian National]] main line in the [[Greater Toronto Area]] and [[Southern Ontario]] are triple track to facilitate high traffic density of freight services, [[Quebec City–Windsor Corridor (Via Rail)|intercity]], and [[GO Transit|suburban]] passenger trains sharing the same lines.<ref>{{cite book |title=Canadian Trackside Guide |date=2022 |publisher=Bytown Railway Society |location=Ottawa |edition=40}}</ref>
+
+India, through its state-owned Indian Railways, has initiated the construction of a third track between Jhansi and Nagpur via Bhopal (approximately {{convert|590|km|miles}}) for reducing the traffic load and delays in passenger train arrivals.<ref>{{Cite web |url=https://www.indiatvnews.com/business/india-government-approves-rs-27-000-cr-railway-lines-national-highways-projects-345216 |title=Government approves Rs 27,000 cr railway lines, national highways projects |last=Ranjan |first=Abhinav |date=25 August 2016 |website=Indiatvnews.com |access-date=24 April 2020}}</ref> The construction between Bina and Bhopal<ref>{{Cite web |url=https://timesofindia.indiatimes.com/city/bhopal/work-on-third-railway-line-hits-subhash-nagar-rob-hurdle/articleshow/73208845.cms |title=Work on third railway line hits Subhash Nagar RoB hurdle |date=12 January 2020 |first=Ramendra |last=Singh |work=The Times of India |access-date=24 April 2020}}</ref> and between Itarsi and Budhni had been completed by April 2020.<ref>{{Cite web |url=https://timesofindia.indiatimes.com/city/bhopal/Habibganj-Itarsi-third-track-work-begins/articleshow/47626133.cms |title=Habibganj-Itarsi third track work begins |date=11 June 2015 |work=The Times of India |access-date=24 April 2020}}</ref>
+
+==Dual gauge==
+The [[Melbourne]] to [[Albury]] railway originally consisted of separate {{RailGauge|1600mm}} gauge and {{RailGauge|1435mm}} gauge single track lines, but when traffic on the broad gauge declined, the lines were converted to [[wikt:bidirectional|bi-directional]] double track {{RailGauge|1435mm}} gauge lines.
+
+==Quadruple track==
+{{Unreferenced section|date=April 2022}}
+{{main|Quadruple track}}
+
+Quadruple track consists of four parallel tracks. On a quad-track line, faster trains can overtake slower ones. Quadruple track is mostly used when a line carries both "local" trains that stop often (or slow freight trains) and faster inter-city or high-speed "express" trains. It can also be used in [[commuter rail]] or [[rapid transit]]. The layout can vary, often with the two outer tracks carrying the local trains that stop at every station so one side of stations can be reached without staircase; this can also be reversed, with express trains on the outside and locals on the inside, for example if staffed ticket booths are wanted, allowing one person for both directions.
+
+At other places, two tracks on one half of the railway carry local trains and the other half faster trains. At the local train stations, the express trains can pass through the station at full speed. For example, on the [[Nuremberg-Bamberg railway]], which is quadruple track for most of its course, the inner two tracks are used by the [[S-Bahn Nuremberg]] whereas the outer tracks are used for regional express and [[Intercity Express]] trains. The section in northern [[Fürth]] where the line is "only" double track creates a major bottleneck. For Berlin Stadtbahn, the two northern tracks are local S-Bahn and the two other for faster trains.
+
+One notable example of quadruple track in the United States was the [[Pennsylvania Railroad]]'s main corridor through the heart of [[Pennsylvania]] around the famous [[Horseshoe Curve (Pennsylvania)|Horseshoe Curve]]. This line is now owned by Norfolk Southern. Other examples include the [[Hudson Line (Metro-North)|Hudson]] and [[New Haven Line|New Haven]] Lines, both of which are shared between [[Metro-North]] and [[Amtrak]] in New York and Connecticut. The New Haven Line is quadruple track along its entire length, while the Hudson Line is only quadruple tracked along the shared portion from [[Riverdale (Metro-North station)|Riverdale]] to [[Croton–Harmon (Metro-North station)|Croton–Harmon]] and along the shared track from [[Grand Central Terminal]] to [[Yankees–East 153rd Street station|Yankees–East 153rd Street]]. Amtrak's [[Northeast Corridor]] is quadruple tracked in most portions south of New Haven, but also has a few triple-track segments. The [[Metra Electric District]] and [[South Shore Line]] is quadruple-tracked on most of the main line north of [[Kensington/115th Street station]], with local trains running in the center two tracks, and express trains on the outer two tracks. Running parallel are two additional non-electrified tracks that carry freight rail and Amtrak trains, making the entire right of way a total of six tracks.
+
+The [[Chūō Main Line]] is an example of a modern, heavily utilised urban quadruple track railway.
+
+Quadruple track is used in rapid transit systems as well, including: throughout the New York City Subway, the [[Chicago "L"]]'s [[North Side Main Line (CTA)|North Side Main Line]], [[SEPTA]]'s [[Broad Street Line]] in the United States and on the [[London Underground]] in England.
+
+==Oddities==
+=== Non-parallel double track ===
+The two tracks of a double-track railway do not have to follow the same alignment if the terrain is difficult. At [[Frampton, New South Wales]], Australia, the uphill track follows something of a horseshoe curve at 1 in 75 gradient, while the shorter downhill track follows the original single track at 1 in 40 grades.
+
+A similar arrangement to Frampton could not be adopted between [[Rydal railway station|Rydal]] and [[Sodwalls]] on the [[Main Western railway line]] because the 1 in 75 uphill track is on the wrong side of the 1 in 40 downhill track, so both tracks follow the 1 in 75 grade. Another example is at [[Gunning railway station|Gunning]].
+
+Between [[Junee railway station|Junee]] and [[Marinna, New South Wales]], the two tracks are at different levels, with the original southbound and downhill track following ground level with a steep gradient, while the newer northbound and uphill track has a gentler gradient at the cost of more [[cut and fill]].
+
+At the [[Bethungra Spiral]], the downhill track follows the original short and steep alignment, while the uphill track follows a longer, more easily graded alignment including a [[Spiral (railway)|spiral]].
+
+At [[Saunderton]], in England, what became the London-to-Birmingham main line of the [[Great Western Railway]] in 1909 was initially part of a single-track branch line from [[Maidenhead railway station|Maidenhead]]. Down trains follow the route of the old branch line, while up trains follow a more gently graded new construction through a tunnel. This scheme avoided the cost of a new double-track tunnel.
+
+=== Directional running ===
+Directional running is two separate lines operationally combined to act as a double-track line by converting each line to unidirectional traffic. An example is in central [[Nevada]], where the [[Western Pacific Railroad|Western Pacific]] and [[Southern Pacific Railroad]]s, longtime rivals who each built and operated tracks between [[northern California]] and [[Utah]], agreed to share their lines between meeting points near [[Winnemucca, Nevada|Winnemucca]] and [[Wells, Nevada|Wells]], a distance of approximately {{convert|180|mi|km}}.<ref name=yuccamountain>{{cite web
+|url=http://www.yuccamountain.org/impact_report/section3.htm |publisher=Eureka County – Yucca Mountain Project |title=Eureka County, Yucca Mountain Existing  Transportation Corridor Study |year=2005 |access-date=8 May 2010}}</ref>
+
+Westbound trains from both companies used the Southern Pacific's [[Overland Route (Union Pacific Railroad)|Overland Route]], and eastbound trains used the Western Pacific's [[Feather River Route]] (now called the [[Central Corridor (Union Pacific Railroad)|Central Corridor]]).<ref name=benchmark>{{cite map |publisher=Benchmark Maps |title=Nevada Road and Recreation Atlas |url=http://www.benchmarkmaps.com |edition=2003 |scale=1:250000 |page=41–44 |isbn=0-929591-81-X}}</ref> Crossovers were constructed where the lines ran in close proximity to allow reverse movements. This was necessary as while for most of this run the tracks straddle opposite sides of the [[Humboldt River]], at points the two tracks are several miles apart and some destinations and branch lines can only be accessed from one of the lines. There is a grade separated crossover of the two lines in the shared track area near [[Palisade, Nevada]], which results in trains following [[right hand traffic]] in the eastern half of the shared track area, but [[left hand traffic]] in the western half. The [[Union Pacific Railroad]] has since acquired both of these lines, and continues to operate them as separate lines using directional running. [[Amtrak]] also runs the ''[[California Zephyr]]'' along these routes.<ref>{{cite web |url=http://www.yuccamountain.org/impact_report/section3e.htm |publisher=Eureka County – Yucca Mountain Project
+|title = Eureka County, Yucca Mountain Existing Transportation Corridor Study |year=2005 |access-date=8 May 2010}}</ref>
+
+A similar example exists in the [[Fraser Canyon]] in [[British Columbia]], where [[Canadian National]] and [[Canadian Pacific Kansas City]] each own a single-track line&nbsp;&ndash; often on either side of the river. The companies have a joint arrangement where they share resources and operate the canyon as a double-track line over a {{convert|155|mi|km|adj=mid|distance}} between meeting points near [[Mission, British Columbia|Mission]] and [[Ashcroft, British Columbia|Ashcroft]].<ref>{{cite magazine |url=https://www.freightwaves.com/news/cn-cpr-to-share-u-s-canada-routes |title=CN, CPR to share U.S., Canada routes |date=21 July 2000 |magazine=American Shipper |publisher=FreightWaves Inc}}</ref> The agreement effectively increased capacity through the corridor from 30 trains per day to over 100 trains daily.<ref name="PR200606">{{cite magazine |magazine=Progressive Railroading |issn=0033-0817 |title=Shared interest: Class I collaboration & capacity |url=https://www.progressiverailroading.com/canadian_national/article/Shared-Interest-Class-I-Collaboration-Capacity--31829 |access-date=March 11, 2025 |publication-date=June 2006 |first=Angela |last=Cotey}}</ref>
+
+On the segment of the [[Southern Transcon]] route from [[Chicago]] to [[Southern California]], operated by [[BNSF Railway]], in the center of [[State of Kansas|Kansas]], for many years the system was managed, under the directional traffic system, so that eastbound trains were rerouted at [[Mulvane, Kansas|Mulvane]], south of [[Wichita, Kansas|Wichita]], to run via the Arkansas City Subdivision to [[Newton, Kansas|Newton]], and then via [[La Junta Subdivision|La Junta Sub]] to [[Ellinor, Kansas|Ellinor]] where they rejoined the Transcon, while westbound traffic run on the Transcon (Emporia Sub). When BNSF completed the track doubling in the Emporia Sub between Mulvane and [[Rose Hill, Kansas|Rose Hill]] in 2024, the Transcon began handling traffic in both directions, eliminating the need for directional running via Wichita.<ref>{{Cite web |last=Green |first=Susan |date=November 20, 2024 |title=Twice as nice: BNSF’s Southern Transcon route gets closer to being fully multi-tracked |url=https://www.bnsf.com/news-media/railtalk/service/emporia-sub.html |access-date=February 12, 2026 |website=[[BNSF Railway]] official web|language=en-US}}</ref>
+
+In other cases, where the shared lines already run in close proximity, the two companies may share facilities. In [[Conshohocken, Pennsylvania]], where the former [[Reading Railroad]] and [[Pennsylvania Railroad]] shared lines, the lines even shared overhead electrical wire supports, for a {{Convert|2|mi|km|adj=on}} stretch on the northern bank of the [[Schuylkill River]]. Both lines eventually came under [[Conrail]] ownership in 1976, with the former PRR line being abandoned and now used as a hiking and bicycle path.{{Citation needed|date=January 2025}}
+
+There are about {{convert|7,500|mi|km}} of routes operated directionally in the United States and Canada, with about {{convert|2,000|mi}} of those miles running in [[Texas]].<ref>{{cite magazine |title=Map of the month: Directional running |magazine=[[Trains (magazine)|Trains]] |publication-date=November 2009 |pages=46–47 |id={{ProQuest|206649033}} |issn=0041-0934 |volume=69 |number=11 |last=Richards |first=Curtis W.}}</ref>
+
+An unusual example used to exist on the [[Isle of Wight]], where until 1926 parallel tracks between [[Smallbrook Junction]] and [[Ryde St Johns Road railway station|St John's Road]] existed. The [[Southern Railway (Great Britain)|Southern Railway]] installed the actual junction, but it was only used during heavily trafficked summer months. During the winter, the lines reverted to separate single-track routes.<ref>{{Cite book |first=Brian |last=Hardy |title=Tube Trains on the Isle of Wight |publisher=Capital Transport |date=2003 |location=Harrow Weald |pages=8 |isbn=1-85414-276-3}}</ref>
+
+==Mixing double and single track==
+It may be awkward and confusing to mix double and single track too often because double and single track may use different signalling systems. For example, intermediate mechanical signal boxes on a double-track line can be closed during periods of light traffic, but this cannot be done if there is a single-line section in between. This problem is less serious with electrical signalling such as [[Centralized traffic control]].
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Commons category|Double-track railway lines}}
+
+{{Railway track layouts}}
+
+[[Category:Railway line types]]
