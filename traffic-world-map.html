@@ -716,6 +716,27 @@
     line-height: 1.5;
   }
   .callout strong { color: var(--text); }
+
+  .takeaways-card {
+    background: color-mix(in srgb, var(--rht) 4%, var(--bg-card));
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--rht);
+    border-radius: var(--radius-lg);
+    padding: 18px 22px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  }
+  .takeaways-list {
+    margin: 0;
+    padding: 0 0 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: var(--text-secondary);
+  }
+  .takeaways-list li::marker { color: var(--rht); }
+  .takeaways-list strong { color: var(--text); }
 </style>
 </head>
 <body>
@@ -1004,6 +1025,20 @@
       <span id="tableCount" style="font-size:0.84rem;color:var(--text-secondary);"></span>
     </div>
     <div class="table-wrap"><table id="countryTable"></table></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2><button type="button" class="section-toggle" aria-expanded="true"><span class="section-chevron" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor"><path d="M2.2 3.6h7.6L6 9.2Z"/></svg></span><span>Key takeaways</span></button></h2>
+    <div class="section-body">
+    <div class="takeaways-card">
+      <ul class="takeaways-list">
+        <li><strong>Right-hand roads lead today:</strong> 149 of 209 road-network jurisdictions (71.3%) drive on the right vs. 60 (28.7%) on the left, mostly concentrated in Commonwealth, island, and former British/Japanese-sphere territories.</li>
+        <li><strong>A century-long shift from left to right:</strong> In 1850 left-hand traffic held the majority (110 LHT vs. 99 RHT); since then, 55 jurisdictions switched left-to-right (including Sweden's 1967 <em>Dagen H</em>) while only 5 switched right-to-left.</li>
+        <li><strong>Railways often diverge from roads:</strong> 27 right-hand-road countries — including France, Italy, Switzerland, Belgium, Sweden, China, and Argentina — still run mainline trains on the left, whereas Indonesia is the sole left-hand-road country with right-hand mainline rail (and Austria &amp; Spain remain mixed).</li>
+        <li><strong>Unmapped road networks stay neutral:</strong> Antarctica and the French Southern and Antarctic Lands have no public road networks and appear in neutral slate grey (<code>N/A</code>) alongside jurisdictions without double-track mainline rail.</li>
+      </ul>
+    </div>
     </div>
   </section>
 
