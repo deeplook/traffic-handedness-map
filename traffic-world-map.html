@@ -475,65 +475,26 @@
   }
   .legend-item { display: inline-flex; align-items: center; gap: 7px; }
   .legend-swatch {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 36px;
-    height: 20px;
-    padding: 0 6px;
-    border-radius: 4px;
-    font-family: var(--font-mono);
-    font-size: 0.7rem;
-    font-weight: 700;
-    letter-spacing: 0.03em;
-    line-height: 1;
-    border: 1px solid color-mix(in srgb, var(--country-border) 34%, transparent);
+    display: inline-block;
+    width: 20px;
+    height: 13px;
+    border-radius: 3px;
+    border: 1px solid color-mix(in srgb, var(--country-border) 35%, transparent);
     flex-shrink: 0;
-    user-select: none;
   }
-  .legend-swatch.swatch-rht {
-    background-color: var(--rht);
-    color: #ffffff;
-    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.35);
-  }
-  .legend-swatch.swatch-lht {
-    background-color: var(--lht);
-    color: #111827;
-    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.25);
-  }
-  .legend-swatch.swatch-teal {
-    background-color: var(--teal);
-    color: #ffffff;
-    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.35);
-  }
-  .legend-swatch.swatch-mismatch {
-    background-color: var(--mismatch);
-    color: #ffffff;
-    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.35);
-  }
-  .legend-swatch.swatch-na {
-    background-color: var(--na);
-    color: #ffffff;
-    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.3);
-  }
+  .legend-swatch.swatch-rht { background-color: var(--rht); }
+  .legend-swatch.swatch-lht { background-color: var(--lht); }
+  .legend-swatch.swatch-teal { background-color: var(--teal); }
+  .legend-swatch.swatch-mismatch { background-color: var(--mismatch); }
+  .legend-swatch.swatch-na { background-color: var(--na); }
   .legend-swatch.hatched {
     background-image: repeating-linear-gradient(
       -45deg,
       transparent,
-      transparent 3.5px,
-      color-mix(in srgb, var(--bg) 52%, transparent) 3.5px,
-      color-mix(in srgb, var(--bg) 52%, transparent) 5.5px
+      transparent 3px,
+      color-mix(in srgb, var(--bg) 55%, transparent) 3px,
+      color-mix(in srgb, var(--bg) 55%, transparent) 4.8px
     );
-  }
-  .legend-swatch.hatched.swatch-rht {
-    text-shadow: 0 0 3px rgba(0, 0, 0, 0.85), 0 1px 2px rgba(0, 0, 0, 0.75);
-  }
-  .legend-swatch.hatched.swatch-lht {
-    text-shadow: 0 0 3px var(--lht), 0 0 5px var(--lht), 0 0 2px rgba(255, 255, 255, 0.5);
-  }
-  .legend-swatch.hatched.swatch-teal {
-    text-shadow: 0 0 3px rgba(0, 0, 0, 0.85), 0 1px 2px rgba(0, 0, 0, 0.75);
   }
 
   .map-card {
@@ -1340,11 +1301,9 @@
     return "var(--na)";
   }
 
-  function legendSwatch(label, variant, hatched) {
+  function legendSwatch(variant, hatched) {
     return (
-      '<span class="legend-swatch swatch-' + variant + (hatched ? " hatched" : "") + '" aria-hidden="true">' +
-      label +
-      "</span>"
+      '<span class="legend-swatch swatch-' + variant + (hatched ? " hatched" : "") + '" aria-hidden="true"></span>'
     );
   }
 
@@ -2111,25 +2070,25 @@
     let legHtml = "";
     if (state.layer === "ROADS") {
       legHtml =
-        '<span class="legend-item">' + legendSwatch("RHT", "rht", false) + "Right-hand (" + rhtU + ")</span>" +
-        '<span class="legend-item">' + legendSwatch("RHT", "rht", true) + "Switched L→R (" + rhtS + ")</span>" +
-        '<span class="legend-item">' + legendSwatch("LHT", "lht", false) + "Left-hand (" + lhtU + ")</span>" +
-        '<span class="legend-item">' + legendSwatch("LHT", "lht", true) + "Switched R→L (" + lhtS + ")</span>" +
-        '<span class="legend-item">' + legendSwatch("N/A", "na", false) + "No public roads (" + naTotal + ")</span>";
+        '<span class="legend-item">' + legendSwatch("rht", false) + "Right-hand (" + rhtU + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("rht", true) + "Switched L→R (" + rhtS + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("lht", false) + "Left-hand (" + lhtU + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("lht", true) + "Switched R→L (" + lhtS + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("na", false) + "N/A — no public roads (" + naTotal + ")</span>";
     } else if (state.layer === "RAIL") {
       legHtml =
-        '<span class="legend-item">' + legendSwatch("RHT", "rht", false) + "Right-hand rail (" + railCounts.rht + ")</span>" +
-        '<span class="legend-item">' + legendSwatch("LHT", "lht", false) + "Left-hand rail (" + railCounts.lht + ")</span>" +
-        '<span class="legend-item">' + legendSwatch("MIX", "teal", false) + "Mixed mainline (" + railCounts.mixed + ")</span>" +
-        '<span class="legend-item">' + legendSwatch("N/A", "na", false) + "No mainline / single-track (" + railCounts.none + ")</span>";
+        '<span class="legend-item">' + legendSwatch("rht", false) + "Right-hand rail (" + railCounts.rht + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("lht", false) + "Left-hand rail (" + railCounts.lht + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("teal", false) + "Mixed mainline (" + railCounts.mixed + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("na", false) + "No mainline / single-track (" + railCounts.none + ")</span>";
     } else {
       legHtml =
-        '<span class="legend-item">' + legendSwatch("R/L", "mismatch", false) + "Road R / Rail L (" + railCounts.roadRRailL + ")</span>" +
-        '<span class="legend-item">' + legendSwatch("L/R", "teal", false) + "Road L / Rail R (" + railCounts.roadLRailR + ")</span>" +
-        '<span class="legend-item">' + legendSwatch("RHT", "rht", false) + "Both RHT (" + railCounts.bothRht + ")</span>" +
-        '<span class="legend-item">' + legendSwatch("LHT", "lht", false) + "Both LHT (" + railCounts.bothLht + ")</span>" +
-        '<span class="legend-item">' + legendSwatch("MIX", "teal", true) + "Mixed rail (" + railCounts.mixed + ")</span>" +
-        '<span class="legend-item">' + legendSwatch("N/A", "na", false) + "N/A / No mainline (" + railCounts.none + ")</span>";
+        '<span class="legend-item">' + legendSwatch("mismatch", false) + "Road R / Rail L (" + railCounts.roadRRailL + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("teal", false) + "Road L / Rail R (" + railCounts.roadLRailR + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("rht", false) + "Both RHT (" + railCounts.bothRht + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("lht", false) + "Both LHT (" + railCounts.bothLht + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("teal", false) + "Mixed rail (" + railCounts.mixed + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("na", false) + "N/A / No mainline (" + railCounts.none + ")</span>";
     }
     legHtml +=
       '<span class="legend-item"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" style="flex-shrink:0"><circle cx="7" cy="7" r="4.5" fill="none" stroke="var(--country-border)" stroke-width="1.2"/></svg>Microstates &amp; islands (34)</span>';
