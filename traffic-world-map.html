@@ -22,6 +22,7 @@
     --teal: #0891b2;
     --mismatch: #dc2626;
     --na: #64748b;
+    --country-border: #000000;
     --muted: #9ca3af;
     --dim: #cbd5e1;
     --primary-bg: #111827;
@@ -54,13 +55,13 @@
       --teal: #06b6d4;
       --mismatch: #f87171;
       --na: #6b7280;
+      --country-border: #ffffff;
       --muted: #4b5563;
       --dim: #2a3140;
       --primary-bg: #f3f4f6;
       --primary-text: #111827;
       --metric-tint: 15%;
-      --metric-tint: 15%;
-    --shadow-tip: 0 10px 28px rgba(0, 0, 0, 0.45);
+      --shadow-tip: 0 10px 28px rgba(0, 0, 0, 0.45);
     }
   }
 
@@ -81,6 +82,7 @@
     --teal: #06b6d4;
     --mismatch: #f87171;
     --na: #6b7280;
+    --country-border: #ffffff;
     --muted: #4b5563;
     --dim: #2a3140;
     --primary-bg: #f3f4f6;
@@ -148,7 +150,43 @@
   }
 
   .section { margin-bottom: 36px; }
+  .section.collapsed { margin-bottom: 18px; }
   .section h2 { margin: 0 0 6px; font-size: 1.25rem; letter-spacing: -0.01em; }
+  .section.collapsed h2 { margin-bottom: 0; }
+  .section-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 2px 6px 2px 0;
+    margin: 0;
+    border: none;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    text-align: left;
+    cursor: pointer;
+    border-radius: var(--radius-sm);
+    transition: color 120ms ease;
+  }
+  .section-toggle:hover { color: var(--rht); }
+  .section-toggle:focus-visible {
+    outline: 2px solid var(--rht);
+    outline-offset: 2px;
+  }
+  .section-chevron {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    color: var(--text-secondary);
+    transition: transform 160ms ease, color 120ms ease;
+  }
+  .section-toggle:hover .section-chevron { color: var(--rht); }
+  .section.collapsed .section-chevron { transform: rotate(-90deg); }
+  .section.collapsed > .section-body { display: none; }
   .section p.caption { margin: 0 0 14px; color: var(--text-secondary); font-size: 0.9rem; }
   .prose { margin: 0 0 16px; color: var(--text-secondary); font-size: 0.95rem; max-width: 960px; }
 
@@ -430,12 +468,73 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 14px;
-    margin: 8px 0;
-    font-size: 0.8rem;
+    gap: 10px 16px;
+    margin: 10px 0 12px;
+    font-size: 0.81rem;
     color: var(--text-secondary);
   }
-  .legend-item { display: inline-flex; align-items: center; gap: 6px; }
+  .legend-item { display: inline-flex; align-items: center; gap: 7px; }
+  .legend-swatch {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 36px;
+    height: 20px;
+    padding: 0 6px;
+    border-radius: 4px;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    line-height: 1;
+    border: 1px solid color-mix(in srgb, var(--country-border) 34%, transparent);
+    flex-shrink: 0;
+    user-select: none;
+  }
+  .legend-swatch.swatch-rht {
+    background-color: var(--rht);
+    color: #ffffff;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.35);
+  }
+  .legend-swatch.swatch-lht {
+    background-color: var(--lht);
+    color: #111827;
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.25);
+  }
+  .legend-swatch.swatch-teal {
+    background-color: var(--teal);
+    color: #ffffff;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.35);
+  }
+  .legend-swatch.swatch-mismatch {
+    background-color: var(--mismatch);
+    color: #ffffff;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.35);
+  }
+  .legend-swatch.swatch-na {
+    background-color: var(--na);
+    color: #ffffff;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.3);
+  }
+  .legend-swatch.hatched {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 3.5px,
+      color-mix(in srgb, var(--bg) 52%, transparent) 3.5px,
+      color-mix(in srgb, var(--bg) 52%, transparent) 5.5px
+    );
+  }
+  .legend-swatch.hatched.swatch-rht {
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.85), 0 1px 2px rgba(0, 0, 0, 0.75);
+  }
+  .legend-swatch.hatched.swatch-lht {
+    text-shadow: 0 0 3px var(--lht), 0 0 5px var(--lht), 0 0 2px rgba(255, 255, 255, 0.5);
+  }
+  .legend-swatch.hatched.swatch-teal {
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.85), 0 1px 2px rgba(0, 0, 0, 0.75);
+  }
 
   .map-card {
     background: var(--bg-card);
@@ -459,7 +558,11 @@
     cursor: grab;
   }
   .map-svg.dragging { cursor: grabbing; }
-  .map-country { cursor: pointer; }
+  .map-country {
+    cursor: pointer;
+    vector-effect: non-scaling-stroke;
+    shape-rendering: geometricPrecision;
+  }
   .map-overlay-controls {
     position: absolute;
     right: 10px;
@@ -678,7 +781,8 @@
   </header>
 
   <section class="section">
-    <h2>Global overview</h2>
+    <h2><button type="button" class="section-toggle" aria-expanded="true"><span class="section-chevron" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor"><path d="M2.2 3.6h7.6L6 9.2Z"/></svg></span><span>Global overview</span></button></h2>
+    <div class="section-body">
     <p class="prose">
       In 1850, left-hand road traffic held the global majority across the 209 road-network jurisdictions (110 LHT vs.
       99 RHT, alongside 2 Antarctic territories with no public road network). Over the nineteenth and twentieth
@@ -690,10 +794,12 @@
       the world with left-hand roads and right-hand trains.
     </p>
     <div id="metricsGrid" class="metrics"></div>
+    </div>
   </section>
 
   <section class="section">
-    <h2>Interactive world map</h2>
+    <h2><button type="button" class="section-toggle" aria-expanded="true"><span class="section-chevron" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor"><path d="M2.2 3.6h7.6L6 9.2Z"/></svg></span><span>Interactive world map</span></button></h2>
+    <div class="section-body">
     <p id="mapCaption" class="caption"></p>
 
     <div class="controls-bar">
@@ -783,10 +889,12 @@
       </div>
       <div id="timelineStrip" class="timeline-strip"></div>
     </div>
+    </div>
   </section>
 
   <section class="section">
-    <h2>Why roads switched — and why rail often didn't</h2>
+    <h2><button type="button" class="section-toggle" aria-expanded="true"><span class="section-chevron" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor"><path d="M2.2 3.6h7.6L6 9.2Z"/></svg></span><span>Why roads switched — and why rail often didn't</span></button></h2>
+    <div class="section-body">
     <p class="caption">Historical drivers behind the 60 national road switches and 28 road-vs.-rail mismatches.</p>
     <div class="grid-2">
       <div class="reason-col">
@@ -864,10 +972,12 @@
         </div>
       </div>
     </div>
+    </div>
   </section>
 
   <section class="section">
-    <h2>Beyond land: shipping and airways</h2>
+    <h2><button type="button" class="section-toggle" aria-expanded="true"><span class="section-chevron" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor"><path d="M2.2 3.6h7.6L6 9.2Z"/></svg></span><span>Beyond land: shipping and airways</span></button></h2>
+    <div class="section-body">
     <p class="caption">Unlike roads and railways, international sea lanes and airspace follow unified global right-hand rules.</p>
     <div class="grid-2">
       <div class="reason-col">
@@ -910,29 +1020,35 @@
         </div>
       </div>
     </div>
+    </div>
   </section>
 
   <section class="section">
-    <h2 id="regionalHeading">Regional breakdown</h2>
+    <h2><button type="button" class="section-toggle" aria-expanded="true"><span class="section-chevron" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor"><path d="M2.2 3.6h7.6L6 9.2Z"/></svg></span><span id="regionalHeading">Regional breakdown</span></button></h2>
+    <div class="section-body">
     <p class="caption">Adapts automatically to the active map layer and timeline year.</p>
     <div class="grid-2">
       <div id="regionalBars" class="bars-card"></div>
       <div class="table-wrap"><table id="regionalTable"></table></div>
     </div>
+    </div>
   </section>
 
   <section class="section">
-    <h2 id="tableHeading">Country and territory list</h2>
+    <h2><button type="button" class="section-toggle" aria-expanded="true"><span class="section-chevron" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor"><path d="M2.2 3.6h7.6L6 9.2Z"/></svg></span><span id="tableHeading">Country and territory list</span></button></h2>
+    <div class="section-body">
     <p class="caption">Synced with the active layer, filters, and region selector. Click any column header to sort; search matches country names, switch years, road reasons, and rail notes.</p>
     <div class="search-row">
       <input id="searchInput" class="search-input" type="text" placeholder="Search country, year, road reason, or rail note (e.g. Alsace, Metro, Dutch, Samoa)…" aria-label="Search countries" />
       <span id="tableCount" style="font-size:0.84rem;color:var(--text-secondary);"></span>
     </div>
     <div class="table-wrap"><table id="countryTable"></table></div>
+    </div>
   </section>
 
   <section class="section">
-    <h2>References and data sources</h2>
+    <h2><button type="button" class="section-toggle" aria-expanded="true"><span class="section-chevron" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor"><path d="M2.2 3.6h7.6L6 9.2Z"/></svg></span><span>References and data sources</span></button></h2>
+    <div class="section-body">
     <div class="link-cards">
       <a class="link-card" href="https://en.wikipedia.org/wiki/Left-_and_right-hand_traffic" target="_blank" rel="noopener">
         <div class="link-card-title">Wikipedia — Left- and right-hand traffic (Roads &amp; Rail)</div>
@@ -977,6 +1093,7 @@
       with no railway or only short single-track/industrial spurs are marked "No mainline / single-track", while
       Austria and Spain are marked "Mixed". Multi-switch road timelines (Timor-Leste, Uruguay) flip at each recorded
       year; multi-year transitions (Canada 1920–47, Austria 1921–38) flip at completion with the full span noted.
+    </div>
     </div>
   </section>
 
@@ -1223,14 +1340,11 @@
     return "var(--na)";
   }
 
-  function swatchSvg(colorVar, hatched) {
+  function legendSwatch(label, variant, hatched) {
     return (
-      '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" style="flex-shrink:0;display:block">' +
-      '<rect x="0.5" y="0.5" width="13" height="13" rx="3" fill="' + colorVar + '" stroke="var(--border)" stroke-width="0.75"/>' +
-      (hatched
-        ? '<g stroke="var(--bg)" stroke-width="1.6" stroke-opacity="0.65"><line x1="-2" y1="6" x2="6" y2="-2"/><line x1="0" y1="14" x2="14" y2="0"/><line x1="8" y1="16" x2="16" y2="8"/></g>'
-        : "") +
-      "</svg>"
+      '<span class="legend-swatch swatch-' + variant + (hatched ? " hatched" : "") + '" aria-hidden="true">' +
+      label +
+      "</span>"
     );
   }
 
@@ -1283,6 +1397,8 @@
     if (c.kind === "poly") {
       const p = document.createElementNS(SVG_NS, "path");
       p.setAttribute("stroke-linejoin", "round");
+      p.setAttribute("stroke-linecap", "round");
+      p.setAttribute("vector-effect", "non-scaling-stroke");
       p.setAttribute("class", "map-country");
       p.dataset.id = c.id;
       polyLayer.appendChild(p);
@@ -1294,13 +1410,15 @@
 
       const ring = document.createElementNS(SVG_NS, "circle");
       ring.setAttribute("fill", "none");
-      ring.setAttribute("stroke", "var(--text)");
+      ring.setAttribute("stroke", "var(--country-border)");
+      ring.setAttribute("vector-effect", "non-scaling-stroke");
       ring.style.display = "none";
 
       const hit = document.createElementNS(SVG_NS, "circle");
       hit.setAttribute("fill", "transparent");
 
       const dot = document.createElementNS(SVG_NS, "circle");
+      dot.setAttribute("vector-effect", "non-scaling-stroke");
 
       g.appendChild(ring);
       g.appendChild(hit);
@@ -1446,36 +1564,45 @@
   }
 
   function styleMapFeatures(strokeScale) {
+    const raisedPolys = [];
     currentEvaluated.forEach(function (c) {
       const isMatch = currentMatchingIds.has(c.id);
       const isHover = state.hoveredId === c.id;
       const isPin = state.pinnedId === c.id;
       const hlNow = state.layer === "ROADS" ? c.switchingNow : state.layer === "RAIL" ? c.railSwitchingNow : (c.switchingNow || c.railSwitchingNow);
       const fill = isMatch ? getCountryFill(c) : "var(--dim)";
-      const stroke = (hlNow || isHover || isPin) ? "var(--text)" : "var(--bg)";
+      const stroke = "var(--country-border)";
+      const strokeOpacity = (hlNow || isHover || isPin || isMatch) ? "1" : "0.35";
 
       if (c.kind === "poly") {
         const node = pathNodes.get(c.id);
         node.setAttribute("fill", fill);
-        node.setAttribute("fill-opacity", isMatch ? (isHover || isPin || hlNow ? "1" : "0.92") : "0.22");
+        node.setAttribute("fill-opacity", isMatch ? (isHover || isPin || hlNow ? "1" : "0.94") : "0.22");
         node.setAttribute("stroke", stroke);
-        const baseSw = hlNow ? 2.1 : (isHover || isPin ? 1.4 : 0.55);
-        node.setAttribute("stroke-width", (baseSw / strokeScale).toFixed(3));
+        node.setAttribute("stroke-opacity", strokeOpacity);
+        const baseSw = hlNow ? 2.1 : (isHover || isPin ? 1.7 : 0.6);
+        node.setAttribute("stroke-width", baseSw.toFixed(2));
+        if (hlNow || isHover || isPin) raisedPolys.push(node);
       } else {
         const entry = pointNodes.get(c.id);
         const hitR = (7.5 / strokeScale).toFixed(2);
         const dotR = ((isHover || isPin ? 4.8 : 3.8) / strokeScale).toFixed(2);
-        const baseSw = hlNow ? 2.0 : (isHover || isPin ? 1.6 : 1.0);
+        const baseSw = hlNow ? 2.0 : (isHover || isPin ? 1.6 : 0.85);
         entry.ring.style.display = (hlNow && isMatch) ? "inline" : "none";
         entry.ring.setAttribute("r", hitR);
-        entry.ring.setAttribute("stroke-width", (1.6 / strokeScale).toFixed(3));
+        entry.ring.setAttribute("stroke", stroke);
+        entry.ring.setAttribute("stroke-width", "1.6");
         entry.hit.setAttribute("r", hitR);
         entry.dot.setAttribute("r", dotR);
         entry.dot.setAttribute("fill", fill);
         entry.dot.setAttribute("fill-opacity", isMatch ? "1" : "0.22");
         entry.dot.setAttribute("stroke", stroke);
-        entry.dot.setAttribute("stroke-width", (baseSw / strokeScale).toFixed(3));
+        entry.dot.setAttribute("stroke-opacity", strokeOpacity);
+        entry.dot.setAttribute("stroke-width", baseSw.toFixed(2));
       }
+    });
+    raisedPolys.forEach(function (node) {
+      polyLayer.appendChild(node);
     });
   }
 
@@ -1984,28 +2111,28 @@
     let legHtml = "";
     if (state.layer === "ROADS") {
       legHtml =
-        '<span class="legend-item">' + swatchSvg("var(--rht)", false) + "Right-hand (" + rhtU + ")</span>" +
-        '<span class="legend-item">' + swatchSvg("var(--rht)", true) + "Right-hand, switched L→R (" + rhtS + ")</span>" +
-        '<span class="legend-item">' + swatchSvg("var(--lht)", false) + "Left-hand (" + lhtU + ")</span>" +
-        '<span class="legend-item">' + swatchSvg("var(--lht)", true) + "Left-hand, switched R→L (" + lhtS + ")</span>" +
-        '<span class="legend-item">' + swatchSvg("var(--na)", false) + "N/A — no public roads (" + naTotal + ")</span>";
+        '<span class="legend-item">' + legendSwatch("RHT", "rht", false) + "Right-hand (" + rhtU + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("RHT", "rht", true) + "Switched L→R (" + rhtS + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("LHT", "lht", false) + "Left-hand (" + lhtU + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("LHT", "lht", true) + "Switched R→L (" + lhtS + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("N/A", "na", false) + "No public roads (" + naTotal + ")</span>";
     } else if (state.layer === "RAIL") {
       legHtml =
-        '<span class="legend-item">' + swatchSvg("var(--rht)", false) + "Right-hand rail (" + railCounts.rht + ")</span>" +
-        '<span class="legend-item">' + swatchSvg("var(--lht)", false) + "Left-hand rail (" + railCounts.lht + ")</span>" +
-        '<span class="legend-item">' + swatchSvg("var(--teal)", false) + "Mixed mainline (" + railCounts.mixed + ")</span>" +
-        '<span class="legend-item">' + swatchSvg("var(--na)", false) + "No mainline / single-track (" + railCounts.none + ")</span>";
+        '<span class="legend-item">' + legendSwatch("RHT", "rht", false) + "Right-hand rail (" + railCounts.rht + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("LHT", "lht", false) + "Left-hand rail (" + railCounts.lht + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("MIX", "teal", false) + "Mixed mainline (" + railCounts.mixed + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("N/A", "na", false) + "No mainline / single-track (" + railCounts.none + ")</span>";
     } else {
       legHtml =
-        '<span class="legend-item">' + swatchSvg("var(--mismatch)", false) + "Mismatch: Road R / Rail L (" + railCounts.roadRRailL + ")</span>" +
-        '<span class="legend-item">' + swatchSvg("var(--teal)", false) + "Mismatch: Road L / Rail R (" + railCounts.roadLRailR + ")</span>" +
-        '<span class="legend-item">' + swatchSvg("var(--rht)", false) + "Match: Both RHT (" + railCounts.bothRht + ")</span>" +
-        '<span class="legend-item">' + swatchSvg("var(--lht)", false) + "Match: Both LHT (" + railCounts.bothLht + ")</span>" +
-        '<span class="legend-item">' + swatchSvg("var(--teal)", true) + "Mixed rail (" + railCounts.mixed + ")</span>" +
-        '<span class="legend-item">' + swatchSvg("var(--na)", false) + "N/A / No mainline (" + railCounts.none + ")</span>";
+        '<span class="legend-item">' + legendSwatch("R/L", "mismatch", false) + "Road R / Rail L (" + railCounts.roadRRailL + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("L/R", "teal", false) + "Road L / Rail R (" + railCounts.roadLRailR + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("RHT", "rht", false) + "Both RHT (" + railCounts.bothRht + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("LHT", "lht", false) + "Both LHT (" + railCounts.bothLht + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("MIX", "teal", true) + "Mixed rail (" + railCounts.mixed + ")</span>" +
+        '<span class="legend-item">' + legendSwatch("N/A", "na", false) + "N/A / No mainline (" + railCounts.none + ")</span>";
     }
     legHtml +=
-      '<span class="legend-item"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="4" fill="none" stroke="var(--text-secondary)" stroke-width="1.3"/></svg>Circular dots = microstates &amp; islands (34)</span>';
+      '<span class="legend-item"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" style="flex-shrink:0"><circle cx="7" cy="7" r="4.5" fill="none" stroke="var(--country-border)" stroke-width="1.2"/></svg>Microstates &amp; islands (34)</span>';
     legendBar.innerHTML = legHtml;
 
     // Project & style map + detail bar
@@ -2261,6 +2388,15 @@
       });
     });
   }
+
+  document.querySelectorAll(".section-toggle").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      const sec = btn.closest(".section");
+      if (!sec) return;
+      const collapsed = sec.classList.toggle("collapsed");
+      btn.setAttribute("aria-expanded", collapsed ? "false" : "true");
+    });
+  });
 
   render();
 })();
