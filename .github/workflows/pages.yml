@@ -1,0 +1,84 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build map data and standalone HTML
+        run: |
+          python3 -W error prepare_map_data.py
+          python3 -W error build_standalone_html.py
+
+      - name: Verify standalone HTML
+        run: |
+          python3 - <<'PY'
+          import re, subprocess, tempfile
+          from pathlib import Path
+
+          html = Path("traffic-world-map.html").read_text(encoding="utf-8")
+          assert not re.search(r"<script\b[^>]*\bsrc=", html, re.I), "Found external <script src>"
+          assert not re.search(r"\bfetch\s*\(", html), "Found external fetch() call"
+
+          scripts = re.findall(r"<script\b[^>]*>([\s\S]*?)</script>", html, re.I)
+          assert scripts, "No inline <script> blocks found"
+          for i, code in enumerate(scripts, 1):
+              with tempfile.NamedTemporaryFile("w", suffix=".js", encoding="utf-8") as f:
+                  f.write(code)
+                  f.flush()
+                  subprocess.run(["node", "--check", f.name], check=True)
+          print(f"Verified {len(scripts)} inline script block(s) and zero external script/fetch calls.")
+          PY
+
+      - name: Stage GitHub Pages artifact
+        run: |
+          mkdir -p _site
+          cp traffic-world-map.html _site/index.html
+          touch _site/.nojekyll
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
