@@ -30,6 +30,7 @@
     --radius-md: 10px;
     --radius-lg: 14px;
     --radius-xl: 16px;
+    --metric-tint: 10%;
     --shadow-tip: 0 8px 24px rgba(15, 23, 42, 0.14);
     --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -57,7 +58,9 @@
       --dim: #2a3140;
       --primary-bg: #f3f4f6;
       --primary-text: #111827;
-      --shadow-tip: 0 10px 28px rgba(0, 0, 0, 0.45);
+      --metric-tint: 15%;
+      --metric-tint: 15%;
+    --shadow-tip: 0 10px 28px rgba(0, 0, 0, 0.45);
     }
   }
 
@@ -155,70 +158,110 @@
     font-weight: 500;
     border-radius: var(--radius-sm);
     cursor: pointer;
-    transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
+    transition: background 120ms ease, border-color 120ms ease, color 120ms ease, box-shadow 120ms ease, transform 100ms ease;
   }
   .btn {
-    border: 1px solid var(--border);
+    border: 1px solid color-mix(in srgb, var(--border) 82%, var(--text-tertiary));
     background: var(--bg-card);
     color: var(--text);
-    padding: 6px 11px;
+    padding: 6px 12px;
     display: inline-flex;
     align-items: center;
     gap: 6px;
     white-space: nowrap;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
   }
-  .btn:hover { background: var(--bg-hover); }
+  .btn:hover {
+    background: var(--bg-hover);
+    border-color: color-mix(in srgb, var(--rht) 58%, var(--border));
+    box-shadow: 0 2px 5px rgba(15, 23, 42, 0.12);
+  }
+  .btn:active { transform: translateY(0.5px); }
   .btn.primary {
-    background: var(--primary-bg);
-    color: var(--primary-text);
-    border-color: var(--primary-bg);
+    background: var(--rht);
+    color: #ffffff;
+    border-color: var(--rht);
+    font-weight: 600;
+    box-shadow: 0 2px 6px color-mix(in srgb, var(--rht) 32%, transparent);
   }
-  .btn.primary:hover { opacity: 0.9; }
+  .btn.primary:hover {
+    background: color-mix(in srgb, var(--rht) 88%, #000000);
+    border-color: color-mix(in srgb, var(--rht) 88%, #000000);
+    color: #ffffff;
+  }
   .btn.quiet {
-    background: transparent;
-    border-color: transparent;
-    color: var(--text-secondary);
-    padding: 6px 9px;
+    background: color-mix(in srgb, var(--bg-card) 82%, var(--bg-subtle));
+    border-color: var(--border);
+    color: var(--text);
+    padding: 5px 10px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
   }
-  .btn.quiet:hover { background: var(--bg-hover); color: var(--text); }
+  .btn.quiet:hover {
+    background: var(--bg-card);
+    border-color: color-mix(in srgb, var(--rht) 55%, var(--border));
+    color: var(--text);
+    box-shadow: 0 2px 4px rgba(15, 23, 42, 0.10);
+  }
   .btn.icon-btn {
-    padding: 5px 9px;
+    padding: 5px 10px;
     font-family: var(--font-mono);
     font-size: 0.92rem;
+    font-weight: 600;
     line-height: 1.1;
   }
 
   .segmented {
     display: inline-flex;
     flex-wrap: wrap;
-    gap: 4px;
-    background: var(--bg-subtle);
-    border: 1px solid var(--border-subtle);
+    gap: 5px;
+    background: color-mix(in srgb, var(--bg-subtle) 82%, var(--border-subtle));
+    border: 1px solid var(--border);
     padding: 4px;
     border-radius: var(--radius-md);
+    box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.05);
   }
   .segmented button {
-    border: none;
-    background: transparent;
-    color: var(--text-secondary);
-    padding: 6px 11px;
+    border: 1px solid color-mix(in srgb, var(--border) 68%, transparent);
+    background: color-mix(in srgb, var(--bg-card) 74%, transparent);
+    color: var(--text);
+    font-weight: 500;
+    padding: 6px 12px;
     border-radius: 7px;
     display: inline-flex;
     align-items: center;
     gap: 6px;
   }
-  .segmented button:hover { color: var(--text); }
-  .segmented button.active {
+  .segmented button:hover {
     background: var(--bg-card);
+    border-color: color-mix(in srgb, var(--rht) 55%, var(--border));
     color: var(--text);
-    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.10);
+  }
+  .segmented button:active { transform: translateY(0.5px); }
+  .segmented button.active {
+    background: var(--rht);
+    color: #ffffff;
+    border-color: var(--rht);
+    font-weight: 600;
+    box-shadow: 0 2px 6px color-mix(in srgb, var(--rht) 35%, transparent);
+  }
+  .segmented button.active:hover {
+    background: color-mix(in srgb, var(--rht) 90%, #000000);
+    border-color: color-mix(in srgb, var(--rht) 90%, #000000);
+    color: #ffffff;
   }
   .segmented .count {
     font-family: var(--font-mono);
-    font-size: 0.78rem;
-    color: var(--text-tertiary);
+    font-size: 0.76rem;
+    color: var(--text-secondary);
+    background: color-mix(in srgb, var(--bg-subtle) 85%, var(--border));
+    padding: 1px 6px;
+    border-radius: 999px;
   }
-  .segmented button.active .count { color: var(--text-secondary); }
+  .segmented button.active .count {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.22);
+  }
 
   .metrics {
     display: grid;
@@ -229,10 +272,78 @@
     .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
   .metric-card {
+    position: relative;
+    overflow: hidden;
     background: var(--bg-card);
     border: 1px solid var(--border);
     border-radius: var(--radius-lg);
-    padding: 14px 16px;
+    padding: 17px 16px 14px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  }
+  .metric-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--metric-bar, var(--border));
+  }
+  .metric-card--rht {
+    --metric-accent: var(--rht);
+    --metric-bar: var(--rht);
+    background: color-mix(in srgb, var(--rht) var(--metric-tint), var(--bg-card));
+    border-color: color-mix(in srgb, var(--rht) 38%, var(--border));
+  }
+  .metric-card--lht {
+    --metric-accent: var(--lht);
+    --metric-bar: var(--lht);
+    background: color-mix(in srgb, var(--lht) var(--metric-tint), var(--bg-card));
+    border-color: color-mix(in srgb, var(--lht) 40%, var(--border));
+  }
+  .metric-card--teal {
+    --metric-accent: var(--teal);
+    --metric-bar: var(--teal);
+    background: color-mix(in srgb, var(--teal) var(--metric-tint), var(--bg-card));
+    border-color: color-mix(in srgb, var(--teal) 38%, var(--border));
+  }
+  .metric-card--na {
+    --metric-accent: var(--na);
+    --metric-bar: var(--na);
+    background: color-mix(in srgb, var(--na) var(--metric-tint), var(--bg-card));
+    border-color: color-mix(in srgb, var(--na) 40%, var(--border));
+  }
+  .metric-card--mismatch {
+    --metric-accent: var(--mismatch);
+    --metric-bar: linear-gradient(90deg, var(--mismatch) 0% 82%, var(--teal) 82% 100%);
+    background: color-mix(in srgb, var(--mismatch) var(--metric-tint), var(--bg-card));
+    border-color: color-mix(in srgb, var(--mismatch) 38%, var(--border));
+  }
+  .metric-card--switched {
+    --metric-bar: repeating-linear-gradient(
+      45deg,
+      var(--rht) 0 5px,
+      color-mix(in srgb, var(--bg) 55%, transparent) 5px 7px,
+      var(--lht) 7px 12px,
+      color-mix(in srgb, var(--bg) 55%, transparent) 12px 14px
+    );
+    background: repeating-linear-gradient(
+      45deg,
+      color-mix(in srgb, var(--rht) var(--metric-tint), var(--bg-card)) 0 9px,
+      color-mix(in srgb, var(--bg-card) 96%, var(--rht)) 9px 12px,
+      color-mix(in srgb, var(--lht) var(--metric-tint), var(--bg-card)) 12px 21px,
+      color-mix(in srgb, var(--bg-card) 96%, var(--lht)) 21px 24px
+    );
+    border-color: color-mix(in srgb, var(--rht) 28%, color-mix(in srgb, var(--lht) 28%, var(--border)));
+  }
+  .metric-card--all {
+    --metric-bar: linear-gradient(90deg, var(--rht) 0% 70.6%, var(--lht) 70.6% 99.1%, var(--na) 99.1% 100%);
+    background: linear-gradient(
+      155deg,
+      color-mix(in srgb, var(--ocean-center) 72%, var(--bg-card)),
+      color-mix(in srgb, var(--ocean-edge) 52%, var(--bg-card))
+    );
+    border-color: color-mix(in srgb, var(--na) 38%, var(--border));
   }
   .metric-val {
     font-size: 1.65rem;
@@ -240,8 +351,18 @@
     letter-spacing: -0.02em;
     line-height: 1.15;
     font-variant-numeric: tabular-nums;
+    color: var(--text);
   }
-  .metric-label { font-size: 0.84rem; font-weight: 500; color: var(--text); margin-top: 4px; }
+  .metric-card--rht .metric-val,
+  .metric-card--lht .metric-val,
+  .metric-card--teal .metric-val,
+  .metric-card--mismatch .metric-val {
+    color: color-mix(in srgb, var(--metric-accent) 78%, var(--text));
+  }
+  .metric-card--na .metric-val {
+    color: color-mix(in srgb, var(--na) 45%, var(--text));
+  }
+  .metric-label { font-size: 0.84rem; font-weight: 600; color: var(--text); margin-top: 4px; }
   .metric-detail { font-size: 0.78rem; color: var(--text-secondary); margin-top: 2px; }
 
   .controls-bar {
@@ -263,9 +384,16 @@
     font-size: 0.85rem;
     background: var(--bg-card);
     color: var(--text);
-    border: 1px solid var(--border);
+    border: 1px solid color-mix(in srgb, var(--border) 82%, var(--text-tertiary));
     border-radius: var(--radius-sm);
     padding: 6px 10px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+    transition: border-color 120ms ease, box-shadow 120ms ease;
+  }
+  select { cursor: pointer; }
+  select:hover {
+    border-color: color-mix(in srgb, var(--rht) 55%, var(--border));
+    box-shadow: 0 2px 4px rgba(15, 23, 42, 0.10);
   }
   select:focus, input[type="text"]:focus {
     outline: 2px solid var(--rht);
@@ -337,8 +465,13 @@
     right: 10px;
     bottom: 10px;
     display: flex;
-    gap: 4px;
+    gap: 5px;
     z-index: 5;
+  }
+  .map-overlay-controls .btn {
+    background: color-mix(in srgb, var(--bg-card) 94%, transparent);
+    backdrop-filter: blur(4px);
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.16);
   }
   .map-hint {
     position: absolute;
@@ -472,18 +605,41 @@
     margin-bottom: 14px;
   }
   .link-card {
+    position: relative;
     display: block;
     text-decoration: none;
-    background: var(--bg-card);
-    border: 1px solid var(--border);
+    background: color-mix(in srgb, var(--bg-subtle) 55%, var(--bg-card));
+    border: 1px solid color-mix(in srgb, var(--border) 88%, var(--text-tertiary));
+    border-left: 3px solid color-mix(in srgb, var(--na) 45%, var(--border));
     border-radius: var(--radius-md);
-    padding: 12px 14px;
+    padding: 12px 32px 12px 14px;
     color: var(--text);
-    transition: border-color 120ms ease, background 120ms ease;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+    transition: border-color 140ms ease, background 140ms ease, box-shadow 140ms ease, transform 140ms ease;
   }
-  .link-card:hover { border-color: var(--rht); background: var(--bg-subtle); }
-  .link-card-title { font-weight: 600; font-size: 0.88rem; margin-bottom: 2px; }
-  .link-card-site { font-size: 0.78rem; color: var(--text-tertiary); font-family: var(--font-mono); }
+  .link-card::after {
+    content: "\2197";
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    font-size: 0.85rem;
+    line-height: 1;
+    color: var(--text-tertiary);
+    transition: color 140ms ease, transform 140ms ease;
+  }
+  .link-card:hover {
+    border-color: color-mix(in srgb, var(--rht) 55%, var(--border));
+    border-left-color: var(--rht);
+    background: color-mix(in srgb, var(--rht) 5%, var(--bg-card));
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.10);
+    transform: translateY(-1px);
+  }
+  .link-card:hover::after {
+    color: var(--rht);
+    transform: translate(1px, -1px);
+  }
+  .link-card-title { font-weight: 600; font-size: 0.88rem; margin-bottom: 3px; line-height: 1.35; }
+  .link-card-site { font-size: 0.78rem; color: var(--text-secondary); font-family: var(--font-mono); }
 
   .callout {
     background: var(--bg-subtle);
@@ -1690,29 +1846,39 @@
     // Metrics
     let metrics = [];
     if (state.layer === "ROADS") {
+      const totalAll = Math.max(1, COUNTRIES.length);
+      const rhtStop = ((rhtTotal / totalAll) * 100).toFixed(2);
+      const lhtStop = (((rhtTotal + lhtTotal) / totalAll) * 100).toFixed(2);
+      const allBar = "--metric-bar: linear-gradient(90deg, var(--rht) 0% " + rhtStop + "%, var(--lht) " + rhtStop + "% " + lhtStop + "%, var(--na) " + lhtStop + "% 100%);";
       metrics = [
-        { v: rhtTotal, l: "Right-hand roads (" + state.year + ")", d: rhtPct + "% · " + rhtU + " unchanged, " + rhtS + " switched L→R" },
-        { v: lhtTotal, l: "Left-hand roads (" + state.year + ")", d: lhtPct + "% · " + lhtU + " unchanged, " + lhtS + " switched R→L" },
-        { v: swTotal, l: "Switched roads by " + state.year, d: rhtS + " L→R · " + lhtS + " R→L" },
-        { v: COUNTRIES.length, l: "Mapped jurisdictions", d: "177 polygons · 34 markers · " + naTotal + " N/A (grey)" }
+        { v: rhtTotal, l: "Right-hand roads (" + state.year + ")", d: rhtPct + "% · " + rhtU + " unchanged, " + rhtS + " switched L→R", cls: "metric-card--rht" },
+        { v: lhtTotal, l: "Left-hand roads (" + state.year + ")", d: lhtPct + "% · " + lhtU + " unchanged, " + lhtS + " switched R→L", cls: "metric-card--lht" },
+        { v: swTotal, l: "Switched roads by " + state.year, d: rhtS + " L→R · " + lhtS + " R→L", cls: "metric-card--switched" },
+        { v: COUNTRIES.length, l: "Mapped jurisdictions", d: "177 polygons · 34 markers · " + naTotal + " N/A (grey)", cls: "metric-card--all", style: allBar }
       ];
     } else if (state.layer === "RAIL") {
       metrics = [
-        { v: railCounts.rht, l: "Right-hand rail (" + state.year + ")", d: ((railCounts.rht / railCounts.total) * 100).toFixed(1) + "% · " + railCounts.railSwitched + " switched by " + state.year },
-        { v: railCounts.lht, l: "Left-hand rail (" + state.year + ")", d: ((railCounts.lht / railCounts.total) * 100).toFixed(1) + "% of " + railCounts.total + " mapped" },
-        { v: railCounts.mixed, l: "Mixed mainline rail", d: "Austria & Spain (regional splits)" },
-        { v: railCounts.none, l: "No mainline / single-track", d: "No railway or single-track / urban-only" }
+        { v: railCounts.rht, l: "Right-hand rail (" + state.year + ")", d: ((railCounts.rht / railCounts.total) * 100).toFixed(1) + "% · " + railCounts.railSwitched + " switched by " + state.year, cls: "metric-card--rht" },
+        { v: railCounts.lht, l: "Left-hand rail (" + state.year + ")", d: ((railCounts.lht / railCounts.total) * 100).toFixed(1) + "% of " + railCounts.total + " mapped", cls: "metric-card--lht" },
+        { v: railCounts.mixed, l: "Mixed mainline rail", d: "Austria & Spain (regional splits)", cls: "metric-card--teal" },
+        { v: railCounts.none, l: "No mainline / single-track", d: "No railway or single-track / urban-only", cls: "metric-card--na" }
       ];
     } else {
+      const mmSplit = railCounts.mismatchTotal > 0 && railCounts.roadLRailR > 0
+        ? Math.min(88, Math.max(12, (railCounts.roadRRailL / railCounts.mismatchTotal) * 100)).toFixed(1)
+        : "100";
+      const mmBar = "--metric-bar: linear-gradient(90deg, var(--mismatch) 0% " + mmSplit + "%, var(--teal) " + mmSplit + "% 100%);";
       metrics = [
-        { v: railCounts.mismatchTotal, l: "Mismatches in " + state.year, d: railCounts.roadRRailL + " Road R / Rail L · " + railCounts.roadLRailR + " Road L / Rail R" },
-        { v: railCounts.bothRht, l: "Both Right-hand (" + state.year + ")", d: "Roads and mainline rail align on right" },
-        { v: railCounts.bothLht, l: "Both Left-hand (" + state.year + ")", d: "Roads and mainline rail align on left" },
-        { v: railCounts.otherTotal, l: "Mixed or no mainline", d: railCounts.mixed + " mixed · " + railCounts.none + " no mainline rail" }
+        { v: railCounts.mismatchTotal, l: "Mismatches in " + state.year, d: railCounts.roadRRailL + " Road R / Rail L · " + railCounts.roadLRailR + " Road L / Rail R", cls: "metric-card--mismatch", style: mmBar },
+        { v: railCounts.bothRht, l: "Both Right-hand (" + state.year + ")", d: "Roads and mainline rail align on right", cls: "metric-card--rht" },
+        { v: railCounts.bothLht, l: "Both Left-hand (" + state.year + ")", d: "Roads and mainline rail align on left", cls: "metric-card--lht" },
+        { v: railCounts.otherTotal, l: "Mixed or no mainline", d: railCounts.mixed + " mixed · " + railCounts.none + " no mainline rail", cls: "metric-card--na" }
       ];
     }
     metricsGrid.innerHTML = metrics.map(function (m) {
-      return '<div class="metric-card"><div class="metric-val">' + esc(m.v) + '</div><div class="metric-label">' + esc(m.l) + '</div><div class="metric-detail">' + esc(m.d) + "</div></div>";
+      const cls = "metric-card" + (m.cls ? " " + m.cls : "");
+      const styleAttr = m.style ? ' style="' + m.style + '"' : "";
+      return '<div class="' + cls + '"' + styleAttr + '><div class="metric-val">' + esc(m.v) + '</div><div class="metric-label">' + esc(m.l) + '</div><div class="metric-detail">' + esc(m.d) + "</div></div>";
     }).join("");
 
     mapCaption.textContent =
