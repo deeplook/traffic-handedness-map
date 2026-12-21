@@ -1,0 +1,1060 @@
+{{Short description|none}}
+{{Use dmy dates|date=April 2021}}
+
+This is a sortable '''list of countries by rail transport network size''' based on length of rail lines.<ref>{{cite web|publisher=[[International Union of Railways]]|url=http://railisa.tsf.it/railisa/|title=Railway data|access-date=1 November 2023|archive-date=29 September 2007|archive-url=https://web.archive.org/web/20070929012748/http://railisa.tsf.it/railisa/|url-status=dead}}</ref> For the purposes of this page, [[Rail transport|railway]] has been defined as a fixed route laid with [[Railway track|rails]] along which [[wagon]]s can be transported. Wagons may be powered by various means and may be used to transport people or goods.
+
+Temporary lines laid for specific purposes are not considered unless specified. Countries include the nations listed in the [[List of sovereign states]] along with reference [[ISO 3166]] codes which list [[ISO 3166-1 numeric]] three-digit country codes which are maintained by the [[United Nations Statistics Division]].
+
+== Countries with largest railway networks ==
+{{Pie chart
+| radius = 120
+| legend = true
+| thumb = left
+| caption = Operational length in km:
+| value1 = 220044
+| color1 = #002B7F
+| label1 = United States:
+| value2 = 165000
+| color2 = #EE1C25
+| label2 = China:
+| value3 = 105000
+| color3 = #A52A2A
+| label3 = Russia:
+| value4 = 70117
+| color4 = #FF681A
+| label4 = India:
+| value5 = 49422
+| color5 = #D52B1E
+| label5 = Canada:
+| value6 = 33351
+| color6 = #000000
+| label6 = Germany:
+| value7 = 32924
+| color7 = #FFC700
+| label7 = Australia:
+| value8 = 29817
+| color8 = #009440
+| label8 = Brazil:
+| value9 = 27483
+| color9 = #002654
+| label9 = France:
+| value10 = 27311
+| color10 = #FFFFFF
+| label10 = Japan:
+| value11 = 24567
+| color11 = #808000
+| label11 = Italy:
+| value12 = 23389
+| color12 = #04858A
+| label12 = Mexico:
+| value13 = 20953
+| color13 = #C38D15
+| label13 = South Africa:
+| value14 = 19787
+| color14 = #74ACDF
+| label14 = Ukraine:
+| value15 = 19663
+| color15 = #484785
+| label15 = Poland:
+| value16 = 405791
+| color16 = #B8B8B8
+| label16 = Others:
+}}
+{{clear}}
+{{static row numbers}}
+{{table alignment}}
+{| class="wikitable sortable static-row-numbers col3right col4right col5right col6right col7right" style="font-size:95%"
+! rowspan="2" | Country/Territory
+! colspan="2" | Length (km)
+! rowspan="2" |% of the total<br />electrified
+! colspan="2" | (per route km)
+! rowspan="2" data-sort-type="number" width=120| Historical peak<br />length (km)
+! rowspan="2" width="250" |Nationalized or private{{efn|This refers to both track ownership and train operation}}
+! rowspan="2" | Data year
+! rowspan="2" width="90" class="unsortable" |References
+! rowspan="2" |[[ISO 3166-1 numeric|ISO 3166-1]]
+|-
+! data-sort-type="number" | Total
+! data-sort-type="number" | Electrified
+! data-sort-type="number" | Area (km<sup>2</sup>)
+! data-sort-type="number" | Population
+|-
+| style="text-align:left;" | {{flag+link|Rail transportation in|United States}}|| style="text-align:left;" | 220,044 || 2,150{{Efn|This figure is the sum of the electrified lengths of the following railways: [[Amtrak]] (735 km),<ref name=JWR>{{Cite book |last1=Singh |first1=Ankush |title=[[Jane's World Railways]] 2019-2020 |last2=Kumari |first2=Anjali |publisher=[[Janes Information Services|Jane's]] |year=2019 |isbn=9780710633309 |pages=410–454}}</ref> [[Deseret Power Railway]] (53 km),<ref>{{Cite report |url=https://shrp2.transportation.org/Documents/RailroadCoordination_MOI.pdf |title=Railroad Coordination Manual of Instruction |date=May 2015 |page=102 |author-link=Utah Department of Transportation |access-date=27 January 2024}}</ref> [[Iowa Traction Railway]] (9 km),<ref>{{Cite web |title=Iowa Traction Railway Company |url=https://www.american-rails.com/iatr.html |access-date=2024-01-27 |website=American-Rails.com}}</ref> [[Long Island Rail Road]] (237 km),<ref name="JWR" /> [[Metra]] (99 km),<ref name="JWR" /> [[Metro-North Railroad]] (255 km),<ref name="JWR" /> [[NJ Transit Rail Operations]] (159 km),<ref name="JWR" /> [[SEPTA Regional Rail]] (277 km)<ref>{{Cite report |url=http://www.septa.org/strategic-plan/reports/opfacts.pdf |title=SEPTA Operating Facts: Fiscal Year 2015 |date=2015 |access-date=27 January 2024 |archive-url=https://web.archive.org/web/20151007172137/http://www.septa.org/strategic-plan/reports/opfacts.pdf |archive-date=7 October 2015 |url-status=dead}}</ref> and [[Caltrain]] (82 km).}}
+| 0.97% || 44.69 || 1,522
+| 428,180 (1917)|| Track ownership and freight mostly private, passenger mostly public
+| 2019 ||<ref>{{Cite report |url=https://rosap.ntl.bts.gov/view/dot/72943 |title=Transportation Statistics Annual Report 2023 |date=2023 |page=40 |author-link=Bureau of Transportation Statistics |access-date=27 January 2024}}</ref><ref>{{Cite book |last1=Whitaker |first1=Joseph |url=https://babel.hathitrust.org/cgi/pt?id=mdp.39015065137195&seq=780 |title=Whitaker's Almakack 1928 |date=1927 |pages=730 |access-date=2024-04-04}}</ref>
+|840
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|China}}|| 165,000 || 122,000
+| 74.40%|| 60.61 || 8,865
+| 165,000 (2025)|| Nationalized, with a number of industrial lines owned by private companies || 2025 ||<ref>{{Cite news |last=Yang |first=Carol |date=5 January 2025 |title=China plans 19% high-speed rail expansion by 2030 amid global dominance in the sector |url=https://www.scmp.com/economy/china-economy/article/3338778/china-plans-19-high-speed-rail-expansion-2030-amid-global-dominance-sector |access-date=5 January 2025 |work=[[South China Morning Post]]}}</ref>
+|156
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Russia}}|| 92,000 || 48,000 
+| 53%||{{formatnum: {{#expr: 17098242/105000 round 2}} }}||{{formatnum: {{#expr: 143506995/105000 round 0}} }}
+| 98,000 (1991)
+| Mostly nationalised, with some private industrial lines || 2023 ||<ref>{{cite web |title=Russian Railways |url=https://eng.rzd.ru/en/9498?redirected|archive-url=https://web.archive.org/web/20200414202808/https://eng.rzd.ru/en/9498?redirected|url-status=dead|archive-date=14 April 2020}}</ref>
+|643
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|India}}|| 70,591 || 70,459
+| 99.8% || 47.93 || 21,038 || 70,591 (2026) || Nationalized, with some private freight operators.|| 2026 ||<ref>{{Cite report |title=Status of Railway Electrification (as on 31.10.2026) |url=https://st.indiarailinfo.com/kjfdsuiemjvcya24/0/5/1/5/7533515/0/statusofrailwayelectrificationason31723635.pdf|access-date=20 November 2026 |publisher=Indian Railways}}</ref><ref name="IRYB">{{cite web |title=Indian Railways Year Book 2022-23 |url=https://www.thehinducentre.com/resources/69007872-Year-Book-2022-23-English.pdf |access-date=2 August 2024 |website=Ministry of Railways (Railway Board) |publisher=Indian Railways Statistical Publications |location=New Delhi}}</ref>
+|356
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Canada}} || 49,422
+| 129
+| 0.20% ||{{formatnum: {{#expr: 9984670/46552 round 2}} }}||{{formatnum: {{#expr: 33318000/49452 round 0}} }}|| 69,636 (1940)|| Freight - private <br /> Passenger - public
+| 2017 ||<ref name="CIA">{{cite web |date=2014 |title=The World Bank |url=http://data.worldbank.org/indicator/IS.RRS.TOTL.KM?name_desc=false |access-date=20 February 2017 |website=data.worldbank.org |publisher=The World Bank |archive-date=29 June 2018 |archive-url=https://web.archive.org/web/20180629155137/https://data.worldbank.org/indicator/IS.RRS.TOTL.KM?name_desc=false |url-status=live }}</ref><ref name=":2">{{Cite book |title=Directory of Railway Officials & Year Book 1956-1957 |publisher=Tothill Press Limited |year=1956 |location=London |pages=386–388}}</ref>
+|124
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Germany}}|| 39,773 || 21,100 
+| 53.1% ||{{formatnum: {{#expr: 357386/33351 round 2}} }}||{{formatnum: {{#expr: 82790000/33351 round 0}} }}|| 61,498 (1910)|| Nationalized with private operators || 2021 || <ref>{{Cite web| title=Verkehr -  Eisenbahnverkehr - Betriebsdaten des Schienenverkehrs | language=de | trans-title=Transport - Rail transport - Rail transport operational data | url=https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Transport-Verkehr/Unternehmen-Infrastruktur-Fahrzeugbestand/Publikationen/Downloads-Betriebsdaten-Schienenverkehr/betriebsdaten-schienenverkehr-2080210217004.pdf?__blob=publicationFile&v=5 | archive-url=https://web.archive.org/web/20250317125257/https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Transport-Verkehr/Unternehmen-Infrastruktur-Fahrzeugbestand/Publikationen/Downloads-Betriebsdaten-Schienenverkehr/betriebsdaten-schienenverkehr-2080210217004.pdf?__blob=publicationFile&v=5 | archive-date=2025-03-17}}</ref>
+|276
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|South Africa}}|| 35,953 || 29,212
+| 81.13% ||{{formatnum: {{#expr: 1221037/20953 round 2}} }}||{{formatnum: {{#expr: 54002000/20953 round 0}} }}|| | || Nationalized || 2017 ||<ref>{{cite web |date=18 February 2017 |title=South Africa: Transnet Freight rail 2017 |url=https://www.transnet.net/InvestorRelations/AR2017/OD%20Reports/8335_Transnet%202017_Freight%20Rail%20HR-compressed.pdf |access-date=15 June 2018 |publisher=Transnet |archive-date=15 June 2018 |archive-url=https://web.archive.org/web/20180615135334/https://www.transnet.net/InvestorRelations/AR2017/OD%20Reports/8335_Transnet%202017_Freight%20Rail%20HR-compressed.pdf |url-status=live }}</ref><ref>{{cite web |url=https://knoema.com/atlas/South-Africa/Length-of-rail-lines |title=South Africa Length of rail lines, 1960-2021 |publisher=knoema.com |date=2022-06-02 |accessdate=2022-06-24 |archive-date=21 September 2017 |archive-url=https://web.archive.org/web/20170921040431/https://knoema.com/atlas/South-Africa/Length-of-rail-lines |url-status=live }}</ref><ref>{{cite news | url=https://www.bbc.com/news/world-africa-60202570 | title=South Africa's railways: How thieves have destroyed the network | work=BBC News | date=February 2022 | access-date=1 June 2022 | archive-date=9 June 2022 | archive-url=https://web.archive.org/web/20220609072041/https://www.bbc.com/news/world-africa-60202570 | url-status=live }}</ref>
+|710
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Australia}}|| 32,924 || 3,448 
+| 10.47% || {{formatnum: {{#expr: 7692024/33168 round 2}} }}||{{formatnum: {{#expr: 24600000/33168 round 0}} }}|| 41,843 (1962)<ref>{{cite web |last1=The Commonwealth Film Unit |title=All Manner Of Trains (27:33) |url=https://www.nfsa.gov.au/collection/curated/asset/96391-all-manner-trains |website=The National Film and Sound Archive of Australia |publisher=NFSA |access-date=25 December 2024}}</ref> || Both|| 2022 ||<ref>{{cite web |title=Trainline 9 |url=https://www.bitre.gov.au/sites/default/files/documents/trainline-9.pdf |date=May 2022|publisher=[[Bureau of Infrastructure & Transport Research Economics]] |page=50 |access-date=1 May 2025}}</ref>
+|036
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Brazil}}|| 29,817 || 432 
+| 1.6% || 299.6 || 7,225 || 38,000 (1957)|| Both{{efn|[[Freight transport|Freight]] operated by private on public tracks <br /> [[Commuter rail|commuter]] and [[metro systems|metro]] operated by state}}|| 2014 ||<ref>{{cite web|title=Ferrovias Brasileiras|url=https://www.gov.br/infraestrutura/pt-br/assuntos/transporte-terrestre/ferrovias-brasileiras|access-date=30 May 2021|website=gov.br|publisher=Ministério da Infraestrutura|language=pt|archive-date=28 December 2021|archive-url=https://web.archive.org/web/20211228220201/https://www.gov.br/infraestrutura/pt-br/assuntos/transporte-terrestre/ferrovias-brasileiras|url-status=live}}</ref>
+|076
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|France}}|| 27,483 || 16,067 
+| 58.46% || {{formatnum: {{#expr: 640679/28120 round 2}} }}||{{formatnum: {{#expr: 66770000/28120 round 0}} }}|| 63,000 (1923) || Nationalized || 2019 ||<ref>{{cite web|title=Chiffres clés du transport - Édition 2021|url=https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-transport-2021/3-reseaux-ferroviaires-exploites-par-la|access-date=28 August 2024|website=www.statistiques.developpement-durable.gouv.fr|publisher=Ministère de la transition écologique|language=fr|archive-date=29 July 2024|archive-url=https://web.archive.org/web/20240729122435/https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-transport-2021/3-reseaux-ferroviaires-exploites-par-la|url-status=live}}</ref>
+|250
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Japan}}|| 27,311 || 20,534 
+| 75.19% || 13.84 || 4,647 || || Both|| 2015 || <ref>{{cite web |title=Japan |url=https://www.cia.gov/library/publications/the-world-factbook/geos/ja.html |website=The World Factbook |publisher=Central Intelligence Agency |archive-url=https://web.archive.org/web/20160628031218/https://www.cia.gov/library/publications/the-world-factbook/geos/ja.html |archive-date=2016-06-28 |url-status=deviated}}</ref>
+|392
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Italy}}|| 24,567 || 12,205
+| 49.68% ||{{formatnum: {{#expr: 301340/20048 round 2}} }}||{{formatnum: {{#expr: 60670000/20048 round 0}} }}|| || Infrastructure nationalized with private operators.|| 2023 ||<ref name="rete_rfi">{{cite web |date=31 December 2023 |title=La rete oggi |url=https://www.rfi.it/it/rete/la-rete-oggi.html |url-status=live |archive-url=https://web.archive.org/web/20111204091124/http://www.rfi.it/cms/v/index.jsp?vgnextoid=25bc8c3e13e0a110VgnVCM10000080a3e90aRCRD |archive-date=4 December 2011 |access-date=15 November 2011 |website=Rete Ferroviaria Italiana |publisher=RFI Rete Ferroviaria Italiana}}</ref>
+|
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Mexico}}|| 23,389 || 802
+| 3.43% 
+|{{formatnum: {{#expr: 1964375/17166 round 2}} }}||{{formatnum: {{#expr: 114968000/17166 round 0}} }} || 26,914 || Majority of infrastructure nationalized. Private and public operators || 2020 ||<ref>{{cite web|last=Ferroviario|first=Agencia Reguladora del Transporte|title=Sistema Ferroviario Mexicano|url=http://www.gob.mx/artf/articulos/infraestructura-ferroviaria-191183?idiom=es|access-date=29 October 2020|website=gob.mx|language=es|archive-date=19 February 2022|archive-url=https://web.archive.org/web/20220219080351/https://www.gob.mx/artf/articulos/infraestructura-ferroviaria-191183?idiom=es|url-status=live}}</ref>
+|484
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Ukraine}}|| 19,787 || 9,319
+| 47.1% || {{formatnum: {{#expr: 603628/20952 round 2}} }}||{{formatnum: {{#expr: 44830000/20952 round 0}} }}|| || Nationalized || 2019 ||<ref>{{cite web | url=https://mtu.gov.ua/content/statistichni-dani-pro-ukrainski-zaliznici.html | title=Статистичні дані про Українські залізниці | access-date=14 February 2022 | archive-date=24 February 2022 | archive-url=https://web.archive.org/web/20220224091244/https://mtu.gov.ua/content/statistichni-dani-pro-ukrainski-zaliznici.html | url-status=live }}</ref>
+|804
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Poland}}|| 19,663 || 12,250
+| 62.3%|| {{formatnum: {{#expr: 312696/19209 round 2}} }}||{{formatnum: {{#expr: 38430000/19209 round 0}} }}|| 27,000 (1954)|| Nationalized with private operators || 2024 || <ref>{{cite web |last1=Falkowski |first1=Mariusz |last2=Pytel |first2=Marek |date=25 March 2015 |title=Analiza geopolityczna aktualnego stanu sieci kolejowej w Polsce |trans-title=Geopolitical analysis of the current state of the railway network in Poland |url=https://geopolityka.net/analiza-geopolityczna-aktualnego-stanu-sieci-kolejowej-w-polsce/ |url-status=live |archive-url=https://web.archive.org/web/20220414061614/https://geopolityka.net/analiza-geopolityczna-aktualnego-stanu-sieci-kolejowej-w-polsce/ |archive-date=14 April 2022 |access-date=1 April 2020 |work=Geopolitical |language=pl}}</ref><ref>{{cite web |date=2024-07-12 |title=Parametry linii kolejowych coraz lepsze |trans-title=Railway line parameters are getting better |url=https://utk.gov.pl/pl/aktualnosci/21495,Parametry-linii-kolejowych-coraz-lepsze.html |url-status=dead |archive-url=https://web.archive.org/web/20240712113840/https://utk.gov.pl/pl/aktualnosci/21495,Parametry-linii-kolejowych-coraz-lepsze.html |archive-date=2024-07-12 |language=pl}}</ref>
+|616
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Argentina}}|| 17,866 || 190 
+| 0.51% || 77.45 || 1,117 || 47,500 (1957) || Both|| 2019 ||<ref>{{cite web |date=2019 |title=The World Bank |url=http://data.worldbank.org/indicator/IS.RRS.TOTL.KM |access-date=28 November 2025 |website=data.worldbank.org |publisher=The World Bank |archive-date=12 October 2025 |archive-url=https://web.archive.org/web/20251012014101/https://data.worldbank.org/indicator/IS.RRS.TOTL.KM |url-status=live }}</ref>
+|032
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Iran}} || 16,998 || 2,200 
+| 12.94% || 148.41 || 6,816 || || Nationalized || 2014 ||<ref>{{cite web |title=Islamic Republic Of Iran Railways :: راه آهن جمهوري اسلامي ايران |url=http://www.rai.ir/Site.aspx?ParTree=A01011 |url-status=dead |archive-url=https://web.archive.org/web/20120815011811/http://www.rai.ir/Site.aspx?ParTree=A01011 |archive-date=15 August 2012 |access-date=17 May 2014 |publisher=Rai.ir}}</ref><ref>The figure includes passenger, commercial and industrial railroads; More information can be found at [[Islamic Republic of Iran Railways]]</ref> 
+|364
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Kazakhstan}} || 16,636 || 4,500 
+| 27.05% || 164 || 1,232 || || Nationalized || 2026 ||
+|398
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Spain}}|| 16,355{{efn|The Spanish railway network comprises the 11,934.3&nbsp;km of the [[Administrador de Infraestructuras Ferroviarias|ADIF]] network (6,706.4 of them are electrified),<ref name="ADIF">{{cite web |title=Declaración sobre la Red Adif 2020 (Documento Completo) V.0. Edición 4 de junio 2020. |url=http://www.adif.es/es_ES/conoceradif/doc/DR_ADIF_2020_0714.pdf |access-date=1 September 2020 |language=es |archive-date=31 August 2021 |archive-url=https://web.archive.org/web/20210831054429/http://www.adif.es/es_ES/conoceradif/doc/DR_ADIF_2020_0714.pdf |url-status=live }}</ref> the 3,455.7 electrified km of the [[AVE|ADIF AV]] network,<ref name="ADIF-AV">{{cite web |title=Declaración sobre la Red ADIF Alta Velocidad 2020 (Documento Completo) V.1. Edición 5 de agosto de 2020. |url=http://www.adifaltavelocidad.es/es_ES/conocenos/doc/DR_ADIF_AV_V1_2020_05082020.pdf |access-date=1 September 2020 |language=es |archive-date=20 September 2020 |archive-url=https://web.archive.org/web/20200920110722/http://www.adifaltavelocidad.es/es_ES/conocenos/doc/DR_ADIF_AV_V1_2020_05082020.pdf |url-status=dead }}</ref> the electrified [[Ferrocarrils de la Generalitat de Catalunya|Catalan FGC]] (253.4&nbsp;km) and the electrified Metro networks of [[Madrid Metro|Madrid]] (293 km), [[Barcelona Metro|Barcelona]] (166 km), [[Metrovalencia|Valencia]] (156.4&nbsp;km), [[Bilbao Metro|Bilbao]] (51 km), [[Seville Metro|Seville]] (18 km), [[Palma Metro|Palma]] (15.6&nbsp;km) and [[Málaga Metro|Málaga]] (12 km).<ref name="metro-database">{{cite web |title=World Metro Database |work=Metrobits |url=http://mic-ro.com/metro/table.html |access-date=1 September 2020 |archive-date=26 December 2018 |archive-url=https://web.archive.org/web/20181226085216/http://mic-ro.com/metro/table.html%20 |url-status=live }}</ref>
+}}|| 11,127 
+| 68.03% ||{{formatnum: {{#expr: 505990/15949 round 2}} }}||{{formatnum: {{#expr: 46570000/15949 round 0}} }} || 18,000+ (in 1950s) || Nationalized with private operators|| 2017 || <ref>{{cite web |title=Las líneas férreas desmanteladas en Andalucía: Diagnóstico para su uso como itinerarios no monotorizados |url=https://revistas.ucm.es/index.php/OBMD/article/download/47195/44258/ |url-status=live |archive-url=https://web.archive.org/web/20220414061633/https://revistas.ucm.es/index.php/OBMD/article/download/47195/44258/ |archive-date=14 April 2022 |access-date=1 September 2020 |language=es}}</ref>
+|724
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|United Kingdom}} || 16,179{{Efn|This figure is a combination of the Great British (15,846 km)<ref name="RSC" /> and Northern Irish (333 km)<ref name="NIRNS" /> networks.}}|| 6,200{{Efn|This is the figure for Great Britain, as Northern Ireland does not have any electrified railways.}}
+| 38.32% || 15.10 || 4,178 || 34,075 (1929){{Efn|This figure is a combination of the British (20,419 mi)<ref name="RYB" /> and Northern Irish (754 mi)<ref name="TRM" /> networks in 1929. This gives a total of 21,173 mi, which is 34,075 km.}}|| State-owned infrastructure with passenger operations mainly now publicly run with a handful of open access and contracted operators in Great Britain and publicly run in Northern Ireland.
+|| 2023 ||<ref name="RSC">{{Cite report |url=https://dataportal.orr.gov.uk/media/qekjzwac/rail-statistics-compendium-2022-23.pdf |title=Rail Statistics Compendium: April 2022 to March 2023 |date=2024-01-25 |publisher=Office of Rail and Road |page=15 |access-date=2024-04-03 |archive-url=https://web.archive.org/web/20240205174435/https://dataportal.orr.gov.uk/media/qekjzwac/rail-statistics-compendium-2022-23.pdf |archive-date=2024-02-05 |url-status=live}}</ref><ref name="NIRNS">{{Cite report |url=https://trn-prd-cdn-01.azureedge.net/mediacontainer/medialibraries/translink/publications-and-documents/policies-and-procedures/network-statement/network-statement-2025-final.pdf#page=15.08 |title=Northern Ireland Railways Network Statement 2025: For Working Timetable December 2024–December 2025 |date=2024-01-31 |page=16 |access-date=2024-04-06}}</ref><ref name="RYB">{{Cite book |title=The Railway Year Book for 1932 |publisher=The Railway Publishing Company, Limited |year=1932 |location=London |pages=12}}</ref><ref name="TRM">{{Cite journal |last=Lee |first=Charles E. |date=May 1958 |title=Railway Gauges and Mileage in Ireland |journal=[[The Railway Magazine]] |volume=104 |issue=685 |pages=320–321}}</ref><ref>{{cite web |title=Rail infrastructure and assets |url=https://dataportal.orr.gov.uk/statistics/infrastructure-and-environment/rail-infrastructure-and-assets/ |website=ORR |publisher=ORR |access-date=26 February 2026}}</ref>
+|826
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Turkey}}|| 13,919 || 7,274
+| 52.3% ||{{formatnum: {{#expr: 774815/10204 round 0}} }}||{{formatnum: {{#expr: 79810000/10204 round 0}} }}|| || Nationalized || 2024 ||<ref>{{cite report |date=2022 |title=TCDD Taşimacilik A.Ş. 2023 İstatistiklerı |trans-title=TCDD Transportation, Inc. 2024 Statistics |url=https://adminapi.tcddtasimacilik.gov.tr/files/pdfs/TCDD%20Tasimacilik%20A.S.%202024%20Istatistikleri.pdf |publisher=TCDD Transportation, Inc. |pages=8 |language=tr}}{{page needed|date=August 2024}}</ref>
+|792
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Myanmar}}|| 11,025 || 0 
+| 0.00% || 171.07 || 12,127 || || Nationalized || 2006 ||<ref name="CIA" />
+|104
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Sweden}}|| 10,912 || 8,186
+| 75.02% ||{{formatnum: {{#expr: 449964/10912 round 0}} }} ||{{formatnum: {{#expr: 10452326/10912 round 0}} }}|| 16,900 (around 1938)<ref>{{cite web |title=Banguiden. Kort svensk järnvägshistoria |trans-title=Brief Swedish railway history |work=järnväg.net [Railways]- the guide to Sweden's trains and railways |url=https://www.jarnvag.net/banguide/historia |access-date=12 April 2018 |language=sv |archive-date=7 August 2019 |archive-url=https://web.archive.org/web/20190807235610/http://www.jarnvag.net/banguide/historia |url-status=live }}</ref>||Nationalized with private operators<br />Most services subject to franchising. || 2021 ||<ref>{{cite web|title=Bantrafik 2021|page=Table 2.1|url=https://www.trafa.se/globalassets/statistik/bantrafik/bantrafik/2021/bantrafik-2021.xlsx|date=23 June 2022|access-date=2 December 2022|language=en|archive-date=3 February 2023|archive-url=https://web.archive.org/web/20230203131648/https://www.trafa.se/globalassets/statistik/bantrafik/bantrafik/2021/bantrafik-2021.xlsx|url-status=live}}</ref>
+|752
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Romania}}|| 10,611 || 4,032
+| 32.87% || {{formatnum: {{#expr: 238397/10774 round 2}} }}||{{formatnum: {{#expr: 19640000/10774 round 0}} }} || 23,955{{efn|The figure is mentioned as the total network length in 1990,<ref name="romanian-network-length">{{cite web |title=Romania's Railway Development 1950–1989: Changing Priorities for Socialist Construction |url=https://scindeks-clanci.ceon.rs/data/pdf/0354-8724/2005/0354-87240509032T.pdf |access-date=1 September 2020 |archive-date=14 April 2022 |archive-url=https://web.archive.org/web/20220414061728/https://scindeks-clanci.ceon.rs/data/pdf/0354-8724/2005/0354-87240509032T.pdf |url-status=live }}</ref> but the total network length may have grown after 1990.
+}} ||Nationalized with private operators|| 2024 ||
+|642
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Czechia}}|| 9,567 || 3,237
+| 33.84% || {{formatnum: {{#expr: 78866/9567 round 2}} }}||{{formatnum: {{#expr: 10580000/9567 round 0}} }} || || Nationalized with private operators|| 2017 ||<ref>{{cite web |url=https://www.sydos.cz/cs/rocenka-2017/rocenka/htm_cz/cz17_382000.html |trans-title=Operating length of electrified lines (km) (Source Eurostat) |title=Provozní délka elektrizovaných tratí (km) |language=Czech |work=Transport Yearbook |year=2017 |access-date=June 27, 2021 |archive-date=6 June 2019 |archive-url=https://web.archive.org/web/20190606075053/https://www.sydos.cz/cs/rocenka-2017/rocenka/htm_cz/cz17_382000.html |url-status=live }}</ref>
+|203
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Indonesia}}|| 8,260 || 621 
+| 7.51% || 219.31 || 32,712 || 8,260 || Nationalized || 2023 ||<ref>{{cite web|url=https://goodstats.id/article/sepanjang-apa-jalan-raya-dan-jalur-kereta-di-indonesia-BqCxr#:~:text=Sementara%20itu%20rel%20kereta%20api,131.000%20Km%20di%20tahun%202023.|title=Seberapa Panjang Jalan Raya dan Jalur Kereta di Indonesia?|website=goodstats.id|date=27 April 2023|access-date=19 February 2024}}</ref>
+|360
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Cuba}}|| 8,193 || 117
+| 1.4% || 21.84 || 2,215 || [[:es:Ferrocarril en Cuba|14,152]] || Nationalized || 2010 ||
+|192
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Hungary}}|| 7,945 || 2,889
+| 36.36% || {{formatnum: {{#expr: 93030/7945 round 2}} }}||{{formatnum: {{#expr: 9798000/7945 round 0}} }}|| || Nationalized with private operators|| 2017 ||
+|348
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Pakistan}}|| 7,540 || 0
+| 0.00% || 117.74 || 32,433 || 9,629 (1947)|| Nationalized, some trains are outsourced|| 2015 || <ref>{{cite web|url=https://openjicareport.jica.go.jp/pdf/11821907_02.pdf |title=Pakistan Transport Plan Study in the Islamic Republic of Pakistan (PTPS)
+|date=28 March 2006 |website=openjicareport.jica.go.jp|archive-date=27 Oct 2023|archive-url=https://web.archive.org/web/20231027093558/https://openjicareport.jica.go.jp/pdf/11821907_02.pdf |url-status=live}}</ref>
+|586
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Egypt}}|| 7,024 || 62 
+| 0.88% ||{{formatnum: {{#expr: 1077705/7024 round 2}} }}||{{formatnum: {{#expr: 97550000/7024 round 0}} }}|| || Nationalized || 2017 ||<ref name="eustat">{{cite web |date=6 February 2019 |title=Rail infrastructure: length of network |url=http://appsso.eurostat.ec.europa.eu/nui/show.do?dataset=med_ra1&lang=en |access-date=10 June 2019 |publisher=Eurostat |archive-date=11 December 2019 |archive-url=https://web.archive.org/web/20191211233723/http://appsso.eurostat.ec.europa.eu/nui/show.do?dataset=med_ra1&lang=en |url-status=live }}</ref>
+|818
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Chile}}|| 6,634 || 700
+| 10.55% || 128.2 || 2,931 || 8,930 (1930)|| Nationalized || 2018 ||<ref name=":2" /><ref>{{cite web|url=https://www.systra.com/en/project/obsolescence-model-for-the-chilean-railway-network-chile/|title=Obsolescence model for the chilean railway network – Chile|website=systra.com|access-date=1 September 2025|archive-date=17 December 2024|archive-url=https://web.archive.org/web/20241217194045/https://www.systra.com/en/project/obsolescence-model-for-the-chilean-railway-network-chile/}}</ref>
+|152
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Sudan}}|| 6,084 || 0
+| 0.00% || 339.81 || 5,640 || || Nationalized || 2006 ||
+|729
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Finland}}|| 5,926 || 3,270 
+| 55.18% || {{formatnum: {{#expr: 338150/5926 round 2}} }}||{{formatnum: {{#expr: 5503000/5926 round 0}} }} || ||Nationalized || 2017 ||
+|246
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|North Korea}}|| 5,735 || 3,894 
+| 67.9% || 23.03 || 4,595 || || Nationalized || 2006 ||<ref name="CIA" /> 
+|408
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Saudi Arabia}}|| 5,590 || 453 
+| 8.10% || 384.56 || 6,254 || || Nationalized || 2019 ||<ref>{{Cite web |url=https://rail-congress.com/wp-content/uploads/Presentations/Session-1/3_Bashar.pdf |title=Saudi Railway Company, International Rail Congress 2019, Zwölf-Apostolkeller, Wien, Austria, March 18, 2019. |access-date=13 October 2020 |archive-date=19 September 2020 |archive-url=https://web.archive.org/web/20200919181034/https://rail-congress.com/wp-content/uploads/Presentations/Session-1/3_Bashar.pdf |url-status=dead }}</ref>
+|682
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Belarus}}|| 5,459 || 874 
+| 16.01% ||{{formatnum: {{#expr: 207600/5459 round 2}} }}||{{formatnum: {{#expr: 9502000/5459 round 0}} }}|| || Nationalized || 2016 ||
+|112
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Switzerland}}|| 5,317 || 5,317
+| 100.00% ||{{formatnum: {{#expr: 41285/5317 round 2}} }}||{{formatnum: {{#expr: 8670000/5317 round 0}} }}|| 5,868 (1930)|| Both, but majority is nationalized || 2020 ||<ref>{{cite web |url=https://www.bfs.admin.ch |title=Bundesamt für Statistik (BFS) |language=de |publisher=BFS |access-date=2023-04-20}}</ref><ref name=":1">{{Cite book |title=Directory of Railway Officials & Year Book 1952-1953 |publisher=Tothill Press Limited |year=1952 |location=London |pages=398–399}}</ref>
+|756
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Turkmenistan}}|| 5,080 || 0
+| 0.00% || 153.44 || 1,585 || || Nationalized || 2014 ||
+|795
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Austria}}|| 4,859 || 3,650 
+| 75.12% ||{{formatnum: {{#expr: 83879/5527 round 2}} }}||{{formatnum: {{#expr: 8773000/5527 round 0}} }}|| 7,166 (1930)||Nationalized with private operators|| 2022 ||<ref>{{cite web |url=https://infrastruktur.oebb.at/dam/jcr:05517116-9395-45ec-80c8-2126a4039ebe/%C3%96BB%20Infra%20Zahlen-Daten-Fakten%20Folder%202022.pdf |title=Zahlen, Daten, Fakten 2022 |language=de |publisher=ÖBB |access-date=2023-03-12 |archive-url=https://web.archive.org/web/20230312092232/https://infrastruktur.oebb.at/dam/jcr:05517116-9395-45ec-80c8-2126a4039ebe/%C3%96BB%20Infra%20Zahlen-Daten-Fakten%20Folder%202022.pdf |archive-date=12 March 2023 |url-status=dead}}</ref><ref name=":2" />
+|040
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Thailand}}|| 4,845 || 107 
+| 2.18% || 126.04 || 16,084 || || Nationalized with private operators || 2025 ||<ref name="CIA" /> 
+|764
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|South Korea}}|| 4,837 || 3,787 
+| 78.29% || 20.76 || 10,716 || || Nationalized || 2020 ||<ref>{{cite web |date=2020 |title=KRIC 2020 File 1 |url=https://www.kric.go.kr/KricFileDownload.do?file=M010307_199 |url-status=unfit |archive-url=https://web.archive.org/web/20220806001758/http://www.kric.go.kr/KricFileDownload.do?file=M010307_199 |archive-date=6 August 2022 |language=ko}}{{page needed|date=August 2024}}</ref><ref>{{cite web |date=2020 |title=KRIC 2020 File 2 |url=https://www.kric.go.kr/KricFileDownload.do?file=M010307_198|url-status=unfit |archive-url=https://web.archive.org/web/20220806001823/http://www.kric.go.kr/KricFileDownload.do?file=M010307_198 |archive-date=6 August 2022 |language=ko}}{{page needed|date=August 2024}}</ref> 
+|410
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Uzbekistan}}|| 4,669 || 2,500 || 53.54% || 94.8 || 6,969 
+| 6,950 || Nationalized || 2020 ||<ref>{{cite web|first=|date=|title=Mamlakatda elektrlashtirilgan temir yo'l uchastkalarining ulushi ortib bormoqda|url=https://stat.uz/uz/matbuot-markazi/qo-mita-yangiliklar/6652-mamlakatda-elektrlashtirilgan-temir-yo-l-uchastkalarining-ulushi-ortib-bormoqda|access-date=14 February 2021|website=www.stat.uz|archive-date=14 August 2021|archive-url=https://web.archive.org/web/20210814213435/https://stat.uz/uz/matbuot-markazi/qo-mita-yangiliklar/6652-mamlakatda-elektrlashtirilgan-temir-yo-l-uchastkalarining-ulushi-ortib-bormoqda|url-status=live}}</ref>
+|860
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Algeria}}|| 4,560 || 480
+| 10.53% ||{{formatnum: {{#expr: 2381741/4560 round 2}} }}||{{formatnum: {{#expr: 41320000/4560 round 0}} }}|| 4,815 (1930)|| Nationalized || 2022 ||<ref>{{cite web|url=https://www.sntf.dz/index.php/a-propos-de-la-sntf/chiffres-cles|title=Chiffres clés|website=sntf.dz|access-date=1 January 2023|archive-date=26 December 2022|archive-url=https://web.archive.org/web/20221226220030/https://www.sntf.dz/index.php/a-propos-de-la-sntf/chiffres-cles|url-status=live}}</ref><ref name=":2" />
+|012
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Bangladesh}}|| 4,458 || 20
+| 0.45% || 33.30 || 39,178
+|4,458 || Nationalized || 2021, 2022 ||<ref>{{Cite web |title=Information book 2021 - Bangladesh railway |url=https://railway.portal.gov.bd/sites/default/files/files/railway.portal.gov.bd/page/1ae78b1e_1dbf_481f_b294_266ba07dcc46/2021.pdf |archive-url=https://web.archive.org/web/20241202003037/https://railway.portal.gov.bd/sites/default/files/files/railway.portal.gov.bd/page/1ae78b1e_1dbf_481f_b294_266ba07dcc46/2021.pdf |archive-date=2024-12-02 |page=23}}</ref><ref>[https://mor.gov.bd/sites/default/files/files/mor.portal.gov.bd/annual_reports/b264023b_2147_419b_8358_52c04bbc1f0b/Annual%20Report-.pdf Annual Report 2022-23](Page 52) - [[Ministry of Railways (Bangladesh)|Ministry of Railways, Bangladesh]]</ref><ref>{{Cite web |date=2022-07-18 |title=Dhaka Metro Rail now set to cost 50% more |url=https://www.thedailystar.net/news/bangladesh/transport/news/metro-now-set-cost-50pc-more-3072816 |access-date=2025-01-15 |website=The Daily Star |language=en}}</ref>
+
+|050
+
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Norway}}|| 4,240 || 2,895
+| 68.3% ||{{#expr: 323759/4240 round 2}}||{{#expr: 5474360/4240 round 0}}|| 4,471 (1950)|| Nationalized with private operators|| 2023 ||<ref>{{Cite web |last=Frode |date=2023-02-22 |title=El-togene med over hundre års historie på norske skinner Nyheter Tog24.no - |url=https://www.tog24.no/el-togene-med-over-hundre-ars-historie-pa-norske-skinner/ |access-date=2023-09-22 |website=Tog24.no |language=nb-NO}}</ref><ref name=":2" />
+|578
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|New Zealand}}|| 4,128 || 506 
+| 12.26% || 64.64 || 1,070 || 5,681 (1950) || Nationalized || 2018 ||<ref name="CIA" /><ref name=":2" />
+|554
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Democratic Republic of the Congo}}|| 4,096 || 852 
+| 20.80% || 585.19 || 16,463 || || || 2008 ||
+|180
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Bulgaria}}|| 4,029 || 3,005 
+| 74.58% ||{{formatnum: {{#expr: 110993/4029 round 2}} }}||{{formatnum: {{#expr: 7102000/4029 round 0}} }}|| 6507 || Nationalized || 2023 || <ref>{{Cite web |title=НСИ {{!}} Дължина на железопътните линии |url=https://www.nsi.bg/bg/content/1737/дължина-на-железопътните-линии |access-date=2024-05-26}}</ref>
+|100
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Serbia}}|| 3,764 || 1,279 
+| 33.98% ||{{formatnum: {{#expr: 88361/3764 round 2}} }}||{{formatnum: {{#expr: 7022000/3764 round 0}} }}|| || Nationalized || 2017 ||
+|688
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Slovakia}}|| 3,626 || 1,587 
+| 43.77% ||{{formatnum: {{#expr: 49012/3626 round 2}} }}||{{formatnum: {{#expr: 5435000/3626 round 0}} }}|| || Nationalized || 2017 ||
+|703
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Belgium}}|| 3,785 || 3,333 
+| 88.05% 
+|{{formatnum: {{#expr: 30528/3602 round 2}} }}||{{formatnum: {{#expr: 11310000/3602 round 0}} }}|| 5,081 (1940)|| Nationalized || 2025 || <ref name="Marktmonitoring">{{cite web |last=Regul |title=Marktmonitoing Spoor 2018 |url=https://www.regul.be/wp-content/uploads/2019/11/Marktmonitoring-spoor-2018-NL.pdf |access-date=8 August 2020 |publisher=Regul |page=6 |language=nl |archive-date=21 January 2022 |archive-url=https://web.archive.org/web/20220121101425/https://www.regul.be/wp-content/uploads/2019/11/Marktmonitoring-spoor-2018-NL.pdf |url-status=live }}</ref><ref name=":2" />
+|056 
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Nigeria}}|| 3,600 || 0
+| 0.00% || 261.84 || 44,904 || || Nationalized || 2006 ||
+|566
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Vietnam}}|| 3,315 || 0
+| 0.00% || 141.12 || 27,765 || || Nationalized || 2023 ||
+|704
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Mozambique}}|| 3,249 || 0
+| 0.00% || 256.54 || 6,604 || || || 2008 ||
+|508
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Zimbabwe}}|| 3,136 || 0<ref>{{cite news |last1=Bhebhe |first1=Nqobile |title=NRZ seeks to dispose of 30 electric locos |url=https://www.chronicle.co.zw/nrz-seeks-to-dispose-of-30-electric-locos/ |work=[[The Chronicle (Zimbabwe)|The Chronicle]] |date=2023-08-15 |archive-url=https://web.archive.org/web/20230815013612/https://www.chronicle.co.zw/nrz-seeks-to-dispose-of-30-electric-locos/ |archive-date=2023-08-15}}</ref>
+| 0.00% || 130.25 || 4,190 || || Nationalized || 2010 ||
+|716
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Netherlands}}|| 3,055 || 2,314 
+| 75.74% ||{{formatnum: {{#expr: 41526/3055 round 2}} }}||{{formatnum: {{#expr: 17080000/3055 round 0}} }}|| 3,407 (1920)|| Nationalized with private operators<br />Rural lines subject to franchising.|| 2017 ||<ref name=":2" />
+|528
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Azerbaijan}}|| 2,944 || 1,278 
+| 43.41% ||{{formatnum: {{#expr: 86600/2068 round 2}} }}||{{formatnum: {{#expr: 9649000/2068 round 0}} }}|| || Nationalized || 2015 ||
+|031
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Angola}}|| 2,761 || 0
+| 0.00% || 451.54 || 6,911 || 2,764 || Nationalized || 2006 || <ref name="CIA" />
+|024
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Syria}}|| 2,750 || 0
+| 0.00% || 86.57 || 11,078 || || Nationalized || 2010 ||
+|760
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Tanzania}}|| 2,600 || 440<ref>{{Cite web |last=Agency |first=Anadolu |date=15 June 2024 |title=Tanzania launches Eastern Africa's 1st electric train |url=https://www.aa.com.tr/en/africa/tanzania-launches-eastern-africas-1st-electric-train/3251127 |access-date=9 July 2024}}</ref>
+| 15.40% || 348.02 || 15,866 || || Nationalized || 2006 ||
+|834
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Denmark}}|| 2,610 || 964 
+| 36.93% ||{{formatnum: {{#expr: 43094/1987 round 2}} }}||{{formatnum: {{#expr: 5749000/1987 round 0}} }}|| 5,290 (1931)||Nationalized,
+rural lines franchised
+| 2017 || <ref>{{cite web |title=Danmarks jernbaner {{!}} lex.dk |url=https://denstoredanske.lex.dk/Danmarks_jernbaner |url-status=live |archive-url=https://web.archive.org/web/20220414061812/https://denstoredanske.lex.dk/Danmarks_jernbaner |archive-date=14 April 2022 |access-date=20 August 2020 |website=Den Store Danske |language=da}}</ref>
+|208
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Croatia}}|| 2,604 || 985 
+| 37.83% ||{{formatnum: {{#expr: 56542/2604 round 2}} }}||{{formatnum: {{#expr: 4154000/2604 round 0}} }}|| || Nationalized || 2017 ||
+|191
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Kenya}}|| 2,541 || 0
+| 0.00% ||{{formatnum: {{#expr: 580367/2541 round 2}} }}||{{formatnum: {{#expr: 44830000/2541 round 0}} }}|| || Nationalized || 2013 ||<ref name="adbg">{{cite web |date=2015 |title=Rail Infrastructure in Africa: Financing Policy Options |url=https://www.afdb.org/fileadmin/uploads/afdb/Documents/Events/ATFforum/Rail_Infrastructure_in_Africa_-_Financing_Policy_Options_-_AfDB.pdf |access-date=14 June 2019 |publisher=African Development Bank Group |archive-date=23 March 2020 |archive-url=https://web.archive.org/web/20200323002233/https://www.afdb.org/fileadmin/uploads/afdb/Documents/Events/ATFforum/Rail_Infrastructure_in_Africa_-_Financing_Policy_Options_-_AfDB.pdf |url-status=live }}</ref>
+|404
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Portugal}}|| 2,527 || 1,791 
+| 70.87% ||{{formatnum: {{#expr: 91982/2546 round 2}} }}||{{formatnum: {{#expr: 10310000/2546 round 0}} }} || 3,622 || Nationalized || 2023 ||<ref>{{Cite web |title=Rede Ferroviária {{!}} Infraestruturas de Portugal |url=https://www.infraestruturasdeportugal.pt/pt-pt/infraestruturas/rede-ferroviaria |access-date=2024-05-23 |website=www.infraestruturasdeportugal.pt}}</ref>
+|620
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Ireland}}|| 2,400<ref>{{Cite web| title=Network Statement 2025 | url=https://www.irishrail.ie/getmedia/bf39f743-7194-444c-b34b-7980eee3f673/IE-2025-Network-Statement-(Final).pdf | archive-url=https://web.archive.org/web/20250118203604/https://www.irishrail.ie/getmedia/bf39f743-7194-444c-b34b-7980eee3f673/IE-2025-Network-Statement-(Final).pdf | archive-date=2025-01-18}}</ref> || 53 
+| 3.15% || 41.83 || 3,065 || 4,354 (1921 - this included Northern Ireland) || Nationalized || 2025 ||<ref name="AISRR">{{Cite report|url=https://www.infrastructure-ni.gov.uk/sites/default/files/consultations/infrastructure/all-island-strategic-rail-review-draft-report-revised-8aug2023.pdf |title=All-Island Strategic Rail Review- Draft Report for Strategic Environmental Assessment Consultation |date=25 July 2023 |publisher=Department of Transport (Ireland) and Department for Infrastructure (Northern Ireland) |page=21 |access-date=22 October 2023 |archive-url=https://web.archive.org/web/20231022225615/https://www.infrastructure-ni.gov.uk/sites/default/files/consultations/infrastructure/all-island-strategic-rail-review-draft-report-revised-8aug2023.pdf |archive-date=22 October 2023 |url-status=live}}</ref><ref>{{Cite web |title=Rail {{!}} European Alternative Fuels Observatory |url=https://alternative-fuels-observatory.ec.europa.eu/transport-mode/rail |access-date=2023-12-18 |website=alternative-fuels-observatory.ec.europa.eu}}</ref><ref name="TRM" /><ref>{{Cite book |last=Rowledge |first=J.W.P. |title=A Regional History of Railways: Volume 16: Ireland |publisher=Atlantic Transport Publishers |year=1995 |isbn=978-0906899632 |location=Penryn |pages=32 |language=en}}</ref>
+|372
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Namibia}}|| 2,382 || 0
+| 0.00% || 346.05 || 877 || || Nationalized || 2006 ||<ref name="CIA" />
+|516
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Greece}}|| 2,240 || 764 
+| 34.11% ||{{formatnum: {{#expr: 131957/2240 round 2}} }}||{{formatnum: {{#expr: 10770000/2240 round 0}} }}|| 2,632 (1940)|| Semi-Privatized|| 2017 ||<ref name=":2" />
+|300
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Ethiopia}}|| 2,185 || 1,401 
+| 64.12% || 1,675.72 || 150,935 || || Nationalized || 2016 ||<ref name="chinadaily">{{cite web |title=Chinese, Ethiopian firms sign railway project deal{{pipe}}Africa{{pipe}}chinadaily.com.cn |url=http://usa.chinadaily.com.cn/world/2011-10/26/content_13978134.htm |url-status=dead |archive-url=https://web.archive.org/web/20160304202318/http://usa.chinadaily.com.cn/world/2011-10/26/content_13978134.htm |archive-date=4 March 2016 |access-date=7 May 2017 |publisher=usa.chinadaily.com.cn}}</ref> 
+|231
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Tunisia}}|| 2,165 || 0
+| 0.00% ||{{formatnum: {{#expr: 163610/2165 round 2}} }}||{{formatnum: {{#expr: 11530000/2165 round 0}} }}|| 2,173 (1950)|| Nationalized || 2018 ||<ref name="eustat" /><ref name=":2" />
+|788
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Morocco}}|| 2,109 || 1,022 
+| 48.46% ||{{formatnum: {{#expr: 446550/2109 round 2}} }}||{{formatnum: {{#expr: 35740000/2109 round 0}} }}|| || Nationalized || 2017 ||<ref name="eustat" />
+|504
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Malaysia}}|| 2,041{{efn| This figure includes: [[Keretapi Tanah Melayu]] (1,655 km; 776 km electrified),<ref name="KTMB">{{Cite web |title=KTMB Network as of 2021 |url=https://archive.data.gov.my/data/en_US/dataset/ktmb-network-as-of-2021 |date=2021-08-30 |access-date=2025-01-05 |website=data.gov.my}}</ref> [[Express Rail Link]] (57 km electrified),<ref>{{Cite web |title=About Us KLIA Ekspres |url=https://www.kliaekspres.com/about-us/ |access-date=2025-01-05 |website=KLIA Ekspres}}</ref> [[Sabah State Railway]] (134 km unelectrified) and the [[Klang Valley Integrated Transit System|MRT and LRT network]] of [[Klang Valley]] (195 km electrified) }}
+|1,028
+| 50.37% || 162.06 || 15,383 || || Nationalized || 2021 || <ref name="KTMB" />
+|458
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Iraq}}|| 2,032 || 0
+| 0.00% || 215.71 || 15,587 || [https://www.uoanbar.edu.iq/eStoreImages/Bank/19104.pdf 2,029(1985)] || Nationalized || 2006 ||
+|368
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Peru}}|| 2,020 || 0
+| 0.00% || 636.25 || 14,585 || 4,205 (1930)|| Private|| 2008 ||<ref name=":2" />
+|604
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Bolivia}}|| 1,954 || 0
+| 0.00% || 383.32 || 3,638 || [[:es:Historia del ferrocarril en Bolivia|3,692 (1997)]] || Nationalized || 2011 ||
+|068
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Lithuania}}|| 1,910 || 156 
+| 8.17% ||{{formatnum: {{#expr: 64589/1911 round 2}} }}||{{formatnum: {{#expr: 2848000/1911 round 0}} }}|| [https://www.vle.lt/straipsnis/lietuvos-gelezinkeliu-transportas/ 2,147 (1950)] || Nationalized || 2021 ||<ref>{{cite report |date=2020-12-12 |title=Viešosios Geležinkelių Infrastruktūros 2021-2022 Metų Tarnybinio Traukinių Tvarkaraščio |trans-title=Public Railway Infrastructures Office Trans for the year 2021-2022 Schedule |url=https://ltginfra.lt/documents/12778/114099/2021_2022m._TTT_Infrastrukturos_tinklo_nuostatai2_2021_05_21.pdf |url-status=dead |archive-url=https://web.archive.org/web/20211105041946/https://ltginfra.lt/documents/12778/114099/2021_2022m._TTT_Infrastrukturos_tinklo_nuostatai2_2021_05_21.pdf |archive-date=2021-11-05 |language=lt}}{{page needed|date=August 2024}}</ref>
+|440
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Latvia}}|| 1,860 || 257
+| 13.82% ||{{formatnum: {{#expr: 65300/1860 round 2}} }}||{{formatnum: {{#expr: 1950000/1860 round 0}} }}|| [[Latvian Railways|2,763 (1920)]] || Nationalized || 2017 ||<ref>{{Cite magazine |title=Latvia's plans to electrify its network |url=https://www.railwaypro.com/wp/latvias-plans-electrify-network/ |magazine=Reilway Pro |date=21 December 2017 |access-date=1 September 2020 |archive-date=18 August 2021 |archive-url=https://web.archive.org/web/20210818153744/https://www.railwaypro.com/wp/latvias-plans-electrify-network/ |url-status=live }}</ref>
+|428
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Mongolia}}|| 1,810 || 0
+| 0.00% || 864.15 || 1,560 || || Nationalized || 2008 ||
+|496
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Uruguay}}|| 1,791 || 0
+| 0.00% || 58.88 || 1,121 || [[:es:Ferrocarril en Uruguay|2,961]] || Nationalized || 2006 ||
+|858
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Taiwan}} || 1,771<ref name="Taiwan-ATR-mileage">{{cite report |title=Annual Transportation Report |section=Table 2-1. Mileage of Railways and Mass Rapid Transit |section-url=https://statis.motc.gov.tw/motc/Portal/Home/PortalEmbedded?key=PTSS&lang=en&Type=13&Id=2010# |publisher=[[Ministry of Transportation and Communications (Taiwan)|Ministry of Transportation and Communications]] |access-date=14 September 2026}}</ref> || 1,630{{efn|Sum of the electrified route length for [[Taiwan Railway]] (1004.4&nbsp;km<ref>{{cite press release |author=  |date= |title=臺鐵積極辦理關鍵電力設備革新，確保行車安全又穩定 |script-title= |url=https://www.motc.gov.tw/uploaddowndoc?file=news/202012251542510.pdf&filedisplay=1091225%E6%96%B0%E8%81%9E%E7%A8%BF-%E8%87%BA%E9%90%B5%E7%A9%8D%E6%A5%B5%E8%BE%A6%E7%90%86%E9%97%9C%E9%8D%B5%E9%9B%BB%E5%8A%9B%E8%A8%AD%E5%82%99%E9%9D%A9%E6%96%B0.pdf&flag=doc |url-access= |trans-title= |format=pdf |language=zh-tw |publisher=[[Taiwan Railways Administration]] |publication-date=2020-12-25 |url-status= |archive-url= |archive-format= |archive-date= |access-date= |quote= |script-quote= |trans-quote= }}</ref>), the route length of [[Taiwan High Speed Railway]] (350&nbsp;km<ref name="Taiwan-ATR-notes">{{cite report |title=Annual Transportation Report |section=鐵路及捷運概述 |section-url=https://statis.motc.gov.tw/motc/Portal/Home/PortalEmbedded?key=PTSS&lang=en&Type=13&Id=202# |publisher=[[Ministry of Transportation and Communications (Taiwan)|Ministry of Transportation and Communications]] |language=zh-tw |access-date=14 September 2026}}</ref>), and the operational route lengths of rapid transit – excluding the catenary-free [[Kaohsiung Light Rail]] – listed in the Annual Transportation Report (276&nbsp;km total<ref name="Taiwan-ATR-notes" />).}} 
+| 92.0% || 20.44 || 13,156 || 5,000 || Nationalized (Conventional network)<br />Private (High-Speed network)|| 2025 || {{efn|Government report for 2025 takes into account [[Taiwan Railway]], [[Taiwan High Speed Rail]], and rapid transit systems.<ref name="Taiwan-ATR-mileage" /><ref name="Taiwan-ATR-notes" /> Previous editions have included industrial railways such as the [[Taiwan Sugar Railways]] as well.<ref>{{cite web |title=Statistical Abstract of Transportation & Communications – Mileage of Railways in Taiwan Area |url=https://www.motc.gov.tw/uploaddowndoc?file=view%2F2018%2Fd2010.pdf&filedisplay=d2010.pdf&flag=doc |access-date=11 March 2020 |publisher=MOTC, ROC(Taiwan) |archive-date=14 April 2022 |archive-url=https://web.archive.org/web/20220414061820/https://www.motc.gov.tw/uploaddowndoc?file=view%2F2018%2Fd2010.pdf&filedisplay=d2010.pdf&flag=doc |url-status=live }}</ref>}}
+|158
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Colombia}}|| 1,663 || 0
+| 0.00% || 648.85 || 27,770 || || Private|| 2007 ||
+|170
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Georgia}}|| 1,576 || 1,288 
+| 81.73% ||{{formatnum: {{#expr: 69700/1576 round 2}} }}||{{formatnum: {{#expr: 3719000/1576 round 0}} }}|| || Nationalized || 2016 ||
+|268
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Sri Lanka}}|| 1,561 || 0
+| 0.00% || 43.51 || 13,696 || 1,530 (1930–1940)|| Nationalized || 2024 ||<ref name=":2" />
+|144
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Israel}}|| 1,511 || 700
+| 46.32% || 14.61 || 6,487 || || Nationalized || 2024 ||<ref name="israel-cbs-2024">{{cite web|url=https://www.cbs.gov.il/he/publications/doclib/2024/19.shnatontransportandroadsafety/st19_03.pdf|title=Table 19.3 – Railway Services|work=Statistical Abstract of Israel No. 75|publisher=[[Israel Central Bureau of Statistics]]|date=13 August 2024|accessdate=19 November 2024}}</ref><ref>{{cite news|url=https://www.themarker.com/dynamo/cars/2024-10-15/ty-article/.premium/00000192-8fe9-d2ee-a9f3-8fed97750000|title=למשך שנה: רכבת ישראל תשבית תחנות בדרום ובצפון במוצ"ש ובשישי לטובת עבודות חשמול|trans-title=For one year: Israel Railways will shut down stations in the North and South on Saturdays and Fridays for electrification works|language=he|newspaper=[[The Marker]]|date=15 October 2024|access-date=19 November 2024}}</ref> excludes urban rail
+|376
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Uganda}}|| 1,244 || 0
+| 0.00% || 930.65 || 122,780 || || Nationalized || 2002 ||
+|800
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Zambia}}|| 1,237 || 0
+| 0.00% || 608.42 || 10,547 || || || 2006 ||
+|894
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Slovenia}}|| 1,209 || 503 
+| 41.60% ||{{formatnum: {{#expr: 20253/1209 round 2}} }}||{{formatnum: {{#expr: 2066000/1209 round 0}} }}|| || Nationalized || 2017 ||
+|705
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Estonia}}|| 1,161 || 132 
+| 11.37% ||{{formatnum: {{#expr: 45228/1161 round 2}} }}||{{formatnum: {{#expr: 1316000/1161 round 0}} }}|| 3,000 ||Both|| 2017 ||
+|233
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Moldova }}|| 1,151 || 0
+| 0.00% ||{{formatnum: {{#expr: 33845/1151 round 2}} }}||{{formatnum: {{#expr: 3550000/1151 round 0}} }}|| || Nationalized || 2017 ||
+|498
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Bosnia and Herzegovina}}|| 1,018 || 565 
+| 55.50% ||{{formatnum: {{#expr: 51197/1018 round 2}} }}||{{formatnum: {{#expr: 3507000/1018 round 0}} }}|| || Nationalized || 2017 ||
+|070
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Cameroon}}|| 977 || 0
+| 0.00% ||{{formatnum: {{#expr: 475442/977 round 2}} }}||{{formatnum: {{#expr: 22830000/977 round 0}} }}|| 1,104 || || 2015 ||<ref>{{cite web |title=Case Study: Camrail |url=https://ppiaf.org/sites/ppiaf.org/files/documents/toolkits/railways_toolkit/PDFs/RR%20Toolkit%20EN%20New%202017%2012%2027%20CASE3%20CAMRAIL.pdf |access-date=14 June 2019 |publisher=The World Bank |archive-date=17 December 2019 |archive-url=https://web.archive.org/web/20191217040414/https://ppiaf.org/sites/ppiaf.org/files/documents/toolkits/railways_toolkit/PDFs/RR%20Toolkit%20EN%20New%202017%2012%2027%20CASE3%20CAMRAIL.pdf |url-status=live }}</ref>
+|120
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Ecuador}}|| 966 || 0
+| 0.00% || 293.54 || 14,810 || 1,131 (1930)|| || 2006 ||<ref name="CIA" /><ref name=":2" /> Services ceased 2020 
+|218
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Ghana}}|| 953 || 0
+| 0.00% || 250.30 || 25,429 || || || 2006 ||
+|288
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Senegal}}|| 906 || 55
+| 6.0% ||{{formatnum: {{#expr: 196712/906 round 2}} }}||{{formatnum: {{#expr: 14980000/906 round 0}} }}|| || || 2015 ||<ref name="adbg" />
+|686
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|United Arab Emirates}}|| 900 || 0
+| 0.00% || 92.8 || 12,252 || 900 || Nationalized || 2023 ||
+|784
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Botswana}}|| 888 || 0
+| 0.00% ||{{formatnum: {{#expr: 581730/888 round 2}} }}||{{formatnum: {{#expr: 2209000/888 round 0}} }}|| || || 2014 ||
+|072
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Madagascar}}|| 848 || 0
+| 0.00% ||{{formatnum: {{#expr: 587041/848 round 2}} }}||{{formatnum: {{#expr: 24230000/848 round 0}} }}|| || || 2015 ||<ref name="adbg" />
+|450
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Guinea}}|| 837 || 0
+| 0.00% || 293.74 || 11,926 || || || 2006 ||<ref name="CIA" />
+|324
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Gabon}}|| 810 || 0
+| 0.00% || 330.45 || 1,858 || || || 2007 ||
+|266
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Malawi}}|| 797 || 0
+| 0.00% || 148.66 || 18,696 || || || 2007 ||
+|454
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Republic of the Congo}}|| 795 || 0
+| 0.00% || 430.19 || 5086 || || Nationalized || 2006 ||
+|178
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Benin}}|| 758 || 0
+| 0.00% || 148.58 || 11,581 || || || 2006 ||
+|204
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Mali}}|| 729 || 0
+| 0.00% ||{{formatnum: {{#expr: 1240192/729 round 2}} }}||{{formatnum: {{#expr: 16480000/729 round 0}} }}|| || || 2013 ||
+|466
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Mauritania}}|| 728 || 0
+| 0.00% || 1,415.80 || 4,753 || || Nationalized || 2008 ||
+|478
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Armenia}}|| 703 || 703 
+| 100.00% ||{{formatnum: {{#expr: 29743/703 round 2}} }}||{{formatnum: {{#expr: 2930000/703 round 0}} }}|| || Operation and maintenance under concession to Russian state railway company || 2016 ||
+|051
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|North Macedonia}} || 683 || 313 
+| 45.83% ||{{formatnum: {{#expr: 25713/683 round 2}} }}||{{formatnum: {{#expr: 2074000/683 round 0}} }}|| || Nationalized || 2017 ||
+|807
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Cambodia}}|| 650 || 0
+| 0.00% ||{{formatnum: {{#expr: 181035/650 round 2}} }}||{{formatnum: {{#expr: 16246000/650 round 0}} }}|| || Nationalized || 2018 ||<ref>{{cite web |date=3 November 2018 |title=Railway Services |url=https://mpwt.gov.kh/en/public-services/railway-services |work=Cambodia Ministry of Public Works and Transport |access-date=27 June 2021 |archive-date=5 April 2022 |archive-url=https://web.archive.org/web/20220405033547/https://www.mpwt.gov.kh/en/public-services/railway-services |url-status=live }}</ref>
+|116
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Ivory Coast}} || 639 || 0
+| 0.00% || 504.64 || 30,889 || || || 2007 ||
+|384
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Burkina Faso}}|| 622 || 0
+| 0.00% || 440.84 || 25,291 || || || 2006 ||
+|854
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Tajikistan}}|| 616 || 0
+| 0.00% || 232.31 || 11,167 || || Nationalized || 2007 ||
+|762
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Fiji}}|| 597 || 0
+| 0.00% || 30.61 || 1,442 || || || 2006 ||<ref name="CIA" /> 
+|242
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Togo}}|| 568 || 0
+| 0.00% || 100 || 10,613 || || || 2006 ||<ref name="CIA" /> 
+|768
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|El Salvador}}|| 562 || 0
+| 0.00% || 37.44 || 10,221 || || || 2007 ||
+|222
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Philippines}}|| 532 || 53
+| 10.01%
+| 560.15 || 211,800
+| 1,352 (1940)||Nationalized || 2021 ||<ref name=":2" />
+|608
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Dominican Republic}}|| 517 || 0
+| 0.00% || 94.14 || 18,141 || || || 2006 ||<ref name="CIA" /> 
+|214
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Liberia}}|| 490 || 0
+| 0.00% || 227.28 || 8,151 || || Private|| 2006 ||<ref name="CIA" />
+|430
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Laos}}|| 424 || 414
+| 97.64% || 561.2 || 17,587 || || Nationalized (operated by China) || 2021 ||
+|418
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Kyrgyzstan}}|| 417 || 0
+| 0.00% ||{{formatnum: {{#expr: 199900/417 round 2}} }}||{{formatnum: {{#expr: 5607000/417 round 0}} }}|| || || 2012 ||
+|417
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in| Panama}}|| 355 || 0
+| 0.00% || 212.45 || 9,594 || || || 2006 ||<ref name="CIA" />
+|591
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in| Venezuela}}|| 336 || 0
+| 0.00% || 2,714.43 || 87,458 || 1020 (1950)|| || 2006 ||<ref name=":2" />
+|862
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in| Albania}}|| 334 || 0
+| 0.00% ||{{formatnum: {{#expr: 28748/334 round 2}} }}||{{formatnum: {{#expr: 2873000/334 round 0}} }}|| || Nationalized with private operators|| 2016 ||
+|008
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Eritrea}}|| 306 || 0
+| 0.00% || 384.31 || 17,170 || || Nationalized || 2006 ||<ref name="CIA" />
+|232
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Eswatini}}|| 301 || 0
+| 0.00% || 57.69 || 3,940 || || || 2008 ||
+|748
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Singapore}}|| 285 || 284 
+| 99.7% || 2.56 || 20,892 || || State owned infrastructure with passenger operations contracted out || 2026 ||{{efn|Includes: [[Mass Rapid Transit (Singapore)|MRT]] ({{nowrap|246.6 km}}<ref name="LTA2024">{{cite web |title=Rail Length (km) At End-of-Year |url=https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/statistics/pdf/Rail_Length_2024.pdf |publisher=[[Land Transport Authority]] |date=2024}}</ref>), [[Light Rail Transit (Singapore)|LRT]] ({{nowrap|28.8 km}}<ref name="LTA2024" />), [[Changi Airport Skytrain]] ({{nowrap|6.4 km}}<ref>{{cite journal |last1=Kashiwa |first1=Makoto |last2=Mochidome |first2=Hiroyuki |last3=Yamamoto |first3=Arata |title=Automated People Mover "Crystal Mover" for Singapore Changi International Airport |journal=Mitsubishi Heavy Industries, LTD. Technical Review |date=July 2007 |volume=44 |issue=2 |page=1 |url=https://www.mhi.com/technology/review/sites/g/files/jwhtju2326/files/tr/pdf/e442/e442010.pdf}}</ref>), [[Sentosa Express]] ({{nowrap|2.1 km}}<ref>{{cite web |title=Fact Sheet for Sentosa Express |url=https://www.hitachi.asia/wp-content/uploads/2022/01/20061204b.pdf |publisher=[[Hitachi]]}}</ref>), [[KTM Intercity]] (Shuttle Tebrau, approximately {{nowrap|1 km}} in Singapore, unelectrified)}}<ref>{{Cite web |title=Land area (sq. km) — Singapore {{!}} Data |url=https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SG |access-date=2025-11-15 |website=data.worldbank.org |archive-date=11 August 2022 |archive-url=https://web.archive.org/web/20220811032646/https://data.worldbank.org/indicator/AG.LND.TOTL.K2?locations=SG |url-status=live }}</ref><ref>{{Cite web |title=Singapore Population (2022) — Worldometer |url=https://www.worldometers.info/world-population/singapore-population/ |access-date=2025-11-15 |website=www.worldometers.info |language=en |archive-date=29 July 2022 |archive-url=https://web.archive.org/web/20220729024229/https://www.worldometers.info/world-population/singapore-population/ |url-status=live }}</ref>
+|702
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Costa Rica}}|| 278 || 0
+| 0.00% || 183.81 || 16,416 || || || 2007 ||<ref name="CIA" />
+|188
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Luxembourg}}|| 275 || 275 
+| 100.00% ||{{formatnum: {{#expr: 2586/275 round 2}} }}||{{formatnum: {{#expr: 590667/275 round 0}} }}|| 534 (1920–1940)|| Nationalized || 2017 ||<ref name=":2" />
+|442
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Hong Kong}}|| 268 || 268
+| 100.00% ||{{formatnum: {{#expr: 1108/218 round 2}} }}||{{formatnum: {{#expr: 7230000/218 round 0}} }}|| || Nationalized (''de facto'') || 2014 ||<ref>{{cite web |url=https://www.thb.gov.hk/eng/psp/publications/transport/publications/rds2014.pdf |title=Railway Development Strategy |work=Hong Kong Transport and Housing Bureau |date=September 2014 |access-date=27 June 2021 |archive-date=23 October 2019 |archive-url=https://web.archive.org/web/20191023061016/https://www.thb.gov.hk/eng/psp/publications/transport/publications/rds2014.pdf |url-status=live }}</ref>
+|344
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Montenegro}}|| 250 || 225 
+| 90.00% ||{{formatnum: {{#expr: 13812/250 round 2}} }}||{{formatnum: {{#expr: 622471/250 round 0}} }}|| || Nationalized || 2017 ||
+|499
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|South Sudan}}|| 248 || 0 || 0.00% || 2,598.10 || 48,864 || || || || || 728
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Suriname}} || 166 || 0
+| 0.00% || 986.87 || 3,163 || || || 2001 ||<ref name="CIA" /> activity ceased 1980's
+|740
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Niger}}|| 143 || 0 || 0.00% || 8,860.14 || 171,220 || ||Private || || || 562
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Guyana}} || 127 || 0
+| 0.00% || 1,149.57 || 4,197 || 166 (1920)|| || 2001 est. ||<ref name="CIA" /><ref name=":2" /> activity ceased around 2007
+|328
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Djibouti}}|| 93 || 81
+| 86.9% || 252.17 || 9,203 || 80 || || 2016 ||{{efn|name=Djibouti-inflation|{{nowrap|81 km}} electrified main line of the [[Addis Ababa–Djibouti Railway]] plus {{nowrap|12 km}} unelectrified continuation to port.<ref name="Ethiopia-Djibouti-handbook" /> Main line length may include a few kilometres within Ethiopia between the border station in [[Dewele]] and the political border.}}<ref name="Ethiopia-Djibouti-handbook">{{Citation |author1=[[China Civil Engineering Construction Corporation|CCECC]]-[[China Railway Group Limited|CREC]] JV Project Office |title=亚吉铁路运营维护管理方案 |date=2017-06-20 |language=zh |trans-title=Ethiopia-Djibouti Railway Operation and Maintenance Handbook}}</ref><ref name="dpworld-doraleh">{{cite web |last=Mahdi Miad |title=Ethiopia-Djibouti Railway Line to Start Early 2016 {{pipe}} DP World – Doraleh Website |url=http://www.dpworld-doraleh.com/diesel-wagons-to-transport-cargo-as-rail-electrification-intensifies/ |url-status=dead |archive-url=https://web.archive.org/web/20170731030827/http://www.dpworld-doraleh.com/diesel-wagons-to-transport-cargo-as-rail-electrification-intensifies/ |archive-date=31 July 2017 |access-date=7 May 2017 |publisher=dpworld-doraleh.com}}</ref>
+|262
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Sierra Leone}}|| 84 || 0
+| 0.00% || 854.05 || 69,857 || 544 (1920)|| || 2001 ||<ref name="CIA" /><ref name=":2" />
+|694
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Qatar}}|| 82 || 82 || 100.00% || 141.11 || 34,091 || || || || || 634
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Afghanistan}}|| 75 || 0
+| 0.00% || 8,696.40 || 418,827 || || Nationalized (operated by neighbouring countries)|| 2011 ||<ref>{{cite web |date=21 December 2011 |title=Afghanistan opens first ever train route |url=https://www.telegraph.co.uk/news/worldnews/asia/afghanistan/8970647/Afghanistan-opens-first-ever-train-route.html |access-date=4 November 2014 |website=Telegraph.co.uk |archive-date=26 December 2018 |archive-url=https://web.archive.org/web/20181226010211/https://www.telegraph.co.uk/news/worldnews/asia/afghanistan/8970647/Afghanistan-opens-first-ever-train-route.html |url-status=live }}</ref>
+|004
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Honduras}}|| 67 || 0
+| 0.00% || 160.36 || 11,753 || 785 (1993)|| || 2006 ||<ref name="CIA" />
+|340
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Jamaica}}|| 65 || 0
+| 0.00% || 40.41 || 9,948 || 348 (1950)|| || 2003 ||<ref name="CIA" /><ref name=":2" />
+|388
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Saint Kitts and Nevis}}|| 58 || 0
+| 0.00% || 5.22 || 1,040 || || || 2006 ||<ref name="CIA" />
+|659
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Nepal}}|| 57 || 0
+| 0.00% ||{{formatnum: {{#expr: 147181/57 round 2}} }}||{{formatnum: {{#expr: 29300000/57 round 0}} }} || 146 || || 2017 ||{{citation needed|date=April 2025}}
+|524
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Paraguay}}|| 38 || 0
+| 0.00% || 11,298.67 || 173,056 || 376 || || 2006 ||<ref name="CIA" />
+|600
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Mauritius}}|| 30 || 30
+| 100.00% || 68 || 42,182 || 206 (1904–1928)<ref>{{cite web|access-date=12 October 2024 |date=2004 |language=fr |title=Régis Closel raconte l'histoire du chemin de fer à Maurice |url=https://lexpress.mu/s/article/r%C3%A9gis-closel-raconte-lhistoire-du-chemin-de-fer-%C3%A0-maurice |website=Lexpress.mu}}<!-- auto-translated from French by Module:CS1 translator -->.</ref> ||Nationalized || 2024 ||LRT
+|480
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Puerto Rico}}|| 17 || 17
+| 100.00% || 143.65 || 38,810 || 370 || || 2006 ||<ref name="CIA" />
+|630
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Brunei}} || 13 || 0
+| 0.00% || 443.46 || 30,692 || || || 2001 est. ||<ref name="CIA" /> see next table
+| 096
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Macau}}|| 13 || 13
+| 100.00% || 9.83 || 6,200 || 13 (since 2023)|| Nationalized || 2023 ||<ref>{{cite web|access-date=13 October 2024 |date=2023 |language=en |title=LRT Taipa Line train service officially extends to Barra Station |url=https://www.mlm.com.mo/en/news_detail/article/lpw0dsvl.html |website=Macao Light Rapid Transit Corporation}}</ref> LRT
+|446
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Liechtenstein}}|| 9 || 9
+| 100.00% || 17.78 || 4,017 || 9 (since 1872) || Nationalized (operated by Austria)|| 2024 ||<ref name="CIA" />
+|438
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Nauru}}|| 3.9 || 0
+| 0.00% || 4.20 || 2,000 || || || 2001 ||<ref name="CIA" />
+|520
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Monaco}}|| 1.7 || 1.7
+| 100.00% || 1.18 || 20,588 || 3.5 (1868–1958) || Nationalized (operated by France)|| 2024 ||<ref name="CIA" />
+|492
+|-
+| style="text-align:left;" |{{flag+link|Rail transport in|Guatemala}} || 1.6 || 0
+| 0.00% || 123.04 || 16,228 || 799.8 || Private || 2004 ||Cross-border line from Mexico, otherwise ceased 2007
+|320
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Lesotho}}|| 1.6 || 0
+| 0.00% || 10,118.33 || 723,667 || || || 1995 ||<ref name="CIA" />
+|426
+|-
+| style="text-align:left;" | {{flag+link|Rail transport in|Vatican City}}|| 0.3 || 0
+| 0.00% || 1.47 || 3,333 || 0.3 (since 1934) || Nationalized (operated by Italy) || 2024 ||
+|336
+|- class="static-row-header " style="font-weight:bold;"
+| style="text-align:left;" |{{flag+link|Rail transport in|the European Union}}{{efn|The European Union (EU) is an [[Economic and Monetary Union of the European Union|economic]] and [[Politics of the European Union|political]] union of {{EUnum}} [[Member state of the European Union|member states]] that are located [[Outermost regions|primarily]]<!--Please do not remove this. Parts of Spain and France are outside Europe, and the geographical location of Cyprus is not clear. This word has been extensively discussed.--> in Europe. The EU is included as a separate entity because it has many attributes of independent nations, being much more than a free-trade association such as ASEAN, NAFTA, or Mercosur.<ref name="EU-entity">{{cite web |last=CIA |author-link=Central Intelligence Agency |date=2014 |title=The World Factbook |url=https://www.cia.gov/the-world-factbook/countries/european-union/ |access-date=15 March 2015 |quote=Although the EU is not a federation in the strict sense, it is far more than a free-trade association such as ASEAN, NAFTA, or Mercosur, and it has certain attributes associated with independent nations: its own flag, currency (for some members), and law-making abilities, as well as diplomatic representation and a common foreign and security policy in its dealings with external partners. Thus, inclusion of basic intelligence on the EU has been deemed appropriate as a new, separate entity in The World Factbook. |archive-date=22 January 2021 |archive-url=https://web.archive.org/web/20210122190105/https://www.cia.gov/the-world-factbook/countries/european-union/ |url-status=dead }}</ref> Transport and [[trans-European networks]] are among the shared competencies between the EU and member states.
+As the EU is not a country, the United States is the first ranked country on these lists.
+}}|| 202,100 || 115,220
+| 56.98% || data-sort-value="20.33" | 20.33 ||{{formatnum: {{#expr:  446828803/211430 round 2}} }}|| || Both || 2024 ||
+|
+|- class="static-row-header " style="font-weight:bold;"
+! style="text-align:left;" |World
+! style="text-align:left;" |1,384,091
+! style="text-align:right;" |448,313
+! style="text-align:right;" |32.73%
+! style="text-align:right;" |107.95
+! style="text-align:right;" |372.12
+! style="text-align:right;" |4,814
+! style="text-align:right;" |
+! style="text-align:left;" |2021
+! style="text-align:right;" |<ref name="CIA" />
+|
+|}
+;Notes
+{{notelist}}
+
+== Active network size by region ==
+{{Pie chart
+| radius = 120
+| legend = true
+| thumb = left
+| caption = Operational length in km:
+| value1 = 380583
+| color1 = #FFB30C
+| label1 = Asia:
+| value2 = 376924
+| color2 = #0079D1
+| label2 = Europe:
+| value3 = 302968.6
+| color3 = #F02329
+| label3 = North America:
+| value4 = 85476.6
+| color4 = #000000
+| label4 = Africa:
+| value5 = 82478
+| color5 = #ff6600
+| label5 = South America:
+| value6 = 37652.9
+| color6 = #00A750
+| label6 = Oceania:
+| value7 = 0
+| color7 = #ffffff
+| label7 = Antarctica:
+}}
+
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers" style="font-size:95%"
+! rowspan=2| Region
+! rowspan=2| Continent
+! colspan=2| Length (km)
+! rowspan=2|% of the total<br />electrified
+! colspan=2| (per route km)
+|-
+! data-sort-type="number" | Total
+! data-sort-type="number" | Electrified
+! data-sort-type="number" | Area (km<sup>2</sup>)
+! data-sort-type="number" | Population
+|-
+| colspan="2" | [[Africa]]
+| 85,476.6<!-- {{sum|4560|2761|758|888|622|977|795|92|4096|7024|306|301|2185|810|953|837|639|2541|1.6|490|848|797|729|728|30|2109|3249|2382|143|3600|906|84|20953|248|6084|2600|568|2165|1244|1237|3136}} -->
+| 4,600<!--{{sum|480|0|0|0|0|0|0|0|852|62|0|0||1401|0|0|0|0|0|0|0|0|0|0|0|30|1022|0|0|0|0|0|0|0|0|440|0|0|0|0|313}} -->
+| {{percentage|4600|85476.6|2}}
+| 355.30
+| 16,304
+|-
+| colspan=2| [[Asia]]{{efn|includes [[Caucasus]] countries and [[Turkey]].}}
+| 380,583 <!-- {{sum|75|703|2944|4458|13|650|159000|1576|268|69800|8260|16998|2032|1511|16704|15530|417|424|13|2041|1810|11025|57|5735|7791|532|82|5590|270|4837|1561|2750|1782|616|4845|13919|5080|900|4669|3315}} -->
+| 233,331.1 <!-- {{sum|0|703|1278|20|0|0|119000|1288|268|69154|621|2200|0|700|12559|4200|0|414|13|1028|0|0|0|3894|27.1|53|82|453|270|3787|0|0|1300|0|107|7412|0|0|2500|0}} -->
+| {{percentage|233331.1|380583|2}}
+| 117.13
+| 12,335
+|- class="static-row-header"
+| {{flag|ASEAN}}
+| Asia
+| 31,375 <!-- {{sum|13|650|8260|424|2041|11025|532|270|4845|3315}} -->
+| 2,493 <!-- {{sum|0|0|621|414|1028|0|53|270|107|0}} -->
+| {{percentage|2493|31375|2}}
+| 144.14
+| 21,778
+|-
+| colspan=2| [[Europe]]
+| 376,924 <!--{{sum|334|4859|5459|3607|1018|4029|2604|9567|2610|1161|5926|27483|33351|2240|7945|2400|24567|1860|9|1910|275|1151|1.7|250|3055|683|4240|19576|2527|20077|105000|3764|3626|1209|16355|10912|5317|19787|16179|0.3}} -->
+| 207,070.7 <!-- {{sum|0|3650|874|2960|565|3005|985|3237|964|132|3270|16067|30851|764|2889|53|12205|257|9|156|275|0|1.7|225|2314|313|2985|12236|1791|6600|54054|1279|1587|503|11127|8186|5317|9319|6065|0}} -->
+| {{percentage|207070.7|376924|2}}
+| 27.02
+| 1,977
+|- class="static-row-header"
+| {{flag|European Union}}
+| Europe
+| 211,430
+| 118,363
+| {{percent|118363|211430|2}}
+| 20.33
+| 2,113
+|-
+| colspan=2| [[North America]]
+| 302,968.6 <!-- {{sum|49422|278|8193|517|562|1.6|67|65|23389|355|17|58|220044}} -->
+| 2,959.7 <!-- {{sum|129|0|0|0|0|0|0|0|802.7|0|17|0|2011}} -->
+| {{percentage|2959.7|302968.6|2}}
+| 815.56
+| 1,955
+|-
+| colspan=2| [[Oceania]]
+| 37,652.9 <!-- {{sum|32924|597|3.9|4128}} -->
+| 3,954 <!-- {{sum|3448|0|0|506}} -->
+| {{percentage|3954|37652.9|2}}
+| 239.02
+| 1,181
+|-
+| colspan=2| [[South America]]
+| 82,478 <!-- {{sum|36966|1954|29817|6634|1663|966|127|38|2020|166|1791|336}} -->
+| 9,915 <!-- {{sum|190|0|9025|700|0|0|0|0|0|0|0|0}} -->
+| {{percentage|9915|82478|2}}
+| 216.30
+| 5,265
+|}
+
+==Countries without active network==
+===Former operators===
+{| class="wikitable sortable static-row-numbers" style="font-size:95%"
+|+ Countries with defunct rail networks<ref name=":0">{{Cite web |last=Williams |first=Glyn |title=Railways of the World |url=https://sinfin.net/railways/world/index.html |access-date=14 March 2023}}</ref>
+!Country
+!Comment
+![[ISO 3166-1 numeric|ISO 3166-1]]
+|-
+|{{Flagcountry|Antigua and Barbuda}}
+|Had agricultural / industrial lines
+|028
+|-
+|{{flagcountry|The Bahamas}}
+|Had a plantation railway
+|044
+|-
+|{{Flagcountry|Barbados}}
+|Had a public railway. Has a 3&nbsp;km tourist line opened in 2019.
+|052
+|-
+|{{flagcountry|Belize}}
+|Had one public railway and a number of private lines
+|084
+|-
+|{{flagcountry|Brunei}}
+|Has a 4&nbsp;km section of pier railway (so is outside the definition for this article)
+|096
+|-
+|{{flagcountry|Burundi}}
+|Had an internal port railway
+|108
+|-
+|{{flagcountry|Cape Verde}}
+|Had a harbour railway
+|132
+|-
+|{{flagcountry|Central African Republic}}
+|Had a short portage railway
+|140
+|-
+|{{flagcountry|Comoros}}
+|Had plantation railways
+|174
+|-
+|{{flagcountry|Cyprus}}
+|[[Cyprus Government Railway]] operated 1905 to 1951
+|196
+|-
+|{{Flagcountry|Dominica}}
+|Had a forestry railway
+|212
+|-
+|{{flagcountry|Equatorial Guinea}}
+|Had a line on Isla de Bioko
+|226
+|-
+|{{flagcountry|Gambia}}
+|Had minor port / industrial lines
+|270
+|-
+|{{Flagcountry|Grenada}}
+|Had a very minor industrial line
+|308
+|-
+|{{flagcountry|Guinea-Bissau}}
+|
+|624
+|-
+|{{flagcountry|Guyana}}
+|Had a number of public lines until the 1970s and industrial lines until around 2007<ref>{{cite web|url=https://guyanachronicle.com/2023/06/20/local-railway-system-could-return|title=Guyana railway could return|publisher=Guyana Chronicle|access-date=1 November 2023}}</ref>
+|328
+|-
+|{{flagcountry|Haiti}}
+|Rails still in Port-au-Prince from railway from factories to port, left out of service since the 1970s.
+|332
+|-
+|{{flagcountry|Iceland}}
+|Had short industrial lines, see [[Rail transport in Iceland]] for proposals
+|352
+|-
+|{{flagcountry|Jordan}}
+|Had passenger and freight lines, see [[Rail transport in Jordan]]
+|400
+|-
+|{{Flagcountry|Kiribati}}
+|Had industrial lines
+|296
+|-
+|{{flag+link|Rail transport in|Lebanon}} 
+|Had from 1890 until 1970 (future projects to build a railway from Tyre to Tripoli)
+|422
+|-
+|{{flagcountry|Libya}}
+|1912 to 1965 (peak length of 399&nbsp;km<ref name=":2" />); (network under construction in 2008–2011, but works stopped, see [[Libyan Railways]])
+|434
+|-
+|{{flagcountry|Malta}}
+|Had a railway line from 1883 until 1931 (11&nbsp;km) and a three line tramway network from 1905 until 1929 (circa 14&nbsp;km)
+|470
+|-
+|{{flagcountry|Federated States of Micronesia}}
+|
+|583
+|-
+|{{flagcountry|Nicaragua}}
+|Suspended in September 2001
+|558
+|-
+|{{flagcountry|Oman}}
+|Proposals as part of [[Gulf Railway]]. Has a short tourist line at the Al Hoota Cave.
+|512
+|-
+|{{Flagcountry|Palau}}
+|Had an industrial line. Has a short tourist monorail (of small gauge)
+|585
+|-
+|{{flagcountry|Papua New Guinea}}
+|Had numerous plantation and mining railways, all closed by the early 1990s. Line from [[Lae]] to [[Vanimo]] proposed (see [[Transport in Papua New Guinea]]).
+|598
+|-
+|{{Flagcountry|Rwanda}}
+|Had industrial lines, out of use since the 1990s. Lines to Uganda and/or Tanzania (see [[Isaka–Kigali Standard Gauge Railway]]) proposed
+|646
+|-
+|{{Flagcountry|Saint Lucia}}
+|
+|662
+|-
+|{{flagcountry|Samoa}}
+|
+|882
+|-
+|{{flagcountry|San Marino}}
+|A short section ({{convert|800|m|mi|1|disp=or}}) of the [[Ferrovia Rimini–San Marino|electric railway]] that linked Rimini (Italy) and San Marino City until 1944 has been restored.
+|674
+|-
+|{{Flagcountry|Sao Tome}}
+|
+|678
+|-
+|{{flagcountry|Solomon Islands}}
+|Small railways used to transport [[banana]]s and [[copra]], all closed by 1970.
+|090
+|-
+|{{flagcountry|Somalia}}
+|[[Mogadishu–Villabruzzi Railway]] existed from 1914 to 1941
+|706
+|-
+|{{flagcountry|Suriname}}
+|
+|740
+|-
+|{{flagcountry|Tonga}}
+|
+|776
+|-
+|{{flagcountry|Trinidad and Tobago}}
+|[[Trinidad Government Railway]] from 1876 until 1968; [[Trinidad Rapid Railway]] was planned but cancelled
+|780
+|-
+|{{flagcountry|Vanuatu}}
+|Suggested to have had a line on [https://sinfin.net/railways/world/vanuatu.html Efate]
+|548
+|-
+|{{flagcountry|Yemen}}
+|Had lines from the mountains to [[Aden]] and [[Al Hudaydah]], all closed by 1929
+|887
+|}
+
+{{flagcountry|Bermuda}}, a [[British overseas territory]], had a [[Bermuda Railway|railway]] operating from 1931 to 1948.<br />
+{{flagcountry| Falkland Islands}}, a [[British overseas territory]], had a [[Camber Railway|railway]] operating from 1915 to late 1920's.<ref>{{Cite web | title=The Camber Railway, Falkland Islands | url=http://www.britlink.org/camber.html | archive-url=https://web.archive.org/web/20110326063910/http://www.britlink.org/camber.html | archive-date=2011-03-26 | access-date=2026-08-31}}</ref>
+
+===Never had a network===
+{| class="wikitable sortable static-row-numbers" style="font-size:95%"
+|+Countries which never had railways<ref name=":0"/> 
+!Country
+!Comment
+![[ISO 3166-1 numeric|ISO 3166-1]]
+|-
+|{{flagcountry|Andorra}}
+|There are proposals to construct a line
+|020
+|-
+|{{flagcountry|Bahrain}}
+|Proposed as part of [[Gulf Railway]]
+|048
+|-
+|{{flagcountry|Bhutan}}
+|A link to India is proposed
+|064
+|-
+|{{flagcountry|Chad}}
+|See [[Rail transport in Chad]] for proposals
+|148
+|-
+|{{flagcountry|East Timor}}
+|
+|626
+|-
+|{{flagcountry|Kuwait}}
+|Proposed as part of [[Gulf Railway]]
+|414
+|-
+|{{flagcountry|Maldives}}
+|
+|462
+|-
+|{{flagcountry|Marshall Islands}}
+|
+|584
+|-
+|{{Flagcountry|Saint Vincent}}
+|
+|670
+|-
+|{{flagcountry|Seychelles}}
+|
+|690
+|-
+|{{flagcountry|Tuvalu}}
+|
+|798
+|}
+
+==See also==
+* [[List of countries by rail usage]]
+* [[Rail transport by country]]
+* [[List of high-speed railway lines]]
+
+== References ==
+;notes
+{{notelist}}
+;references
+{{Reflist|3}}
+{{Transport country lists}}
+{{Portal bar|Transport|Companies|Lists}}
+
+[[Category:Rail transport-related lists|Transport network size]]
+[[Category:Rail transport-related lists by country|Network size]]
+[[Category:Rail transport by country|*]]
+[[Category:Rail transport networks]]
+[[Category:Lists by size|Rail transport network]]
