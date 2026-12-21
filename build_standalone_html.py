@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Build a zero-dependency, standalone single-file HTML version of the
-"Right- vs. Left-Hand Road & Rail Traffic Around the World" interactive map,
+"World Traffic Handedness" interactive map,
 powered by bundled inline d3-geo + d3-array + topojson-client.
 
 Inputs (in the script's directory, e.g. traffic-handedness-map/):
@@ -24,8 +24,9 @@ DATA_PATH = BASE_DIR / "world-traffic-data.json"
 VENDOR_DIR = BASE_DIR / "vendor"
 OUT_PATH = BASE_DIR / "traffic-world-map.html"
 
-REGION_LIST = ["Africa", "Americas", "Asia", "Europe", "Oceania"]
-CAT_LIST = ["rht", "rht_switched", "lht", "lht_switched"]
+REGION_LIST = ["Africa", "Americas", "Antarctica", "Asia", "Europe", "Oceania"]
+SIDE_LIST = ["RHT", "LHT", "NA"]
+CAT_LIST = ["rht", "rht_switched", "lht", "lht_switched", "na"]
 RAIL_LIST = ["rht", "lht", "mixed", "none"]
 
 
@@ -38,7 +39,7 @@ def build_compact_tuples(countries: list[dict]) -> list[list]:
                 c["id"],
                 c["name"],
                 1 if c["kind"] == "point" else 0,
-                1 if c["side1850"] == "LHT" else 0,
+                SIDE_LIST.index(c["side1850"]),
                 CAT_LIST.index(c["category"]),
                 RAIL_LIST.index(c["railInitialSide"]),
                 REGION_LIST.index(c["region"]),
@@ -58,7 +59,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Right- vs. Left-Hand Road &amp; Rail Traffic Around the World</title>
+<title>World Traffic Handedness</title>
 <style>
   :root {
     --bg: #ffffff;
@@ -76,6 +77,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     --lht: #d97706;
     --teal: #0891b2;
     --mismatch: #dc2626;
+    --na: #64748b;
     --muted: #9ca3af;
     --dim: #cbd5e1;
     --primary-bg: #111827;
@@ -106,6 +108,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       --lht: #f59e0b;
       --teal: #06b6d4;
       --mismatch: #f87171;
+      --na: #6b7280;
       --muted: #4b5563;
       --dim: #2a3140;
       --primary-bg: #f3f4f6;
@@ -130,6 +133,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     --lht: #f59e0b;
     --teal: #06b6d4;
     --mismatch: #f87171;
+    --na: #6b7280;
     --muted: #4b5563;
     --dim: #2a3140;
     --primary-bg: #f3f4f6;
@@ -494,6 +498,25 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   th.sortable:hover { color: var(--text); }
   th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; }
   tbody tr:hover td { background: var(--bg-subtle); }
+  .status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    white-space: nowrap;
+    border: 1px solid var(--border);
+    background: var(--bg-subtle);
+    color: var(--text);
+  }
+  .status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    flex-shrink: 0;
+  }
 
   .search-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 12px; }
   .search-input { width: min(420px, 100%); }
@@ -535,11 +558,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <div class="container">
   <header class="page-header">
     <div>
-      <h1>Right- vs. Left-Hand Road &amp; Rail Traffic Around the World</h1>
+      <h1>World Traffic Handedness</h1>
       <p class="subtitle">
-        Interactive D3-geo standalone map of 209 jurisdictions (all 195 UN-recognized countries plus 14 notable
-        territories) with Natural Earth, Equal Earth, and draggable 3D Globe projections, an 1850–2026 playable
-        timeline, mainline rail handedness, and the 28 road-vs.-rail mismatches.
+        Interactive D3-geo standalone map of 211 jurisdictions (all 195 UN-recognized countries plus 16 territories,
+        including Antarctica and the French Southern and Antarctic Lands) with Natural Earth, Equal Earth, and
+        draggable 3D Globe projections, an 1850–2026 playable timeline, mainline rail handedness, and the 28
+        road-vs.-rail mismatches.
       </p>
     </div>
     <div class="header-actions">
@@ -556,9 +580,11 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   <section class="section">
     <h2>Global overview</h2>
     <p class="prose">
-      In 1850, left-hand road traffic held the global majority across the 209 mapped jurisdictions (110 LHT vs.
-      99 RHT). Over the nineteenth and twentieth centuries, 55 jurisdictions switched roads from left to right and only
-      5 switched from right to left, moving the world to 149 RHT (71.3%) vs. 60 LHT (28.7%) today. Mainline railways
+      In 1850, left-hand road traffic held the global majority across the 209 road-network jurisdictions (110 LHT vs.
+      99 RHT, alongside 2 Antarctic territories with no public road network). Over the nineteenth and twentieth
+      centuries, 55 jurisdictions switched roads from left to right and only 5 switched from right to left, moving the
+      world to 149 RHT (71.3% of road jurisdictions) vs. 60 LHT (28.7%) today, with 2 territories marked N/A in grey.
+      Mainline railways
       tell a different story: 27 right-hand-road countries — including France, Switzerland, Italy, Belgium, Portugal,
       Sweden, China, South Korea, and Argentina — still run trains on the left, while Indonesia is the only country in
       the world with left-hand roads and right-hand trains.
@@ -587,6 +613,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           <option value="MIDDLE_EAST">Middle East</option>
           <option value="ASIA">Asia</option>
           <option value="OCEANIA">Oceania</option>
+          <option value="ANTARCTICA">Antarctica</option>
         </select>
         <button id="resetZoomBtn" class="btn quiet" type="button" style="display:none;">Reset to World</button>
         <label for="regionSelect" style="font-size:0.84rem;color:var(--text-secondary);">Filter region</label>
@@ -594,6 +621,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           <option value="ALL">All regions</option>
           <option value="Africa">Africa</option>
           <option value="Americas">Americas</option>
+          <option value="Antarctica">Antarctica</option>
           <option value="Asia">Asia</option>
           <option value="Europe">Europe</option>
           <option value="Oceania">Oceania</option>
@@ -607,7 +635,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     <div class="map-card">
       <div class="map-stage">
-        <svg id="worldMap" class="map-svg" viewBox="0 0 960 450" role="img" aria-label="World map of road and rail traffic handedness">
+        <svg id="worldMap" class="map-svg" viewBox="0 0 960 500" role="img" aria-label="World map of road and rail traffic handedness">
           <defs>
             <radialGradient id="ocean-grad" cx="42%" cy="38%" r="65%">
               <stop offset="0%" stop-color="var(--ocean-center)" />
@@ -840,9 +868,10 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       </a>
     </div>
     <div class="callout">
-      <strong>Methodology:</strong> This standalone page embeds Natural Earth 110m TopoJSON (175 countries, omitting
-      Antarctica and French Southern and Antarctic Lands) plus 34 verified ISO-centroid circular markers (209 total,
-      covering all 195 UN-recognized sovereign countries and 14 notable territories), projected live in the browser
+      <strong>Methodology:</strong> This standalone page embeds the full Natural Earth 110m TopoJSON (all 177
+      polygons, including Antarctica and the French Southern and Antarctic Lands) plus 34 verified ISO-centroid
+      circular markers (211 total, covering all 195 UN-recognized sovereign countries and 16 territories), projected
+      live in the browser
       with bundled offline <code>d3-geo</code> (Natural Earth I, Equal Earth, and 3D Orthographic Globe) and
       <code>topojson-client</code>. Rail handedness reflects national double-track mainline railways: jurisdictions
       with no railway or only short single-track/industrial spurs are marked "No mainline / single-track", while
@@ -866,9 +895,10 @@ __VENDOR_JS__
   "use strict";
 
   const W = 960;
-  const H = 450;
-  const REGIONS = ["Africa", "Americas", "Asia", "Europe", "Oceania"];
-  const CATEGORIES = ["rht", "rht_switched", "lht", "lht_switched"];
+  const H = 500;
+  const REGIONS = ["Africa", "Americas", "Antarctica", "Asia", "Europe", "Oceania"];
+  const SIDES = ["RHT", "LHT", "NA"];
+  const CATEGORIES = ["rht", "rht_switched", "lht", "lht_switched", "na"];
   const RAIL_SIDES = ["rht", "lht", "mixed", "none"];
   const MIN_YEAR = 1850;
   const MAX_YEAR = 2026;
@@ -901,13 +931,14 @@ __VENDOR_JS__
     AFRICA:        { label: "Africa",        lon: 20,   lat: 2,   flatK: 1.85, globeK: 1.55 },
     MIDDLE_EAST:   { label: "Middle East",   lon: 44,   lat: 27,  flatK: 3.7,  globeK: 2.5 },
     ASIA:          { label: "Asia",          lon: 102,  lat: 24,  flatK: 2.05, globeK: 1.65 },
-    OCEANIA:       { label: "Oceania",       lon: 142,  lat: -22, flatK: 2.2,  globeK: 1.85 }
+    OCEANIA:       { label: "Oceania",       lon: 142,  lat: -22, flatK: 2.2,  globeK: 1.85 },
+    ANTARCTICA:    { label: "Antarctica",    lon: 0,    lat: -82, flatK: 2.0,  globeK: 1.45 }
   };
 
   const TOPOLOGY = __TOPO_JSON__;
   const RAW_COUNTRIES = __DATA_JSON__;
 
-  // Decode 175 GeoJSON country features via bundled topojson-client
+  // Decode 177 GeoJSON country features via bundled topojson-client
   const GEO_FEATURES = topojson.feature(TOPOLOGY, TOPOLOGY.objects.countries).features;
   const FEATURE_BY_ID = new Map();
   GEO_FEATURES.forEach(function (f) {
@@ -920,7 +951,7 @@ __VENDOR_JS__
 
   const COUNTRIES = RAW_COUNTRIES.map(function (t) {
     const category2026 = CATEGORIES[t[4]];
-    const roadSideNow = (category2026 === "lht" || category2026 === "lht_switched") ? "LHT" : "RHT";
+    const roadSideNow = category2026 === "na" ? "NA" : (category2026 === "lht" || category2026 === "lht_switched") ? "LHT" : "RHT";
     const railInitialSide = RAIL_SIDES[t[5]];
     const events = t[10].map(function (ev) { return { year: ev[0], toSide: ev[1] === 1 ? "LHT" : "RHT" }; });
     const railEvents = t[11].map(function (rev) { return { year: rev[0], toSide: RAIL_SIDES[rev[1]], reason: rev[2] }; });
@@ -929,7 +960,7 @@ __VENDOR_JS__
       id: t[0],
       name: t[1],
       kind: isPoint ? "point" : "poly",
-      sideStart: t[3] === 1 ? "LHT" : "RHT",
+      sideStart: SIDES[t[3]] || "RHT",
       roadSideNow: roadSideNow,
       category2026: category2026,
       railInitialSide: railInitialSide,
@@ -1025,7 +1056,16 @@ __VENDOR_JS__
     });
   }
 
+  function formatRoadLabel(side) {
+    if (side === "RHT") return "Right-hand (RHT)";
+    if (side === "LHT") return "Left-hand (LHT)";
+    return "N/A (no public roads)";
+  }
+
   function formatRoadHistory(c) {
+    if (c.sideAtYear === "NA") {
+      return c.switchReason || "No public road network";
+    }
     if (c.switchedByYear && c.switchDirByYear) {
       const yr = c.switchYear ? " (" + c.switchYear + ")" : "";
       return c.switchReason ? c.switchDirByYear + yr + " — " + c.switchReason : c.switchDirByYear + yr;
@@ -1052,11 +1092,12 @@ __VENDOR_JS__
     if (st === "both_rht") return "Match: Both Right-hand";
     if (st === "both_lht") return "Match: Both Left-hand";
     if (st === "mixed") return "Mixed mainline rail";
-    return "No mainline rail";
+    return "N/A / No mainline rail";
   }
 
   function getCountryFill(c) {
     if (state.layer === "ROADS") {
+      if (c.sideAtYear === "NA") return "var(--na)";
       if (c.sideAtYear === "RHT") return c.switchedByYear ? "url(#hatch-rht)" : "var(--rht)";
       return c.switchedByYear ? "url(#hatch-lht)" : "var(--lht)";
     }
@@ -1064,14 +1105,14 @@ __VENDOR_JS__
       if (c.railAtYear === "rht") return c.railSwitchedByYear ? "url(#hatch-rht)" : "var(--rht)";
       if (c.railAtYear === "lht") return c.railSwitchedByYear ? "url(#hatch-lht)" : "var(--lht)";
       if (c.railAtYear === "mixed") return "var(--teal)";
-      return "var(--muted)";
+      return "var(--na)";
     }
     if (c.compareAtYear === "road_r_rail_l") return "var(--mismatch)";
     if (c.compareAtYear === "road_l_rail_r") return "var(--teal)";
     if (c.compareAtYear === "both_rht") return "var(--rht)";
     if (c.compareAtYear === "both_lht") return "var(--lht)";
     if (c.compareAtYear === "mixed") return "url(#hatch-mixed)";
-    return "var(--muted)";
+    return "var(--na)";
   }
 
   function swatchSvg(colorVar, hatched) {
@@ -1162,7 +1203,7 @@ __VENDOR_JS__
   });
 
   // Projection builders (via bundled d3-geo)
-  const BASE_GLOBE_R = 206;
+  const BASE_GLOBE_R = 230;
   function getActiveProjection() {
     if (state.proj === "EQUAL_EARTH") {
       return d3.geoEqualEarth().fitExtent([[14, 14], [W - 14, H - 14]], SPHERE);
@@ -1536,7 +1577,7 @@ __VENDOR_JS__
   function showTooltip(c, clientX, clientY) {
     tooltip.innerHTML =
       '<div class="tooltip-title">' + esc(c.name) + ' <span class="tooltip-meta">(' + esc(c.region) + ")</span></div>" +
-      '<div><strong>Road (' + state.year + "):</strong> " + (c.sideAtYear === "RHT" ? "Right-hand (RHT)" : "Left-hand (LHT)") + "</div>" +
+      '<div><strong>Road (' + state.year + "):</strong> " + esc(formatRoadLabel(c.sideAtYear)) + "</div>" +
       '<div class="tooltip-meta">' + esc(formatRoadHistory(c)) + "</div>" +
       '<div style="margin-top:4px;"><strong>Rail (' + state.year + "):</strong> " + esc(formatRailLabel(c.railAtYear)) + "</div>" +
       (c.railNote ? '<div class="tooltip-meta">' + esc(c.railNote) + "</div>" : "");
@@ -1602,7 +1643,7 @@ __VENDOR_JS__
         '<div><div><strong>' + esc(active.name) + "</strong> · " + esc(active.region) +
         (active.kind === "point" ? " · Point marker" : "") +
         (state.layer === "COMPARE" ? " · " + esc(formatCompareLabel(active.compareAtYear)) : "") +
-        "</div><div><strong>Road (" + state.year + "):</strong> " + (active.sideAtYear === "RHT" ? "Right-hand (RHT)" : "Left-hand (LHT)") +
+        "</div><div><strong>Road (" + state.year + "):</strong> " + esc(formatRoadLabel(active.sideAtYear)) +
         " — " + esc(formatRoadHistory(active)) + " &nbsp;|&nbsp; <strong>Rail (" + state.year + "):</strong> " +
         esc(formatRailLabel(active.railAtYear)) + (active.railNote ? " — " + esc(active.railNote) : "") + "</div></div>" +
         (state.pinnedId ? '<button id="clearPinBtn" class="btn quiet" type="button">Clear selection</button>' : "");
@@ -1626,14 +1667,15 @@ __VENDOR_JS__
     lastEvaluatedMap = new Map();
     currentEvaluated.forEach(function (c) { lastEvaluatedMap.set(c.id, c); });
 
-    let rhtU = 0, rhtS = 0, lhtU = 0, lhtS = 0;
+    let rhtU = 0, rhtS = 0, lhtU = 0, lhtS = 0, naTotal = 0;
     let rRht = 0, rLht = 0, rMix = 0, rNone = 0, rSw = 0, bothRht = 0, bothLht = 0, rRl = 0, lRr = 0;
     const switchingNow = [];
     const railSwitchingNow = [];
 
     currentEvaluated.forEach(function (c) {
       if (c.sideAtYear === "RHT") { if (c.switchedByYear) rhtS++; else rhtU++; }
-      else { if (c.switchedByYear) lhtS++; else lhtU++; }
+      else if (c.sideAtYear === "LHT") { if (c.switchedByYear) lhtS++; else lhtU++; }
+      else { naTotal++; }
       if (c.switchingNow) switchingNow.push(c);
       if (c.railAtYear === "rht") rRht++;
       else if (c.railAtYear === "lht") rLht++;
@@ -1664,6 +1706,7 @@ __VENDOR_JS__
       if (state.layer === "ROADS") {
         if (state.roadFilter === "RHT" && c.sideAtYear !== "RHT") return;
         if (state.roadFilter === "LHT" && c.sideAtYear !== "LHT") return;
+        if (state.roadFilter === "NA" && c.sideAtYear !== "NA") return;
         if (state.roadFilter === "SWITCHED_ALL" && !c.switchedByYear) return;
         if (state.roadFilter === "SWITCHED_LR" && !(c.sideAtYear === "RHT" && c.switchedByYear)) return;
         if (state.roadFilter === "SWITCHED_RL" && !(c.sideAtYear === "LHT" && c.switchedByYear)) return;
@@ -1674,7 +1717,8 @@ __VENDOR_JS__
         if (state.compareFilter === "road_r_rail_l" && c.compareAtYear !== "road_r_rail_l") return;
         if (state.compareFilter === "road_l_rail_r" && c.compareAtYear !== "road_l_rail_r") return;
         if (state.compareFilter === "MATCH_ALL" && c.compareAtYear !== "both_rht" && c.compareAtYear !== "both_lht") return;
-        if (state.compareFilter === "OTHER" && c.compareAtYear !== "mixed" && c.compareAtYear !== "none") return;
+        if (state.compareFilter === "mixed" && c.compareAtYear !== "mixed") return;
+        if (state.compareFilter === "none" && c.compareAtYear !== "none") return;
       }
       if (state.regionFilter !== "ALL" && c.region !== state.regionFilter) return;
       if (q && !c.name.toLowerCase().includes(q) && !c.switchReason.toLowerCase().includes(q) && !c.switchYear.toLowerCase().includes(q) && !c.railNote.toLowerCase().includes(q)) return;
@@ -1698,12 +1742,12 @@ __VENDOR_JS__
         { v: rhtTotal, l: "Right-hand roads (" + state.year + ")", d: rhtPct + "% · " + rhtU + " unchanged, " + rhtS + " switched L→R" },
         { v: lhtTotal, l: "Left-hand roads (" + state.year + ")", d: lhtPct + "% · " + lhtU + " unchanged, " + lhtS + " switched R→L" },
         { v: swTotal, l: "Switched roads by " + state.year, d: rhtS + " L→R · " + lhtS + " R→L" },
-        { v: 209, l: "Mapped jurisdictions", d: "175 polygons · 34 island & microstate markers" }
+        { v: COUNTRIES.length, l: "Mapped jurisdictions", d: "177 polygons · 34 markers · " + naTotal + " N/A (grey)" }
       ];
     } else if (state.layer === "RAIL") {
       metrics = [
         { v: railCounts.rht, l: "Right-hand rail (" + state.year + ")", d: ((railCounts.rht / railCounts.total) * 100).toFixed(1) + "% · " + railCounts.railSwitched + " switched by " + state.year },
-        { v: railCounts.lht, l: "Left-hand rail (" + state.year + ")", d: ((railCounts.lht / railCounts.total) * 100).toFixed(1) + "% of 209 mapped" },
+        { v: railCounts.lht, l: "Left-hand rail (" + state.year + ")", d: ((railCounts.lht / railCounts.total) * 100).toFixed(1) + "% of " + railCounts.total + " mapped" },
         { v: railCounts.mixed, l: "Mixed mainline rail", d: "Austria & Spain (regional splits)" },
         { v: railCounts.none, l: "No mainline / single-track", d: "No railway or single-track / urban-only" }
       ];
@@ -1723,7 +1767,7 @@ __VENDOR_JS__
       state.layer === "ROADS"
         ? "Solid fill = no switch yet by the selected year; diagonal hatch = switched on or before the selected year. Countries switching in the exact year are outlined in bold."
         : state.layer === "RAIL"
-          ? "Mainline double-track railway handedness across all 209 mapped jurisdictions. Hover or click any country for regional exceptions and metro splits."
+          ? "Mainline double-track railway handedness across all " + COUNTRIES.length + " mapped jurisdictions. Hover or click any country for regional exceptions and metro splits."
           : "Highlights jurisdictions where road traffic and mainline railways run on opposite sides in the selected year (coral = Road RHT / Rail LHT; teal = Road LHT / Rail RHT).";
 
     // Layer switcher
@@ -1779,6 +1823,7 @@ __VENDOR_JS__
         { v: "ALL", l: "All", c: COUNTRIES.length },
         { v: "RHT", l: "Right-hand", c: rhtTotal },
         { v: "LHT", l: "Left-hand", c: lhtTotal },
+        { v: "NA", l: "N/A", c: naTotal },
         { v: "SWITCHED_ALL", l: "All switched", c: swTotal },
         { v: "SWITCHED_LR", l: "L→R", c: rhtS },
         { v: "SWITCHED_RL", l: "R→L", c: lhtS }
@@ -1800,7 +1845,8 @@ __VENDOR_JS__
         { v: "road_r_rail_l", l: "Road R / Rail L", c: railCounts.roadRRailL },
         { v: "road_l_rail_r", l: "Road L / Rail R", c: railCounts.roadLRailR },
         { v: "MATCH_ALL", l: "Matches", c: railCounts.matchTotal },
-        { v: "OTHER", l: "Mixed / No rail", c: railCounts.otherTotal }
+        { v: "mixed", l: "Mixed", c: railCounts.mixed },
+        { v: "none", l: "N/A / No rail", c: railCounts.none }
       ];
     }
     filterPills.innerHTML = pills.map(function (p) {
@@ -1823,13 +1869,14 @@ __VENDOR_JS__
         '<span class="legend-item">' + swatchSvg("var(--rht)", false) + "Right-hand (" + rhtU + ")</span>" +
         '<span class="legend-item">' + swatchSvg("var(--rht)", true) + "Right-hand, switched L→R (" + rhtS + ")</span>" +
         '<span class="legend-item">' + swatchSvg("var(--lht)", false) + "Left-hand (" + lhtU + ")</span>" +
-        '<span class="legend-item">' + swatchSvg("var(--lht)", true) + "Left-hand, switched R→L (" + lhtS + ")</span>";
+        '<span class="legend-item">' + swatchSvg("var(--lht)", true) + "Left-hand, switched R→L (" + lhtS + ")</span>" +
+        '<span class="legend-item">' + swatchSvg("var(--na)", false) + "N/A — no public roads (" + naTotal + ")</span>";
     } else if (state.layer === "RAIL") {
       legHtml =
         '<span class="legend-item">' + swatchSvg("var(--rht)", false) + "Right-hand rail (" + railCounts.rht + ")</span>" +
         '<span class="legend-item">' + swatchSvg("var(--lht)", false) + "Left-hand rail (" + railCounts.lht + ")</span>" +
         '<span class="legend-item">' + swatchSvg("var(--teal)", false) + "Mixed mainline (" + railCounts.mixed + ")</span>" +
-        '<span class="legend-item">' + swatchSvg("var(--muted)", false) + "No mainline / single-track (" + railCounts.none + ")</span>";
+        '<span class="legend-item">' + swatchSvg("var(--na)", false) + "No mainline / single-track (" + railCounts.none + ")</span>";
     } else {
       legHtml =
         '<span class="legend-item">' + swatchSvg("var(--mismatch)", false) + "Mismatch: Road R / Rail L (" + railCounts.roadRRailL + ")</span>" +
@@ -1837,7 +1884,7 @@ __VENDOR_JS__
         '<span class="legend-item">' + swatchSvg("var(--rht)", false) + "Match: Both RHT (" + railCounts.bothRht + ")</span>" +
         '<span class="legend-item">' + swatchSvg("var(--lht)", false) + "Match: Both LHT (" + railCounts.bothLht + ")</span>" +
         '<span class="legend-item">' + swatchSvg("var(--teal)", true) + "Mixed rail (" + railCounts.mixed + ")</span>" +
-        '<span class="legend-item">' + swatchSvg("var(--muted)", false) + "No mainline (" + railCounts.none + ")</span>";
+        '<span class="legend-item">' + swatchSvg("var(--na)", false) + "N/A / No mainline (" + railCounts.none + ")</span>";
     }
     legHtml +=
       '<span class="legend-item"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="4" fill="none" stroke="var(--text-secondary)" stroke-width="1.3"/></svg>Circular dots = microstates &amp; islands (34)</span>';
@@ -1875,7 +1922,7 @@ __VENDOR_JS__
           }).join(" · ");
       } else if (state.year === MIN_YEAR) {
         timelineStrip.innerHTML =
-          "<strong>1850 baseline:</strong> 110 LHT (52.6%) vs. 99 RHT (47.4%) across 209 mapped jurisdictions — before Finland (1858) and Belgium (1899) began the modern wave of L→R switches.";
+          "<strong>1850 baseline:</strong> 110 LHT (52.6%) vs. 99 RHT (47.4%) across 209 road-network jurisdictions (plus 2 N/A Antarctic territories, 211 total) — before Finland (1858) and Belgium (1899) began the modern wave of L→R switches.";
       } else if (state.year === MAX_YEAR) {
         timelineStrip.innerHTML =
           "<strong>2026 (Today):</strong> 149 RHT (71.3%) vs. 60 LHT (28.7%). Most recent national switch: Samoa (R→L, 7 September 2009). Press Play or drag the slider to explore 1850–2026.";
@@ -1917,10 +1964,12 @@ __VENDOR_JS__
 
     // Regional breakdown
     const regRows = REGIONS.map(function (reg) {
-      let rhtRoad = 0, lhtRoad = 0, swRoad = 0, rhtRail = 0, lhtRail = 0, mixRail = 0, noRail = 0, match = 0, mismatch = 0;
+      let rhtRoad = 0, lhtRoad = 0, naRoad = 0, swRoad = 0, rhtRail = 0, lhtRail = 0, mixRail = 0, noRail = 0, match = 0, mismatch = 0;
       currentEvaluated.forEach(function (c) {
         if (c.region !== reg) return;
-        if (c.sideAtYear === "RHT") rhtRoad++; else lhtRoad++;
+        if (c.sideAtYear === "RHT") rhtRoad++;
+        else if (c.sideAtYear === "LHT") lhtRoad++;
+        else naRoad++;
         if (c.switchedByYear) swRoad++;
         if (c.railAtYear === "rht") rhtRail++;
         else if (c.railAtYear === "lht") lhtRail++;
@@ -1929,10 +1978,11 @@ __VENDOR_JS__
         if (c.compareAtYear === "both_rht" || c.compareAtYear === "both_lht") match++;
         else if (c.compareAtYear === "road_r_rail_l" || c.compareAtYear === "road_l_rail_r") mismatch++;
       });
-      const tot = rhtRoad + lhtRoad;
+      const roadTot = rhtRoad + lhtRoad;
+      const tot = roadTot + naRoad;
       return {
-        region: reg, total: tot, rhtRoad: rhtRoad, lhtRoad: lhtRoad, swRoad: swRoad,
-        lhtRoadShare: tot ? Math.round((lhtRoad / tot) * 100) + "%" : "0%",
+        region: reg, total: tot, rhtRoad: rhtRoad, lhtRoad: lhtRoad, naRoad: naRoad, swRoad: swRoad,
+        lhtRoadShare: roadTot ? Math.round((lhtRoad / roadTot) * 100) + "%" : "—",
         rhtRail: rhtRail, lhtRail: lhtRail, mixRail: mixRail, noRail: noRail,
         match: match, mismatch: mismatch
       };
@@ -1948,14 +1998,16 @@ __VENDOR_JS__
     regionalBars.innerHTML = regRows.map(function (r) {
       let segs = [], label = "";
       if (state.layer === "ROADS") {
-        segs = [{ v: r.rhtRoad, c: "var(--rht)" }, { v: r.lhtRoad, c: "var(--lht)" }];
-        label = r.rhtRoad + " RHT · " + r.lhtRoad + " LHT";
+        segs = [{ v: r.rhtRoad, c: "var(--rht)" }, { v: r.lhtRoad, c: "var(--lht)" }, { v: r.naRoad, c: "var(--na)" }];
+        label = r.naRoad > 0 && r.rhtRoad === 0 && r.lhtRoad === 0
+          ? r.naRoad + " N/A"
+          : r.rhtRoad + " RHT · " + r.lhtRoad + " LHT" + (r.naRoad > 0 ? " · " + r.naRoad + " N/A" : "");
       } else if (state.layer === "RAIL") {
-        segs = [{ v: r.rhtRail, c: "var(--rht)" }, { v: r.lhtRail, c: "var(--lht)" }, { v: r.mixRail, c: "var(--teal)" }, { v: r.noRail, c: "var(--muted)" }];
+        segs = [{ v: r.rhtRail, c: "var(--rht)" }, { v: r.lhtRail, c: "var(--lht)" }, { v: r.mixRail, c: "var(--teal)" }, { v: r.noRail, c: "var(--na)" }];
         label = r.rhtRail + " R · " + r.lhtRail + " L · " + r.noRail + " none";
       } else {
-        segs = [{ v: r.match, c: "var(--rht)" }, { v: r.mismatch, c: "var(--mismatch)" }, { v: r.mixRail + r.noRail, c: "var(--muted)" }];
-        label = r.match + " match · " + r.mismatch + " mismatch";
+        segs = [{ v: r.match, c: "var(--rht)" }, { v: r.mismatch, c: "var(--mismatch)" }, { v: r.mixRail, c: "var(--teal)" }, { v: r.noRail, c: "var(--na)" }];
+        label = r.match + " match · " + r.mismatch + " mismatch" + (r.noRail > 0 ? " · " + r.noRail + " N/A" : "");
       }
       return (
         '<div><div class="bar-row-head"><span>' + esc(r.region) + "</span><span>" + esc(label) + '</span></div>' +
@@ -1970,9 +2022,9 @@ __VENDOR_JS__
 
     if (state.layer === "ROADS") {
       regionalTable.innerHTML =
-        "<thead><tr><th>Region</th><th class='num'>Right-hand</th><th class='num'>Left-hand</th><th class='num'>Switched</th><th class='num'>LHT share</th></tr></thead><tbody>" +
+        "<thead><tr><th>Region</th><th class='num'>Right-hand</th><th class='num'>Left-hand</th><th class='num'>N/A</th><th class='num'>Switched</th><th class='num'>LHT share</th></tr></thead><tbody>" +
         regRows.map(function (r) {
-          return "<tr><td>" + esc(r.region) + "</td><td class='num'>" + r.rhtRoad + "</td><td class='num'>" + r.lhtRoad + "</td><td class='num'>" + r.swRoad + "</td><td class='num'>" + r.lhtRoadShare + "</td></tr>";
+          return "<tr><td>" + esc(r.region) + "</td><td class='num'>" + r.rhtRoad + "</td><td class='num'>" + r.lhtRoad + "</td><td class='num'>" + r.naRoad + "</td><td class='num'>" + r.swRoad + "</td><td class='num'>" + r.lhtRoadShare + "</td></tr>";
         }).join("") + "</tbody>";
     } else if (state.layer === "RAIL") {
       regionalTable.innerHTML =
@@ -1997,45 +2049,72 @@ __VENDOR_JS__
           : "Country & territory list — Road vs. Rail (" + state.year + ")";
     tableCount.textContent = "Showing " + filtered.length + " of " + COUNTRIES.length;
 
+    function badgeHtml(label, colorVar) {
+      return '<span class="status-badge"><span class="status-dot" style="background:' + colorVar + '"></span>' + esc(label) + "</span>";
+    }
+
     let cols = [], rows = [];
     if (state.layer === "ROADS") {
-      cols = ["Country / Territory", "Road (" + state.year + ")", "Road switch history & reason", "Mainline rail", "Region"];
+      cols = ["Country / Territory", "Road (" + state.year + ")", "Road switch history / N/A reason", "Mainline rail", "Region"];
       rows = filtered.map(function (c) {
-        return [
-          c.kind === "point" ? c.name + " (marker)" : c.name,
-          c.sideAtYear === "RHT" ? "Right-hand" : "Left-hand",
-          formatRoadHistory(c),
-          formatRailLabel(c.railAtYear),
-          c.region
-        ];
+        const roadTxt = c.sideAtYear === "RHT" ? "Right-hand" : c.sideAtYear === "LHT" ? "Left-hand" : "N/A";
+        const roadColor = c.sideAtYear === "RHT" ? "var(--rht)" : c.sideAtYear === "LHT" ? "var(--lht)" : "var(--na)";
+        return {
+          cells: [
+            c.kind === "point" ? c.name + " (marker)" : c.name,
+            roadTxt,
+            formatRoadHistory(c),
+            formatRailLabel(c.railAtYear),
+            c.region
+          ],
+          badgeColor: roadColor
+        };
       });
     } else if (state.layer === "RAIL") {
-      cols = ["Country / Territory", "Mainline rail (" + state.year + ")", "Rail notes & exceptions", "Road (" + state.year + ")", "Region"];
+      cols = ["Country / Territory", "Mainline rail (" + state.year + ")", "Rail notes / reason", "Road (" + state.year + ")", "Region"];
       rows = filtered.map(function (c) {
-        return [
-          c.kind === "point" ? c.name + " (marker)" : c.name,
-          formatRailLabel(c.railAtYear),
-          c.railNote || "Matches road handedness",
-          c.sideAtYear === "RHT" ? "Right-hand" : "Left-hand",
-          c.region
-        ];
+        const railTxt = formatRailLabel(c.railAtYear);
+        const railColor = c.railAtYear === "rht" ? "var(--rht)" : c.railAtYear === "lht" ? "var(--lht)" : c.railAtYear === "mixed" ? "var(--teal)" : "var(--na)";
+        const roadTxt = c.sideAtYear === "RHT" ? "Right-hand" : c.sideAtYear === "LHT" ? "Left-hand" : "N/A";
+        return {
+          cells: [
+            c.kind === "point" ? c.name + " (marker)" : c.name,
+            railTxt,
+            c.railNote || (c.railAtYear === "none" ? "No mainline / double-track railway" : "Matches road handedness"),
+            roadTxt,
+            c.region
+          ],
+          badgeColor: railColor
+        };
       });
     } else {
-      cols = ["Country / Territory", "Road vs. Rail (" + state.year + ")", "Road / Rail", "Notes & exceptions", "Region"];
+      cols = ["Country / Territory", "Road vs. Rail (" + state.year + ")", "Road / Rail", "Notes / reason", "Region"];
       rows = filtered.map(function (c) {
         const railShort = c.railAtYear === "rht" ? "RHT" : c.railAtYear === "lht" ? "LHT" : c.railAtYear === "mixed" ? "Mixed" : "None";
-        return [
-          c.kind === "point" ? c.name + " (marker)" : c.name,
-          formatCompareLabel(c.compareAtYear),
-          c.sideAtYear + " / " + railShort,
-          c.railNote || (c.switchReason ? "Road: " + c.switchReason : "—"),
-          c.region
-        ];
+        const roadShort = c.sideAtYear === "NA" ? "N/A" : c.sideAtYear;
+        const cmpColor = c.compareAtYear === "road_r_rail_l" ? "var(--mismatch)"
+          : (c.compareAtYear === "road_l_rail_r" || c.compareAtYear === "mixed") ? "var(--teal)"
+          : c.compareAtYear === "both_rht" ? "var(--rht)"
+          : c.compareAtYear === "both_lht" ? "var(--lht)"
+          : "var(--na)";
+        const noteTxt = c.sideAtYear === "NA"
+          ? [c.switchReason, c.railNote].filter(Boolean).join(" ")
+          : (c.railNote || (c.switchReason ? "Road: " + c.switchReason : "—"));
+        return {
+          cells: [
+            c.kind === "point" ? c.name + " (marker)" : c.name,
+            formatCompareLabel(c.compareAtYear),
+            roadShort + " / " + railShort,
+            noteTxt,
+            c.region
+          ],
+          badgeColor: cmpColor
+        };
       });
     }
 
     rows.sort(function (a, b) {
-      const cmp = a[state.sortCol].localeCompare(b[state.sortCol]);
+      const cmp = a.cells[state.sortCol].localeCompare(b.cells[state.sortCol]);
       return state.sortAsc ? cmp : -cmp;
     });
 
@@ -2048,7 +2127,9 @@ __VENDOR_JS__
       "</tr></thead><tbody>" +
       (rows.length > 0
         ? rows.map(function (r) {
-            return "<tr>" + r.map(function (cell) { return "<td>" + esc(cell) + "</td>"; }).join("") + "</tr>";
+            return "<tr>" + r.cells.map(function (cell, idx) {
+              return "<td>" + (idx === 1 ? badgeHtml(cell, r.badgeColor) : esc(cell)) + "</td>";
+            }).join("") + "</tr>";
           }).join("")
         : '<tr><td colspan="5" style="color:var(--text-secondary);">No mapped jurisdictions match the current filter combination.</td></tr>') +
       "</tbody>";

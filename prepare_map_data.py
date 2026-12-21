@@ -8,7 +8,7 @@ Inputs (in the script's directory (e.g. traffic-handedness-map/)):
   - wikipedia-lht-rht-raw.wikitext (Wikipedia "Left- and right-hand traffic")
 
 Output:
-  - world-traffic-data.json: projected Natural Earth I SVG polygons (175) + point markers (34)
+  - world-traffic-data.json: projected Natural Earth I SVG polygons (177) + point markers (34)
     with verified 1850–2026 historical switch timelines, reasons, and antimeridian verification.
 """
 
@@ -26,7 +26,12 @@ CENTROIDS_PATH = BASE_DIR / "countries-centroids.csv"
 WIKI_PATH = BASE_DIR / "wikipedia-lht-rht-raw.wikitext"
 OUT_PATH = BASE_DIR / "world-traffic-data.json"
 
-OMIT_NAMES = {"Antarctica", "Fr. S. Antarctic Lands"}
+OMIT_NAMES: set[str] = set()
+
+NO_ROAD_TERRITORIES: dict[str, str] = {
+    "Antarctica": "No public road network; research stations follow local or national conventions.",
+    "French Southern and Antarctic Lands": "Uninhabited and research-only sub-Antarctic islands; no public road network.",
+}
 
 DISPLAY_NAMES = {
     "United States of America": "United States",
@@ -42,6 +47,7 @@ DISPLAY_NAMES = {
     "N. Cyprus": "Northern Cyprus",
     "eSwatini": "Eswatini",
     "Macedonia": "North Macedonia",
+    "Fr. S. Antarctic Lands": "French Southern and Antarctic Lands",
 }
 
 WIKI_ALIASES = {
@@ -129,6 +135,9 @@ REGIONS: dict[str, str] = {
     "Australia": "Oceania", "Fiji": "Oceania", "New Caledonia": "Oceania",
     "New Zealand": "Oceania", "Papua New Guinea": "Oceania", "Solomon Is.": "Oceania",
     "Vanuatu": "Oceania",
+    # Antarctica
+    "Antarctica": "Antarctica",
+    "Fr. S. Antarctic Lands": "Antarctica",
 }
 
 # 29 missing UN sovereign countries + 5 major distinct territories (34 point markers)
@@ -566,6 +575,8 @@ RAIL_OVERRIDES: dict[str, tuple[str, str]] = {
 # Cross-checked against Wikipedia "List of countries by rail transport network size"
 NO_MAINLINE_RAIL: dict[str, str] = {
     "Andorra": "No rail network",
+    "Antarctica": "No railways.",
+    "French Southern and Antarctic Lands": "No railways.",
     "Antigua and Barbuda": "No rail network",
     "Bahamas": "No rail network",
     "Bahrain": "No rail network",
@@ -687,9 +698,9 @@ def project_natural_earth(lon_deg: float, lat_deg: float) -> tuple[float, float]
     x_raw = lam * l
     y_raw = phi * d
 
-    scale = 171.0
+    scale = 166.0
     cx = 480.0
-    cy = 262.0
+    cy = 250.0
     return round(cx + x_raw * scale, 1), round(cy - y_raw * scale, 1)
 
 
@@ -764,7 +775,19 @@ def split_antimeridian_ring(ring: list[tuple[float, float]]) -> list[list[tuple[
     pts = ring[:-1] if ring[0] == ring[-1] else list(ring)
     if len(pts) < 3:
         return []
-    has_wrap = any(abs(pts[(i + 1) % len(pts)][0] - pts[i][0]) > 180.0 for i in range(len(pts)))
+    interior_wrap = any(abs(pts[i + 1][0] - pts[i][0]) > 180.0 for i in range(len(pts) - 1))
+    closing_jump = abs(pts[0][0] - pts[-1][0])
+    if not interior_wrap and closing_jump > 350.0 and all(lat < -50.0 for _, lat in pts):
+        # South Polar ring spanning -180..+180 (Antarctica): close along the southern edge
+        pole_lat = min(pts[0][1], pts[-1][1])
+        start_lon, end_lon = pts[-1][0], pts[0][0]
+        steps = 18
+        closing = [
+            (start_lon + (end_lon - start_lon) * k / steps, pole_lat)
+            for k in range(1, steps)
+        ]
+        return [pts + closing]
+    has_wrap = interior_wrap or closing_jump > 180.0
     if not has_wrap:
         return [pts]
 
@@ -833,6 +856,8 @@ def get_rail_info(display_name: str, road_side: str) -> tuple[str, str]:
         return RAIL_OVERRIDES[display_name]
     if display_name in NO_MAINLINE_RAIL:
         return ("none", NO_MAINLINE_RAIL[display_name])
+    if road_side == "NA":
+        return ("none", "No railways.")
     return ("rht" if road_side == "RHT" else "lht", "")
 
 
@@ -878,24 +903,31 @@ def main() -> None:
 
     countries = []
 
-    # 1. Process 175 Natural Earth 110m polygons
+    # 1. Process 177 Natural Earth 110m polygons
     for i, geom in enumerate(topo["objects"]["countries"]["geometries"]):
         raw_name = geom["properties"]["name"]
         if raw_name in OMIT_NAMES:
             continue
-        wiki_key = WIKI_ALIASES.get(raw_name, raw_name)
-        side = wiki_sides.get(wiki_key)
-        if side is None:
-            raise SystemExit(f"Unmatched polygon in Wikipedia table: {raw_name} ({wiki_key})")
+        display_name = DISPLAY_NAMES.get(raw_name, raw_name)
         region = REGIONS.get(raw_name)
         if region is None:
             raise SystemExit(f"Missing region for polygon: {raw_name}")
 
-        display_name = DISPLAY_NAMES.get(raw_name, raw_name)
-        tl = TIMELINES.get(display_name, {})
-        events = tl.get("events", [])
-        cat = tl.get("category") or ("rht" if side == "RHT" else "lht")
-        side_start = derive_side_start(side, events)
+        if display_name in NO_ROAD_TERRITORIES:
+            side = "NA"
+            tl = {"switchReason": NO_ROAD_TERRITORIES[display_name]}
+            events = []
+            cat = "na"
+            side_start = "NA"
+        else:
+            wiki_key = WIKI_ALIASES.get(raw_name, raw_name)
+            side = wiki_sides.get(wiki_key)
+            if side is None:
+                raise SystemExit(f"Unmatched polygon in Wikipedia table: {raw_name} ({wiki_key})")
+            tl = TIMELINES.get(display_name, {})
+            events = tl.get("events", [])
+            cat = tl.get("category") or ("rht" if side == "RHT" else "lht")
+            side_start = derive_side_start(side, events)
         d = geometry_to_svg_path(geom, decoded_arcs)
         cid = geom.get("id") or f"X{i}"
 
@@ -992,13 +1024,16 @@ def main() -> None:
 
     rht_2026 = sum(1 for c in countries if c["side"] == "RHT")
     lht_2026 = sum(1 for c in countries if c["side"] == "LHT")
+    na_2026 = sum(1 for c in countries if c["side"] == "NA")
     rht_1850 = sum(1 for c in countries if c["side1850"] == "RHT")
     lht_1850 = sum(1 for c in countries if c["side1850"] == "LHT")
+    na_1850 = sum(1 for c in countries if c["side1850"] == "NA")
     cat_counts = {
         "rht": sum(1 for c in countries if c["category"] == "rht"),
         "rht_switched": sum(1 for c in countries if c["category"] == "rht_switched"),
         "lht": sum(1 for c in countries if c["category"] == "lht"),
         "lht_switched": sum(1 for c in countries if c["category"] == "lht_switched"),
+        "na": sum(1 for c in countries if c["category"] == "na"),
     }
     rail_counts = {
         "rht": sum(1 for c in countries if c["railSide"] == "rht"),
@@ -1016,7 +1051,7 @@ def main() -> None:
     }
 
     out = {
-        "viewBox": "0 0 960 450",
+        "viewBox": "0 0 960 500",
         "sources": {
             "geometry": "Natural Earth 110m (world-atlas@2/countries-110m.json)",
             "centroids": "Google DSPL canonical countries.csv (ISO 3166-1 centroids)",
@@ -1027,8 +1062,8 @@ def main() -> None:
             "total": len(countries),
             "polygons": sum(1 for c in countries if c["kind"] == "poly"),
             "points": sum(1 for c in countries if c["kind"] == "point"),
-            "y1850": {"rht": rht_1850, "lht": lht_1850},
-            "y2026": {"rht": rht_2026, "lht": lht_2026},
+            "y1850": {"rht": rht_1850, "lht": lht_1850, "na": na_1850},
+            "y2026": {"rht": rht_2026, "lht": lht_2026, "na": na_2026},
             "categories": cat_counts,
             "rail": rail_counts,
             "compare": compare_counts,
@@ -1054,8 +1089,8 @@ def main() -> None:
 
     print(f"Wrote {OUT_PATH} ({OUT_PATH.stat().st_size:,} bytes)")
     print(f"Total mapped: {len(countries)} ({out['counts']['polygons']} polygons + {out['counts']['points']} point markers)")
-    print(f"1850 split: RHT={rht_1850} ({rht_1850/len(countries)*100:.1f}%), LHT={lht_1850} ({lht_1850/len(countries)*100:.1f}%)")
-    print(f"2026 split: RHT={rht_2026} ({rht_2026/len(countries)*100:.1f}%), LHT={lht_2026} ({lht_2026/len(countries)*100:.1f}%)")
+    print(f"1850 split: RHT={rht_1850} ({rht_1850/len(countries)*100:.1f}%), LHT={lht_1850} ({lht_1850/len(countries)*100:.1f}%), NA={na_1850}")
+    print(f"2026 split: RHT={rht_2026} ({rht_2026/len(countries)*100:.1f}%), LHT={lht_2026} ({lht_2026/len(countries)*100:.1f}%), NA={na_2026}")
     print(f"2026 categories: {cat_counts} (total switched={cat_counts['rht_switched']+cat_counts['lht_switched']})")
     print(f"Rail counts: {rail_counts}")
     print(f"Road vs Rail: {compare_counts}")
