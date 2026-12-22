@@ -509,16 +509,139 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .year-num { font-family: var(--font-mono); font-size: 1.45rem; font-weight: 600; }
   .year-tag { font-size: 0.78rem; color: var(--text-secondary); }
   .timeline-slider { flex: 1 1 220px; accent-color: var(--rht); cursor: pointer; }
-  .milestones { display: flex; flex-wrap: wrap; gap: 4px; }
+  .timeline-milestones-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border-subtle);
+  }
+  .milestones-label {
+    font-size: 0.76rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-tertiary);
+    margin-right: 2px;
+  }
+  .milestones { display: flex; flex-wrap: wrap; gap: 5px; }
+  .milestone-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 10px;
+    font-size: 0.79rem;
+    font-weight: 500;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg-card);
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: background 140ms ease, border-color 140ms ease, color 140ms ease, transform 120ms ease;
+  }
+  .milestone-chip:hover {
+    border-color: color-mix(in srgb, var(--rht) 55%, var(--border));
+    color: var(--text);
+    background: color-mix(in srgb, var(--rht) 7%, var(--bg-card));
+  }
+  .milestone-chip.active {
+    background: var(--rht);
+    border-color: var(--rht);
+    color: #ffffff;
+    font-weight: 600;
+  }
+  .timeline-summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px 14px;
+    padding: 8px 12px;
+    border-radius: var(--radius-md);
+    background: color-mix(in srgb, var(--rht) 6%, var(--bg-card));
+    border: 1px solid color-mix(in srgb, var(--rht) 20%, var(--border));
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+    line-height: 1.4;
+  }
+  .timeline-summary strong { color: var(--text); }
+  .timeline-summary-split {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+  }
+  .split-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 600;
+    color: var(--text);
+  }
+  .split-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    display: inline-block;
+  }
   .timeline-strip {
     font-size: 0.86rem;
     color: var(--text-secondary);
-    padding-top: 8px;
-    border-top: 1px solid var(--border-subtle);
-    line-height: 1.45;
-    min-height: 48px;
+    padding-top: 2px;
+    line-height: 1.48;
+    min-height: 36px;
   }
   .timeline-strip strong { color: var(--text); }
+
+  .rail-twist-banner {
+    margin-top: 12px;
+    padding: 13px 16px;
+    border-radius: var(--radius-lg);
+    background: color-mix(in srgb, var(--mismatch) 7%, var(--bg-card));
+    border: 1px solid color-mix(in srgb, var(--mismatch) 28%, var(--border));
+    border-left: 4px solid var(--mismatch);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 16px;
+  }
+  .rail-twist-banner.is-active {
+    background: color-mix(in srgb, var(--rht) 6%, var(--bg-card));
+    border-color: color-mix(in srgb, var(--rht) 28%, var(--border));
+    border-left-color: var(--rht);
+  }
+  .rail-twist-text {
+    flex: 1 1 360px;
+    font-size: 0.88rem;
+    line-height: 1.48;
+    color: var(--text-secondary);
+  }
+  .rail-twist-text strong { color: var(--text); }
+  .rail-twist-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 14px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--mismatch);
+    background: var(--mismatch);
+    color: #ffffff;
+    font-size: 0.84rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: opacity 140ms ease, transform 120ms ease;
+  }
+  .rail-twist-btn:hover { opacity: 0.92; transform: translateY(-1px); }
+  .rail-twist-banner.is-active .rail-twist-btn {
+    background: var(--bg-card);
+    color: var(--text);
+    border-color: var(--border);
+  }
 
   .legend {
     display: flex;
@@ -773,6 +896,100 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   }
   .callout strong { color: var(--text); }
 
+  .case-studies-block {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border-subtle);
+  }
+  .case-studies-block h3 {
+    margin: 0 0 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text);
+  }
+  .case-study-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+  }
+  .case-study-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--rht);
+    border-radius: var(--radius-lg);
+    padding: 15px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  }
+  .case-study-card.is-rtl {
+    border-top-color: var(--lht);
+  }
+  .case-study-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .case-study-title {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--text);
+  }
+  .case-study-badge {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--rht) 12%, var(--bg-subtle));
+    color: var(--rht);
+  }
+  .case-study-card.is-rtl .case-study-badge {
+    background: color-mix(in srgb, var(--lht) 14%, var(--bg-subtle));
+    color: var(--lht);
+  }
+  .case-study-body {
+    margin: 0;
+    font-size: 0.85rem;
+    line-height: 1.52;
+    color: var(--text-secondary);
+    flex: 1;
+  }
+  .case-study-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding-top: 8px;
+    border-top: 1px solid var(--border-subtle);
+    font-size: 0.8rem;
+  }
+  .case-study-link {
+    color: var(--rht);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .case-study-link:hover { text-decoration: underline; }
+  .case-study-jump {
+    padding: 3px 9px;
+    font-size: 0.77rem;
+    font-weight: 500;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg-subtle);
+    color: var(--text);
+    cursor: pointer;
+    transition: border-color 140ms ease, background 140ms ease;
+  }
+  .case-study-jump:hover {
+    border-color: var(--rht);
+    background: color-mix(in srgb, var(--rht) 8%, var(--bg-subtle));
+  }
+
   .takeaways-card {
     background: color-mix(in srgb, var(--rht) 4%, var(--bg-card));
     border: 1px solid var(--border);
@@ -801,10 +1018,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <div>
       <h1>World Traffic Handedness</h1>
       <p class="subtitle">
-        Interactive standalone map of 211 jurisdictions (all 195 UN-recognized countries plus 16 territories,
-        including Antarctica and the French Southern and Antarctic Lands) with Natural Earth, Equal Earth, and
-        draggable 3D Globe projections, an 1850–2026 playable timeline, mainline rail handedness, and the 28
-        road-vs.-rail mismatches.
+        In 1850 most of the world drove on the left. Today most drives on the right — except for trains, which often
+        never switched. Explore 211 jurisdictions across an 1850–2026 playable timeline, Natural Earth, Equal Earth,
+        and 3D Globe projections, mainline rail networks, and the 28 road-vs.-rail mismatches.
       </p>
     </div>
     <div class="header-actions">
@@ -822,14 +1038,13 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <h2><button type="button" class="section-toggle" aria-expanded="true"><span class="section-chevron" aria-hidden="true"><svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor"><path d="M2.2 3.6h7.6L6 9.2Z"/></svg></span><span>Global overview</span></button></h2>
     <div class="section-body">
     <p class="prose">
-      In 1850, left-hand road traffic held the global majority across the 209 road-network jurisdictions (110 LHT vs.
-      99 RHT, alongside 2 Antarctic territories with no public road network). Over the nineteenth and twentieth
-      centuries, 55 jurisdictions switched roads from left to right and only 5 switched from right to left, moving the
-      world to 149 RHT (71.3% of road jurisdictions) vs. 60 LHT (28.7%) today, with 2 territories marked N/A in grey.
-      Mainline railways
-      tell a different story: 27 right-hand-road countries — including France, Switzerland, Italy, Belgium, Portugal,
+      <strong>In 1850, left-hand road traffic held the global majority</strong> across the 209 road-network jurisdictions
+      (110 LHT vs. 99 RHT, alongside 2 Antarctic territories with no public road network). Over the next 176 years, 55
+      jurisdictions switched roads from left to right while only 5 switched from right to left, shifting today's map to
+      149 RHT (71.3%) vs. 60 LHT (28.7%), with 2 Antarctic territories marked N/A in grey. Mainline railways tell a
+      strikingly different story: 27 right-hand-road countries — including France, Switzerland, Italy, Belgium, Portugal,
       Sweden, China, South Korea, and Argentina — still run trains on the left, while Indonesia is the only country in
-      the world with left-hand roads and right-hand trains.
+      the world with left-hand roads and right-hand mainline trains.
     </p>
     <div id="metricsGrid" class="metrics"></div>
     </div>
@@ -923,9 +1138,18 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           <span id="yearTag" class="year-tag">Today</span>
         </div>
         <input id="yearSlider" class="timeline-slider" type="range" min="1850" max="2026" step="1" value="2026" aria-label="Timeline year" />
+      </div>
+      <div class="timeline-milestones-row">
+        <span class="milestones-label">Jump to:</span>
         <div id="milestoneBar" class="milestones"></div>
       </div>
+      <div id="timelineSummary" class="timeline-summary" aria-live="polite"></div>
       <div id="timelineStrip" class="timeline-strip"></div>
+    </div>
+
+    <div id="railTwistBanner" class="rail-twist-banner">
+      <div id="railTwistText" class="rail-twist-text"></div>
+      <button id="railTwistBtn" class="rail-twist-btn" type="button"></button>
     </div>
     </div>
   </section>
@@ -956,7 +1180,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             <div class="reason-lead">Post-WWII</div>
             <div>
               <div class="reason-title">US influence, vehicle imports &amp; decolonization</div>
-              <div class="reason-detail">China, Taiwan, South &amp; North Korea, and the Philippines all adopted RHT in 1946; Canadian provinces (1920–47), Panama (1943), Argentina, Paraguay, and Uruguay (1945) harmonized across the Americas.</div>
+              <div class="reason-detail">China, Taiwan, and North &amp; South Korea adopted RHT in 1946 (following the Philippines' post-Battle of Manila switch in 1945–46); Canadian provinces (1920–47), Panama (1943), and Argentina, Paraguay, and Uruguay (1945) harmonized across the Americas.</div>
             </div>
           </div>
           <div class="reason-item">
@@ -1008,6 +1232,65 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             </div>
           </div>
         </div>
+      </div>
+    </div>
+
+    <div class="case-studies-block">
+      <h3>Three turning points up close</h3>
+      <div class="case-study-grid">
+        <article class="case-study-card">
+          <div class="case-study-head">
+            <div class="case-study-title">Sweden, 1967 — <em>Dagen H</em></div>
+            <span class="case-study-badge">L→R · 3 Sep 1967</span>
+          </div>
+          <p class="case-study-body">
+            Despite 83% voting to keep left-hand traffic in a 1955 referendum, more than 90% of Swedish cars were
+            already left-hand drive and all land neighbours drove on the right. On Sunday, 3 September 1967,
+            non-essential traffic stopped nationwide; vehicles halted at 04:50, crossed to the right, and resumed at
+            05:00. Crews uncovered roughly 350,000 replaced signs and put over 1,000 new right-door buses into service —
+            while Sweden's railways and Stockholm metro stayed on the left.
+          </p>
+          <div class="case-study-footer">
+            <a class="case-study-link" href="https://en.wikipedia.org/wiki/Dagen_H" target="_blank" rel="noopener noreferrer">Wikipedia: Dagen H &#8599;</a>
+            <button type="button" class="case-study-jump" data-jump-year="1967">Jump to 1967 on map</button>
+          </div>
+        </article>
+
+        <article class="case-study-card is-rtl">
+          <div class="case-study-head">
+            <div class="case-study-title">Okinawa, 1978 — <em>730</em></div>
+            <span class="case-study-badge">R→L · 30 Jul 1978</span>
+          </div>
+          <p class="case-study-body">
+            Switched to right-hand traffic under US administration in June 1945, Okinawa returned to Japanese rule in
+            1972 yet kept driving on the right for six more years. To unify Japan under one national rule, all
+            non-emergency traffic was halted for eight hours overnight on 29–30 July 1978 while crews uncovered
+            pre-installed left-hand signs by 06:00. Japan spent roughly $150 million converting 4,200 km of roads,
+            replacing about 1,000 buses and 5,000 taxis, and adjusting headlights on 300,000 vehicles.
+          </p>
+          <div class="case-study-footer">
+            <a class="case-study-link" href="https://en.wikipedia.org/wiki/730_(transport)" target="_blank" rel="noopener noreferrer">Wikipedia: 730 (transport) &#8599;</a>
+            <button type="button" class="case-study-jump" data-jump-year="1978">Jump to 1978 on map</button>
+          </div>
+        </article>
+
+        <article class="case-study-card is-rtl">
+          <div class="case-study-head">
+            <div class="case-study-title">Samoa, 2009 — Back to the left</div>
+            <span class="case-study-badge">R→L · 7 Sep 2009</span>
+          </div>
+          <p class="case-study-body">
+            Samoa drove on the right from German colonial rule in 1900, even after New Zealand took over in 1914. At
+            06:00 on Monday, 7 September 2009, it switched back to the left so households could import cheaper
+            right-hand-drive used vehicles from Australia, New Zealand, and Japan instead of costlier US models.
+            Despite protests by roughly 18,000 residents over existing LHD fleets and bus doors, a two-day public
+            holiday (7–8 September) and reduced speed limits (35 to 25 mph) eased the transition.
+          </p>
+          <div class="case-study-footer">
+            <a class="case-study-link" href="https://en.wikipedia.org/wiki/Transport_in_Samoa" target="_blank" rel="noopener noreferrer">Wikipedia: Transport in Samoa &#8599;</a>
+            <button type="button" class="case-study-jump" data-jump-year="2009">Jump to 2009 on map</button>
+          </div>
+        </article>
       </div>
     </div>
     </div>
@@ -1106,6 +1389,22 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         <div class="link-card-title">Wikipedia — Left- and right-hand traffic (Roads &amp; Rail)</div>
         <div class="link-card-site">en.wikipedia.org</div>
       </a>
+      <a class="link-card" href="https://en.wikipedia.org/wiki/Dagen_H" target="_blank" rel="noopener noreferrer">
+        <div class="link-card-title">Wikipedia — Dagen H (Sweden's 3 September 1967 switch to RHT)</div>
+        <div class="link-card-site">en.wikipedia.org</div>
+      </a>
+      <a class="link-card" href="https://en.wikipedia.org/wiki/730_(transport)" target="_blank" rel="noopener noreferrer">
+        <div class="link-card-title">Wikipedia — 730 (Okinawa's 30 July 1978 return to LHT)</div>
+        <div class="link-card-site">en.wikipedia.org</div>
+      </a>
+      <a class="link-card" href="https://en.wikipedia.org/wiki/Transport_in_Samoa" target="_blank" rel="noopener noreferrer">
+        <div class="link-card-title">Wikipedia — Transport in Samoa (7 September 2009 switch to LHT)</div>
+        <div class="link-card-site">en.wikipedia.org</div>
+      </a>
+      <a class="link-card" href="https://en.wikipedia.org/wiki/H-dagurinn" target="_blank" rel="noopener noreferrer">
+        <div class="link-card-title">Wikipedia — H-dagurinn (Iceland's 26 May 1968 switch to RHT)</div>
+        <div class="link-card-site">en.wikipedia.org</div>
+      </a>
       <a class="link-card" href="https://en.wikipedia.org/wiki/Double-track_railway#Handedness" target="_blank" rel="noopener">
         <div class="link-card-title">Wikipedia — Double-track railway (Handedness)</div>
         <div class="link-card-site">en.wikipedia.org</div>
@@ -1172,23 +1471,22 @@ __VENDOR_JS__
   const MIN_YEAR = 1850;
   const MAX_YEAR = 2026;
   const MILESTONES = [
-    { year: 1850, label: "1850" },
-    { year: 1858, label: "1858" },
-    { year: 1900, label: "1900" },
-    { year: 1928, label: "1928" },
-    { year: 1938, label: "1938" },
-    { year: 1946, label: "1946" },
-    { year: 1967, label: "1967" },
-    { year: 2009, label: "2009" },
-    { year: 2026, label: "Today" }
+    { year: 1850, label: "1850 Baseline", note: "Left-hand traffic holds the global majority (110 LHT vs. 99 RHT) before Finland (1858) and Belgium (1899) begin the modern wave of L→R switches." },
+    { year: 1928, label: "1928 Portugal & Brazil", note: "Seven jurisdictions — Portugal, Brazil, and five Portuguese territories — switch L→R in 1928, the largest single-year wave on the map." },
+    { year: 1938, label: "1938 Austria", note: "Austria completes its gradual 1921–38 L→R transition after annexation by Germany, kicking off Central Europe's 1938–41 realignment (Czechia 1939, Hungary & Slovakia 1941)." },
+    { year: 1945, label: "1945 Southern Cone", note: "Argentina (10 June), Paraguay, and Uruguay (2 September) switch L→R in 1945 to harmonize road traffic across the Americas." },
+    { year: 1946, label: "1946 China & Korea", note: "Post-WWII wave across East Asia: China (1 January), South Korea (1 April), North Korea, Taiwan, and the Philippines (following its 1945 Battle of Manila order) adopt RHT." },
+    { year: 1967, label: "1967 Sweden (Dagen H)", note: "At 05:00 on 3 September 1967, Sweden switches L→R in Dagen H (joined by Bahrain in 1967), while Swedish railways and the Stockholm metro stay on the left." },
+    { year: 2009, label: "2009 Samoa", note: "At 06:00 on 7 September 2009, Samoa switches R→L to import cheaper right-hand-drive used cars from Australia, New Zealand, and Japan — the most recent national switch." },
+    { year: 2026, label: "2026 Today", note: "149 RHT (71.3%) vs. 60 LHT (28.7%) across 209 road jurisdictions, plus 2 Antarctic territories in neutral grey." }
   ];
   const RAIL_MILESTONES = [
-    { year: 1850, label: "1850" },
-    { year: 1900, label: "1900" },
-    { year: 1946, label: "1946" },
-    { year: 1967, label: "1967" },
-    { year: 2010, label: "2010" },
-    { year: 2026, label: "Today" }
+    { year: 1850, label: "1850 Baseline", note: "Early double-track railways built by British engineers spread left-hand rail across Europe, South America, and Asia." },
+    { year: 1900, label: "1900 Mainlines", note: "Most national double-track rail networks are locked into their original handedness by signaling and station layouts." },
+    { year: 1946, label: "1946 Post-WWII", note: "China and South Korea switch roads to the right while keeping mainline railways on the left." },
+    { year: 1967, label: "1967 Sweden", note: "Sweden switches road traffic to the right in Dagen H, but leaves national railways and the Stockholm metro on the left." },
+    { year: 2010, label: "2010 Philippines", note: "The Philippines becomes one of the rare modern cases of a national railway switching sides (L→R) to match its roads." },
+    { year: 2026, label: "2026 Today", note: "83 RHT · 53 LHT · 2 mixed (Austria, Spain) · 73 no double-track mainline." }
   ];
 
   // Region presets: target lon/lat center + flat zoom + globe zoom
@@ -1407,7 +1705,11 @@ __VENDOR_JS__
   const yearTag = document.getElementById("yearTag");
   const yearSlider = document.getElementById("yearSlider");
   const milestoneBar = document.getElementById("milestoneBar");
+  const timelineSummary = document.getElementById("timelineSummary");
   const timelineStrip = document.getElementById("timelineStrip");
+  const railTwistBanner = document.getElementById("railTwistBanner");
+  const railTwistText = document.getElementById("railTwistText");
+  const railTwistBtn = document.getElementById("railTwistBtn");
   const filterPills = document.getElementById("filterPills");
   const legendBar = document.getElementById("legendBar");
   const worldMap = document.getElementById("worldMap");
@@ -2188,8 +2490,9 @@ __VENDOR_JS__
     yearTag.textContent = state.year === MAX_YEAR ? "Today" : "";
     yearSlider.value = String(state.year);
     const activeMilestones = state.layer === "RAIL" ? RAIL_MILESTONES : MILESTONES;
+    const matchedMilestone = activeMilestones.find(function (m) { return m.year === state.year; }) || null;
     milestoneBar.innerHTML = activeMilestones.map(function (m) {
-      return '<button type="button" class="btn ' + (state.year === m.year ? "primary" : "quiet") + '" data-yr="' + m.year + '">' + m.label + "</button>";
+      return '<button type="button" class="milestone-chip' + (state.year === m.year ? " active" : "") + '" data-yr="' + m.year + '">' + esc(m.label) + "</button>";
     }).join("");
     milestoneBar.querySelectorAll("button").forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -2199,25 +2502,49 @@ __VENDOR_JS__
       });
     });
 
+    // Live narrative summary bar (stays synced while scrubbing)
     if (state.layer === "ROADS") {
+      const rhtDelta = rhtTotal - 99;
+      const deltaStr = rhtDelta === 0 ? "1850 baseline" : (rhtDelta > 0 ? "+" + rhtDelta : String(rhtDelta)) + " RHT vs. 1850";
+      const leadStatus = rhtTotal > lhtTotal ? "Right-hand majority" : (lhtTotal > rhtTotal ? "Left-hand majority" : "Even split");
+      timelineSummary.innerHTML =
+        '<span><strong>' + state.year + ' — ' + leadStatus + ':</strong> ' +
+        (switchingNow.length > 0
+          ? switchingNow.length + ' national ' + (switchingNow.length === 1 ? 'switch' : 'switches') + ' this year (' + esc(switchingNow.map(function (c) { return c.name; }).slice(0, 4).join(", ")) + (switchingNow.length > 4 ? " +" + (switchingNow.length - 4) + " more" : "") + ').'
+          : (state.year === 1978 ? 'Okinawa Prefecture (Japan) returns R→L in 730 (30 July).' : esc(deltaStr) + '.')) +
+        '</span>' +
+        '<span class="timeline-summary-split">' +
+        '<span class="split-pill"><span class="split-dot" style="background:var(--rht)"></span>' + rhtTotal + ' RHT (' + rhtPct + '%)</span>' +
+        '<span class="split-pill"><span class="split-dot" style="background:var(--lht)"></span>' + lhtTotal + ' LHT (' + lhtPct + '%)</span>' +
+        '</span>';
+
       if (switchingNow.length > 0) {
         timelineStrip.innerHTML =
+          (matchedMilestone ? "<strong>" + esc(matchedMilestone.label) + ":</strong> " + esc(matchedMilestone.note) + "<br>" : "") +
           "<strong>Road switches in " + state.year + ":</strong> " +
           switchingNow.map(function (c) {
             const dir = c.eventNow && c.eventNow.toSide === "RHT" ? "L→R" : "R→L";
             return esc(c.name) + " (" + dir + (c.switchReason ? " — " + esc(c.switchReason) : "") + ")";
           }).join(" · ");
-      } else if (state.year === MIN_YEAR) {
+      } else if (matchedMilestone) {
+        timelineStrip.innerHTML = "<strong>" + esc(matchedMilestone.label) + ":</strong> " + esc(matchedMilestone.note);
+      } else if (state.year === 1978) {
         timelineStrip.innerHTML =
-          "<strong>1850 baseline:</strong> 110 LHT (52.6%) vs. 99 RHT (47.4%) across 209 road-network jurisdictions (plus 2 N/A Antarctic territories, 211 total) — before Finland (1858) and Belgium (1899) began the modern wave of L→R switches.";
-      } else if (state.year === MAX_YEAR) {
-        timelineStrip.innerHTML =
-          "<strong>2026 (Today):</strong> 149 RHT (71.3%) vs. 60 LHT (28.7%). Most recent national switch: Samoa (R→L, 7 September 2009). Press Play or drag the slider to explore 1850–2026.";
+          "<strong>Okinawa 730 (30 July 1978):</strong> Okinawa Prefecture switches back from right-hand to left-hand traffic six years after reversion from US administration to Japan (Japan as a whole stayed LHT).";
       } else {
+        const prevMilestone = activeMilestones.filter(function (m) { return m.year < state.year; }).slice(-1)[0];
         timelineStrip.innerHTML =
-          "<strong>In " + state.year + ":</strong> " + rhtTotal + " RHT (" + rhtPct + "%) vs. " + lhtTotal + " LHT (" + lhtPct + "%). No national road switch recorded in this exact year.";
+          "<strong>In " + state.year + ":</strong> No national road switch recorded in this exact year." +
+          (prevMilestone ? " Most recent milestone: <strong>" + esc(prevMilestone.label) + "</strong>." : "");
       }
     } else if (state.layer === "RAIL") {
+      timelineSummary.innerHTML =
+        '<span><strong>Railways in ' + state.year + ':</strong> Unlike roads, double-track mainlines rarely switch sides due to resignaling costs.</span>' +
+        '<span class="timeline-summary-split">' +
+        '<span class="split-pill"><span class="split-dot" style="background:var(--rht)"></span>' + railCounts.rht + ' RHT</span>' +
+        '<span class="split-pill"><span class="split-dot" style="background:var(--lht)"></span>' + railCounts.lht + ' LHT</span>' +
+        '<span class="split-pill"><span class="split-dot" style="background:var(--teal)"></span>' + railCounts.mixed + ' mixed</span>' +
+        '</span>';
       if (railSwitchingNow.length > 0) {
         timelineStrip.innerHTML =
           "<strong>Rail switches in " + state.year + ":</strong> " +
@@ -2225,13 +2552,21 @@ __VENDOR_JS__
             const dir = c.railEventNow && c.railEventNow.toSide === "rht" ? "L→R" : "R→L";
             return esc(c.name) + " (" + dir + " — " + esc(c.railEventNow.reason) + ")";
           }).join(" · ");
+      } else if (matchedMilestone) {
+        timelineStrip.innerHTML = "<strong>" + esc(matchedMilestone.label) + ":</strong> " + esc(matchedMilestone.note);
       } else {
         timelineStrip.innerHTML =
           "<strong>Rail in " + state.year + ":</strong> " + railCounts.rht + " RHT · " + railCounts.lht + " LHT · " +
           railCounts.mixed + " mixed · " + railCounts.none + " no mainline. No recorded national rail switch in " +
-          state.year + " — unlike roads, railways rarely switch sides due to resignaling costs (Philippines switched L→R in 2010).";
+          state.year + " (Philippines switched L→R in 2010).";
       }
     } else {
+      timelineSummary.innerHTML =
+        '<span><strong>Road vs. Rail in ' + state.year + ':</strong> ' + railCounts.mismatchTotal + ' jurisdictions run roads and mainline trains on opposite sides.</span>' +
+        '<span class="timeline-summary-split">' +
+        '<span class="split-pill"><span class="split-dot" style="background:var(--mismatch)"></span>' + railCounts.mismatchTotal + ' mismatches</span>' +
+        '<span class="split-pill"><span class="split-dot" style="background:var(--rht)"></span>' + railCounts.matchTotal + ' matches</span>' +
+        '</span>';
       if (switchingNow.length > 0 || railSwitchingNow.length > 0) {
         const items = switchingNow.map(function (c) {
           const dir = c.eventNow && c.eventNow.toSide === "RHT" ? "L→R" : "R→L";
@@ -2247,6 +2582,21 @@ __VENDOR_JS__
           railCounts.roadRRailL + " Road R / Rail L · " + railCounts.roadLRailR + " Road L / Rail R) vs. " +
           railCounts.matchTotal + " matches. Scrub 1850–2026 to watch mismatches emerge as countries switched roads without resignaling railways.";
       }
+    }
+
+    // Rail mismatch second-act callout banner
+    if (state.layer === "COMPARE") {
+      railTwistBanner.classList.add("is-active");
+      railTwistText.innerHTML =
+        "<strong>Second act — the railway twist:</strong> You are viewing the <strong>" + railCounts.mismatchTotal +
+        " jurisdictions</strong> where roads and mainline trains disagree (" + railCounts.roadRRailL +
+        " drive right with left-hand trains, plus Indonesia on the reverse).";
+      railTwistBtn.textContent = "← Back to Roads timeline";
+    } else {
+      railTwistBanner.classList.remove("is-active");
+      railTwistText.innerHTML =
+        "<strong>The railway twist:</strong> Roads largely switched to the right. Railways mostly didn't — <strong>28 jurisdictions still disagree</strong> (27 drive right with left-hand mainline trains, plus Indonesia on the reverse).";
+      railTwistBtn.textContent = "Explore the 28 Road vs. Rail mismatches →";
     }
 
     // Regional breakdown
@@ -2437,6 +2787,34 @@ __VENDOR_JS__
       if (!sec) return;
       const collapsed = sec.classList.toggle("collapsed");
       btn.setAttribute("aria-expanded", collapsed ? "false" : "true");
+    });
+  });
+
+  // Second-act Road vs. Rail CTA button
+  railTwistBtn.addEventListener("click", function () {
+    stopPlayback();
+    if (state.layer === "COMPARE") {
+      state.layer = "ROADS";
+    } else {
+      state.layer = "COMPARE";
+      state.year = MAX_YEAR;
+    }
+    state.sortCol = 0;
+    state.sortAsc = true;
+    render();
+    const mapEl = document.getElementById("worldMap");
+    if (mapEl) mapEl.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+
+  // Case study "Jump to year on map" buttons
+  document.querySelectorAll(".case-study-jump").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      stopPlayback();
+      state.layer = "ROADS";
+      state.year = Number(btn.dataset.jumpYear);
+      render();
+      const mapEl = document.getElementById("worldMap");
+      if (mapEl) mapEl.scrollIntoView({ behavior: "smooth", block: "center" });
     });
   });
 
