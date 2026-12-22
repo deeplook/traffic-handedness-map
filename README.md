@@ -1,13 +1,13 @@
 # World Traffic Handedness
 
-[![GitHub Pages](https://github.com/deeplook/traffic-handedness-map/actions/workflows/pages.yml/badge.svg)](https://github.com/deeplook/traffic-handedness-map/actions/workflows/pages.yml)
-[![Live Map](https://img.shields.io/badge/live-deeplook.github.io%2Ftraffic--handedness--map-blue)](https://deeplook.github.io/traffic-handedness-map/)
-[![License](https://img.shields.io/github/license/deeplook/traffic-handedness-map?logo=github)](LICENSE)
+[![GitHub Pages](https://github.com/deeplook/world-traffic-handedness/actions/workflows/pages.yml/badge.svg)](https://github.com/deeplook/world-traffic-handedness/actions/workflows/pages.yml)
+[![Live Map](https://img.shields.io/badge/live-deeplook.github.io%2Fworld--traffic--handedness-blue)](https://deeplook.github.io/world-traffic-handedness/)
+[![License](https://img.shields.io/github/license/deeplook/world-traffic-handedness?logo=github)](LICENSE)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/deeplook)
 
 An interactive world map and 3D globe exploring right-hand vs. left-hand road and rail traffic across 211 jurisdictions (including Antarctica and the French Southern and Antarctic Lands) from 1850 to 2026.
 
-**Live interactive map:** [deeplook.github.io/traffic-handedness-map](https://deeplook.github.io/traffic-handedness-map/)
+**Live interactive map:** [deeplook.github.io/world-traffic-handedness](https://deeplook.github.io/world-traffic-handedness/)
 
 ## Features
 

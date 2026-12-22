@@ -2,7 +2,7 @@
 """
 Prepare verified Left-Hand vs Right-Hand Traffic world map data (1850–2026).
 
-Inputs (in the script's directory (e.g. traffic-handedness-map/)):
+Inputs (in the script's directory (e.g. world-traffic-handedness/)):
   - countries-110m.json (Natural Earth 110m TopoJSON via world-atlas@2)
   - countries-centroids.csv (Google DSPL canonical ISO country centroids for microstates/islands)
   - wikipedia-lht-rht-raw.wikitext (Wikipedia "Left- and right-hand traffic")
