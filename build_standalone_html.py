@@ -1445,6 +1445,8 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       with no railway or only short single-track/industrial spurs are marked "No mainline / single-track", while
       Austria and Spain are marked "Mixed". Multi-switch road timelines (Timor-Leste, Uruguay) flip at each recorded
       year; multi-year transitions (Canada 1920–47, Austria 1921–38) flip at completion with the full span noted.
+      The 1850 baseline back-projects each jurisdiction's earliest documented pre-switch or colonial-era convention,
+      since many regions (including much of sub-Saharan Africa) had no formal codified road-traffic statute in 1850.
     </div>
     </div>
   </section>
